@@ -1,0 +1,1 @@
+export function AffiliateDisclosure() { return <p className="affiliate-disclosure">Affiliate disclosure: Some outbound retailer links may be tracked and could earn SkidSpecs a commission. Product availability and final specifications must be confirmed with the retailer and manufacturer.</p>; }

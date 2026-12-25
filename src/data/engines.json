@@ -1,0 +1,149 @@
+[
+  {
+    "slug": "kubota-v3307-cr-te4",
+    "manufacturer": "Kubota",
+    "model": "V3307-CR-TE4",
+    "displacementLiters": null,
+    "fuelType": "Diesel",
+    "emissionsTier": null,
+    "machineSlugs": [
+      "kubota-svl75-2"
+    ],
+    "sources": [
+      "https://www.kubotausa.com/docs/default-source/brochure-sheets/skid-steer-loaders.pdf?sfvrsn=449e7440_4",
+      "https://shop.donaldson.com/store/en-us/search?Ntk=appid&st=app&Ntt=app494003&N=3024336853&equipmentModel=KUBOTA%20SVL75-2"
+    ],
+    "note": "The cited Kubota SVL75-2 brochure and Donaldson application identify this engine. Confirm full engine tag and serial-specific machine fitment."
+  },
+  {
+    "slug": "kubota-v3800",
+    "manufacturer": "Kubota",
+    "model": "V3800",
+    "displacementLiters": null,
+    "fuelType": "Diesel",
+    "emissionsTier": null,
+    "machineSlugs": [
+      "bobcat-t770"
+    ],
+    "sources": [
+      "https://assets.bobcat.com/products/compact-track-loader/specs-pdf/T770-Catalogue-Specs.pdf"
+    ],
+    "note": "T770 brochure identifies Kubota V3800. Confirm suffix, emissions version and serial range on machine/engine plates."
+  },
+  {
+    "slug": "kubota-d1803-cr-te4",
+    "manufacturer": "Kubota",
+    "model": "D1803-CR-TE4",
+    "displacementLiters": 1.826,
+    "fuelType": "Diesel",
+    "emissionsTier": "Verify on unit",
+    "machineSlugs": [
+      "kubota-kx040-4"
+    ],
+    "sources": [
+      "https://www.kubotausa.com/docs/default-source/brochure-sheets/kx040.pdf?sfvrsn=db4b902d_4",
+      "https://www.baldwinfilters.com/content/dam/Parker-com/Literature/EMAM/EMAM_Baldwin_Product_Picks_PF46278.pdf"
+    ],
+    "note": "Official Kubota brochure identifies D1803-CR-TE4 for the cited KX040-4. Verify emissions variant and full engine tag."
+  },
+  {
+    "slug": "bobcat-e35-engine",
+    "manufacturer": "Kubota",
+    "model": "D1703-M-D1-E4B-BC-2",
+    "displacementLiters": null,
+    "fuelType": "Diesel",
+    "emissionsTier": "Verify on unit",
+    "machineSlugs": [
+      "bobcat-e35"
+    ],
+    "sources": [
+      "https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/e35",
+      "https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/non-current-models/e35"
+    ],
+    "note": "Cited current Bobcat E35 product page identifies this engine; Bobcat also documents a non-current E35 with a different engine. Confirm machine variant and serial."
+  },
+  {
+    "slug": "cat-c3-3b-dit",
+    "manufacturer": "CAT",
+    "model": "C3.3B DIT",
+    "displacementLiters": 3.3,
+    "fuelType": "Diesel",
+    "emissionsTier": "Verify on unit",
+    "machineSlugs": [
+      "cat-259d3",
+      "cat-262d3"
+    ],
+    "sources": [
+      "https://s7d2.scene7.com/is/content/Caterpillar/CM20190726-932c7-3cd82",
+      "https://shop.donaldson.com/store/en-as/search?Ntk=appid&st=app&Ntt=app537153&N=3024336853&equipmentModel=CATERPILLAR%20259D3",
+      "https://shop.donaldson.com/store/en-gu/search?Ntk=appid&st=app&Ntt=app445029&N=3024336853&equipmentModel=CATERPILLAR%20262D3"
+    ],
+    "note": "Referenced 259D3 and 262D3 configurations use Cat C3.3B DIT. Verify emission family, arrangement and machine serial."
+  },
+  {
+    "slug": "yanmar-4tnv94fht",
+    "manufacturer": "Yanmar",
+    "model": "4TNV94FHT",
+    "displacementLiters": 3.1,
+    "fuelType": "Diesel",
+    "emissionsTier": "Verify on unit",
+    "machineSlugs": [
+      "john-deere-333g"
+    ],
+    "sources": [
+      "https://www.deere.com/assets/pdfs/common/products/sync/DKAGCTL333-333G-compact-track-loader.pdf"
+    ],
+    "note": "The cited Deere 333G specification identifies Yanmar 4TNV94FHT, not 4TNV98C. Confirm full engine tag and machine PIN."
+  },
+  {
+    "slug": "yanmar-4tnv98c",
+    "manufacturer": "Yanmar",
+    "model": "4TNV98C",
+    "displacementLiters": null,
+    "fuelType": "Diesel",
+    "emissionsTier": null,
+    "machineSlugs": [],
+    "sources": [],
+    "note": "Requested engine-family directory stub. No exact fitment to the ten verified machine records was established in the reviewed sources."
+  },
+  {
+    "slug": "doosan-d24",
+    "manufacturer": "Doosan",
+    "model": "D24",
+    "displacementLiters": null,
+    "fuelType": "Diesel",
+    "emissionsTier": null,
+    "machineSlugs": [],
+    "sources": [
+      "https://shop.donaldson.com/store/en-us/product/p629468/64568"
+    ],
+    "note": "Requested engine-family directory stub; Donaldson's Bobcat S650 application catalog also displays a D24 variant. This alone does not identify a specific S650 serial/configuration."
+  },
+  {
+    "slug": "kubota-v3307",
+    "manufacturer": "Kubota",
+    "model": "V3307",
+    "displacementLiters": null,
+    "fuelType": "Diesel",
+    "emissionsTier": null,
+    "machineSlugs": [],
+    "sources": [],
+    "note": "Requested engine family. This generic family label is intentionally not linked to the SVL75-2 CR-TE4 variant."
+  },
+  {
+    "slug": "case-f5hfl463a-g032",
+    "manufacturer": "FPT / CASE",
+    "model": "F5HFL463A*G032",
+    "displacementLiters": 3.4,
+    "fuelType": "Diesel",
+    "emissionsTier": "Tier 4F (cited North America brochure)",
+    "machineSlugs": [
+      "case-tr310b"
+    ],
+    "sources": [
+      "https://www.casece.com/en-us/northamerica/products/compact-track-loaders/tr310b",
+      "https://cnhi-p-001-delivery.sitecorecontenthub.cloud/api/public/content/c4c929c850d84c448201ef959851bce0?v=dcc6f126"
+    ],
+    "note": "Cited CASE TR310B brochure specifies this engine. Verify installed engine label and PIN/serial before service-part lookup."
+  }
+]

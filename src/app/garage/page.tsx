@@ -1,0 +1,6 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { FleetGarageManager } from "@/components/FleetGarageManager";
+
+export const metadata: Metadata = { title: "Fleet Garage & Combined Service Checklist", description: "Build a local multi-machine fleet list and copy a service order checklist from this browser." };
+export default function GaragePage() { return <main className="page-shell detail-main"><div className="breadcrumb"><Link href="/">COUNTER</Link><span>/</span><span className="current">FLEET GARAGE</span></div><div className="detail-heading"><div><div className="section-kicker">WORKSHOP LIST / THIS DEVICE</div><h1>Fleet Garage</h1><p className="lede">Select your machines to build a single service/order checklist. Local browser data only; unsupported parts stay unlisted.</p></div><div className="detail-badge">NOT SYNCED TO AN ACCOUNT</div></div><FleetGarageManager/><section className="panel" style={{marginTop:14}}><div className="panel-head"><h2>Important before placing a bulk order</h2><span>check every serial</span></div><p>The copied service list is a planning checklist, not a parts recommendation. It includes no assumed replacement numbers. Confirm each machine PIN/serial, installed options, engine tag and removed filter label before purchasing.</p></section></main>; }
