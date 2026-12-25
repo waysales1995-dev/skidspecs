@@ -1,0 +1,82 @@
+name: Export Repo Snapshot (Manual)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  export-repo-txt:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build detailed repo text file
+        run: |
+          OUTPUT="skidspecs-repo-dump.txt"
+          python3 - <<'PYEOF'
+          import os
+          from pathlib import Path
+
+          output_path = Path("skidspecs-repo-dump.txt")
+          exclude_dirs = {
+              ".git",
+              "node_modules",
+              ".next",
+              "out",
+              "dist",
+              "build",
+              ".vercel",
+          }
+          exclude_files = {
+              "package-lock.json",
+              "yarn.lock",
+              "pnpm-lock.yaml",
+              "skidspecs-repo-dump.txt",
+          }
+          include_exts = {
+              ".ts", ".tsx", ".js", ".jsx", ".mjs", ".cjs",
+              ".json", ".css", ".md", ".yml", ".yaml",
+              ".svg", ".txt", ".example",
+          }
+
+          files = []
+          for root, dirs, filenames in os.walk("."):
+              dirs[:] = sorted(d for d in dirs if d not in exclude_dirs)
+              for fname in sorted(filenames):
+                  if fname in exclude_files:
+                      continue
+                  fpath = Path(root) / fname
+                  rel = fpath.as_posix().lstrip("./")
+                  if fname in {".gitignore", ".env.example"} or fpath.suffix.lower() in include_exts:
+                      files.append(rel)
+
+          with output_path.open("w", encoding="utf-8") as out:
+              out.write("# SKIDSPECS.COM REPOSITORY SNAPSHOT\n")
+              out.write(f"# Total files included: {len(files)}\n\n")
+              out.write("## DIRECTORY & FILE INDEX\n")
+              for rel in files:
+                  out.write(f"- {rel}\n")
+              out.write("\n" + "=" * 80 + "\n\n")
+
+              for rel in files:
+                  out.write(f"<<<FILE: {rel}>>>\n")
+                  try:
+                      content = Path(rel).read_text(encoding="utf-8", errors="replace")
+                  except Exception as e:
+                      content = f"[ERROR READING FILE: {e}]\n"
+                  out.write(content)
+                  if not content.endswith("\n"):
+                      out.write("\n")
+                  out.write(f"<<<END FILE: {rel}>>>\n\n")
+          PYEOF
+          ls -lh "$OUTPUT"
+
+      - name: Upload text dump artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: skidspecs-repo-dump
+          path: skidspecs-repo-dump.txt
+          retention-days: 7
