@@ -1,7 +1,100 @@
 [
-  {"slug":"iso-16028-quarter-inch","standard":"ISO 16028 flat-face","bodySize":"1/4 in","nominalInches":0.25,"faceOdRangeMm":null,"threadExamples":[],"sourceUrl":null,"note":"Starter size label only. No face diameter/thread mapping is asserted here; measure the mating series and verify manufacturer drawings before purchase."},
-  {"slug":"iso-16028-three-eighths-inch","standard":"ISO 16028 flat-face","bodySize":"3/8 in","nominalInches":0.375,"faceOdRangeMm":null,"threadExamples":[],"sourceUrl":null,"note":"Starter size label only. No face diameter/thread mapping is asserted here; measure the mating series and verify manufacturer drawings before purchase."},
-  {"slug":"iso-16028-half-inch","standard":"ISO 16028 flat-face","bodySize":"1/2 in","nominalInches":0.5,"faceOdRangeMm":null,"threadExamples":[],"sourceUrl":null,"note":"Common loader-coupler category requested for lookup. This is not a thread or face-diameter fitment claim; identify both halves by series and verify manufacturer drawings."},
-  {"slug":"iso-16028-five-eighths-inch","standard":"ISO 16028 flat-face","bodySize":"5/8 in","nominalInches":0.625,"faceOdRangeMm":null,"threadExamples":[],"sourceUrl":null,"note":"Starter size label only. No face diameter/thread mapping is asserted here; measure the mating series and verify manufacturer drawings before purchase."},
-  {"slug":"iso-16028-three-quarter-inch","standard":"ISO 16028 flat-face","bodySize":"3/4 in","nominalInches":0.75,"faceOdRangeMm":null,"threadExamples":[],"sourceUrl":null,"note":"Starter size label only. No face diameter/thread mapping is asserted here; measure the mating series and verify manufacturer drawings before purchase."}
+  {
+    "slug": "iso-16028-quarter-inch",
+    "standard": "ISO 16028 flat-face interchange",
+    "bodySize": "1/4 inch",
+    "nominalInches": 0.25,
+    "faceOdRangeMm": [
+      27,
+      27
+    ],
+    "threadExamples": [
+      "BSPP 1/4 inch",
+      "NPTF 1/4 inch",
+      "SAE ORB 7/16-20 UNF",
+      "SAE ORB 9/16-18 UNF"
+    ],
+    "sourceUrl": "https://www.fastercouplings.com/product-detail/ffh-3",
+    "note": "Faster FFH04 entries publish D1 (face/body outside diameter) as 27 mm for BSPP, NPTF and SAE variants. Port thread must be measured or identified separately from nominal body size. Secondary manufacturer sources consulted: Parker FEM/FEC ISO 16028 series https://ph.parker.com/us/en/product-list/non-spill-iso-16028-htma-hydraulic-quick-couplings-fem-fec-series ; Stucchi ISO 16028 specification guidance https://www.stucchiusa.com/knowledge-base/category/specifications/ ; Dixon HT ISO 16028 product page https://europe.dixonvalve.com/en/products/ht-series-iso16028-flush-face-male-threaded-coupler/3htm4 ."
+  },
+  {
+    "slug": "iso-16028-three-eighths-inch",
+    "standard": "ISO 16028 flat-face interchange",
+    "bodySize": "3/8 inch",
+    "nominalInches": 0.375,
+    "faceOdRangeMm": [
+      30,
+      30
+    ],
+    "threadExamples": [
+      "BSPP 3/8 inch",
+      "BSPP 1/2 inch",
+      "NPTF 3/8 inch",
+      "NPTF 1/2 inch",
+      "SAE ORB 9/16-18 UNF",
+      "SAE ORB 3/4-16 UNF"
+    ],
+    "sourceUrl": "https://www.fastercouplings.com/product-detail/ffh-3",
+    "note": "Faster FFH06 entries publish D1 as 30 mm for the 3/8-inch body, across the listed port variants. Port thread must be measured or identified separately from nominal body size. Secondary manufacturer sources consulted: Parker FEM/FEC ISO 16028 series https://ph.parker.com/us/en/product-list/non-spill-iso-16028-htma-hydraulic-quick-couplings-fem-fec-series ; Stucchi ISO 16028 specification guidance https://www.stucchiusa.com/knowledge-base/category/specifications/ ; Dixon HT ISO 16028 product page https://europe.dixonvalve.com/en/products/ht-series-iso16028-flush-face-male-threaded-coupler/3htm4 ."
+  },
+  {
+    "slug": "iso-16028-half-inch",
+    "standard": "ISO 16028 flat-face interchange",
+    "bodySize": "1/2 inch",
+    "nominalInches": 0.5,
+    "faceOdRangeMm": [
+      38,
+      38
+    ],
+    "threadExamples": [
+      "BSPP 1/2 inch",
+      "BSPP 3/4 inch",
+      "NPTF 1/2 inch",
+      "NPTF 3/4 inch",
+      "SAE ORB 3/4-16 UNF",
+      "SAE ORB 7/8-14 UNF",
+      "SAE ORB 1-1/16-12 UNF"
+    ],
+    "sourceUrl": "https://www.fastercouplings.com/product-detail/ffh-3",
+    "note": "Faster FFH08 entries publish D1 as 38 mm for the 1/2-inch body, including BSPP, NPTF and SAE ORB variants. Port thread must be measured or identified separately from nominal body size. Secondary manufacturer sources consulted: Parker FEM/FEC ISO 16028 series https://ph.parker.com/us/en/product-list/non-spill-iso-16028-htma-hydraulic-quick-couplings-fem-fec-series ; Stucchi ISO 16028 specification guidance https://www.stucchiusa.com/knowledge-base/category/specifications/ ; Dixon HT ISO 16028 product page https://europe.dixonvalve.com/en/products/ht-series-iso16028-flush-face-male-threaded-coupler/3htm4 ."
+  },
+  {
+    "slug": "iso-16028-five-eighths-inch",
+    "standard": "ISO 16028 flat-face interchange",
+    "bodySize": "5/8 inch",
+    "nominalInches": 0.625,
+    "faceOdRangeMm": [
+      42,
+      42
+    ],
+    "threadExamples": [
+      "BSPP 5/8 inch",
+      "BSPP 3/4 inch",
+      "NPTF 3/4 inch",
+      "SAE ORB 1-1/16-12 UNF",
+      "SAE 7/8-14 UNF"
+    ],
+    "sourceUrl": "https://www.fastercouplings.com/product-detail/ffh-3",
+    "note": "Faster FFH10 entries publish D1 as 42 mm for the 5/8-inch body. The live table shows BSPP 5/8 inch, BSPP/NPTF 3/4 inch, SAE ORB 1-1/16-12 UNF and SAE 7/8-14 UNF offerings. Port thread must be measured or identified separately from nominal body size. Secondary manufacturer sources consulted: Parker FEM/FEC ISO 16028 series https://ph.parker.com/us/en/product-list/non-spill-iso-16028-htma-hydraulic-quick-couplings-fem-fec-series ; Stucchi ISO 16028 specification guidance https://www.stucchiusa.com/knowledge-base/category/specifications/ ; Dixon HT ISO 16028 product page https://europe.dixonvalve.com/en/products/ht-series-iso16028-flush-face-male-threaded-coupler/3htm4 ."
+  },
+  {
+    "slug": "iso-16028-three-quarter-inch",
+    "standard": "ISO 16028 flat-face interchange",
+    "bodySize": "3/4 inch",
+    "nominalInches": 0.75,
+    "faceOdRangeMm": [
+      48,
+      48
+    ],
+    "threadExamples": [
+      "BSPP 3/4 inch",
+      "BSPP 1 inch",
+      "NPTF 3/4 inch",
+      "NPTF 1 inch",
+      "SAE ORB 1-1/16-12 UNF",
+      "SAE ORB 1-5/16-12 UNF"
+    ],
+    "sourceUrl": "https://www.fastercouplings.com/product-detail/ffh-3",
+    "note": "Faster FFH12 entries publish D1 as 48 mm for the 3/4-inch body, including BSPP, NPTF and SAE ORB variants. Port thread must be measured or identified separately from nominal body size. Secondary manufacturer sources consulted: Parker FEM/FEC ISO 16028 series https://ph.parker.com/us/en/product-list/non-spill-iso-16028-htma-hydraulic-quick-couplings-fem-fec-series ; Stucchi ISO 16028 specification guidance https://www.stucchiusa.com/knowledge-base/category/specifications/ ; Dixon HT ISO 16028 product page https://europe.dixonvalve.com/en/products/ht-series-iso16028-flush-face-male-threaded-coupler/3htm4 ."
+  }
 ]
