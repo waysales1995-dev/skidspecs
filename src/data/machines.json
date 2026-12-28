@@ -1,12 +1,2932 @@
 [
-  {"slug":"bobcat-s650","make":"Bobcat","model":"S650","machineType":"Skid steer loader","years":null,"engineSlug":null,"engineModel":"Verify on unit","ratedOperatingCapacity":"2,690 lb","operatingWeight":"7,901 lb","additionalSpecs":[{"label":"Horsepower","value":"74 hp","sourceUrl":"https://www.bobcat.com/na/en/equipment/loaders/skid-steer-loaders/s650"},{"label":"Auxiliary hydraulic flow","value":"23 gpm standard / 30.5 gpm high flow","sourceUrl":"https://www.bobcat.com/na/en/equipment/loaders/skid-steer-loaders/s650"}],"serialBreaks":[],"fluidSpecs":[],"filterSlugs":["bobcat-6667352-fuel","bobcat-6678233-oil","bobcat-6692337-hydraulic","bobcat-7008043-air","bobcat-7286322-air","bobcat-7008044-air-inner","bobcat-7002734-hydraulic-tank"],"couplerSlugs":["iso-16028-half-inch"],"sources":["https://www.bobcat.com/na/en/equipment/loaders/skid-steer-loaders/s650","https://assets.bobcat.com/products/skid-steer-loaders/specifications/S650-Specifications-iTier4_EN.pdf","https://www.bobcat.com/na/en/parts-service/parts-catalog","https://shop.bobcat.com/500-hour-maintenance-kit-canister-filter-7295488","https://shop.bobcat.com/1000-2000-hour-maintenance-kit-canister-filter-7316231"],"fitmentNote":"Bobcat says filters vary by serial number and engine. S650 engine configuration is not universal: direct catalog records show S650 variants with Doosan D24 and Kubota V3307DIT. Verify the engine plate and exact serial/PIN in the Bobcat Parts Catalog. The 1000/2000-hour iT4 kit items apply to S650 iT4 only."},
-  {"slug":"bobcat-t770","make":"Bobcat","model":"T770","machineType":"Compact track loader","years":null,"engineSlug":"kubota-v3800","engineModel":"Kubota V3800 (verify variant / serial on unit)","ratedOperatingCapacity":"1,611 kg (3,550 lb) ISO 14397-1","operatingWeight":"4,683 kg (10,324 lb)","additionalSpecs":[{"label":"Engine power","value":"68.6 kW (92 hp) at 2,400 rpm (SAE J1995)","sourceUrl":"https://assets.bobcat.com/products/compact-track-loader/specs-pdf/T770-Catalogue-Specs.pdf"},{"label":"Pump capacity","value":"87.10 L/min standard / 138.00 L/min high flow","sourceUrl":"https://assets.bobcat.com/products/compact-track-loader/specs-pdf/T770-Catalogue-Specs.pdf"}],"serialBreaks":[],"fluidSpecs":[],"filterSlugs":["bobcat-7286652-air"],"couplerSlugs":["iso-16028-half-inch"],"sources":["https://assets.bobcat.com/products/compact-track-loader/specs-pdf/T770-Catalogue-Specs.pdf","https://shop.bobcat.com/bobcat-t770","https://shop.bobcat.com/outer-air-filter-7286652","https://www.bobcat.com/na/en/parts-service/parts-catalog"],"fitmentNote":"The cited brochure identifies Kubota V3800; confirm the full engine tag and machine serial. 7286652 is the source-backed outer/primary air filter and directly replaces previous OEM number 7010030. No aftermarket cross is asserted."},
-  {"slug":"bobcat-e35","make":"Bobcat","model":"E35","machineType":"Mini excavator","years":null,"engineSlug":"bobcat-e35-engine","engineModel":"D1703-M-D1-E4B-BC-2 (current cited E35; verify on unit)","ratedOperatingCapacity":null,"operatingWeight":"7,659 lb (3,474 kg)","additionalSpecs":[{"label":"Horsepower","value":"24.8 hp","sourceUrl":"https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/e35"},{"label":"Maximum dig depth (standard arm)","value":"121.2 in (3,077 mm)","sourceUrl":"https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/e35"},{"label":"Width","value":"69.7 in (1,769 mm)","sourceUrl":"https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/e35"}],"serialBreaks":[],"fluidSpecs":[],"filterSlugs":["bobcat-6675517-oil","bobcat-6672467-air","bobcat-6667352-fuel-e35"],"couplerSlugs":[],"sources":["https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/e35","https://assets.bobcat.com/literature/b-1857-compact-excavators.pdf","https://shop.bobcat.com/500-hour-maintenance-kit-for-e32-and-e35-excavators-7324348","https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/non-current-models/e35","https://shop.donaldson.com/store/en-pe/search?Ntk=appid&st=app&Ntt=app543002&N=3024336853&equipmentModel=BOBCAT%20E35"],"fitmentNote":"Bobcat also documents a non-current E35 with a different engine. Donaldson's exact E35 catalog search identifies a Kubota D1803-CR-T configuration for its listed E35 filters. Verify engine plate and serial/model variant; do not apply an aftermarket cross across variants without checking the catalog."},
-  {"slug":"kubota-svl75-2","make":"Kubota","model":"SVL75-2","machineType":"Compact track loader","years":null,"engineSlug":"kubota-v3307-cr-te4","engineModel":"Kubota V3307-CR-TE4 (verify plate)","ratedOperatingCapacity":"2,300 lb (1,043 kg) at 35% tipping load","operatingWeight":null,"additionalSpecs":[{"label":"Gross engine power","value":"74.3 hp (55.4 kW) at 2,400 rpm","sourceUrl":"https://www.kubotausa.com/docs/default-source/brochure-sheets/skid-steer-loaders.pdf?sfvrsn=449e7440_4"},{"label":"Bucket hinge-pin height","value":"119.1 in (3,025 mm)","sourceUrl":"https://www.kubotausa.com/docs/default-source/brochure-sheets/skid-steer-loaders.pdf?sfvrsn=449e7440_4"},{"label":"Auxiliary hydraulic flow","value":"17.4 gpm standard / 29.3 gpm high flow","sourceUrl":"https://www.kubotausa.com/docs/default-source/brochure-sheets/skid-steer-loaders.pdf?sfvrsn=449e7440_4"}],"serialBreaks":[],"fluidSpecs":[],"filterSlugs":["kubota-v0511-65150-hydraulic","kubota-68773-62210-strainer","kubota-rd579-51400-separator"],"couplerSlugs":["iso-16028-half-inch"],"sources":["https://www.kubotausa.com/docs/default-source/brochure-sheets/skid-steer-loaders.pdf?sfvrsn=449e7440_4","https://www.allcountyequipmentrental.com/ressources/fichiers/db0040bd29cb.pdf","https://shop.kubotausa.com/oemparts/l/kub/6091832487a86614f81b25ca/svl75-2-parts","https://shop.kubotausa.com/oemparts/a/kub/66f409895e09893b5944865b/r06700-kit-filter-fuel-separator-component-parts-option-s-no-35177-s-no-35177","https://shop.donaldson.com/store/en-us/search?Ntk=appid&st=app&Ntt=app494003&N=3024336853&equipmentModel=KUBOTA%20SVL75-2"],"fitmentNote":"The Donaldson catalog identifies SVL75-2 with V3307-CR-TE4 for listed hydraulic-filter references. Kubota parts evidence includes a SVL75-2C filter/fluid page, not every SVL75-2 serial range; verify exact model and PIN. Fuel-separator part RD579-51400 is listed for serial no. ≤35177 only."},
-  {"slug":"kubota-kx040-4","make":"Kubota","model":"KX040-4","machineType":"Mini excavator","years":null,"engineSlug":"kubota-d1803-cr-te4","engineModel":"Kubota D1803-CR-TE4","ratedOperatingCapacity":null,"operatingWeight":null,"additionalSpecs":[{"label":"Gross engine output","value":"40.4 HP (30.1 kW) at 2,200 rpm (SAE J1995)","sourceUrl":"https://www.kubotausa.com/docs/default-source/brochure-sheets/kx040.pdf?sfvrsn=db4b902d_4"},{"label":"Engine displacement","value":"111.4 cu. in. (1,826 cc)","sourceUrl":"https://www.kubotausa.com/docs/default-source/brochure-sheets/kx040.pdf?sfvrsn=db4b902d_4"},{"label":"Fuel reservoir","value":"16.9 gal (64 L)","sourceUrl":"https://www.kubotausa.com/docs/default-source/brochure-sheets/kx040.pdf?sfvrsn=db4b902d_4"}],"serialBreaks":[],"fluidSpecs":[],"filterSlugs":["kubota-v063151880-separator","kubota-hh164-32430-oil","kubota-rd461-62120-hydraulic","kubota-rd411-62210-strainer","kubota-rd159-51020-fuel","kubota-rd159-51022-fuel"],"couplerSlugs":[],"sources":["https://www.kubotausa.com/docs/default-source/brochure-sheets/kx040.pdf?sfvrsn=db4b902d_4","https://shop.kubotausa.com/oemparts/a/kub/6606c41dbe51a6c1fd1b7dfb/000000-filter-and-fluid-capacity","https://shop.kubotausa.com/oemparts/a/kub/6606c426be51a6c1fd1b7e0b/a30100-fuel-filter-component-parts","https://shop.kubotausa.com/oemparts/cl/kub/6606c415be51a6c1fd1b7dec/kx040-4-engine-parts","https://www.baldwinfilters.com/content/dam/Parker-com/Literature/EMAM/EMAM_Baldwin_Product_Picks_PF46278.pdf"],"fitmentNote":"The Kubota serial-specific catalog lists filter changes at ranges including 28612 and 31772; multiple listed parts are marked discontinued. Confirm exact PIN and current supersession with Kubota/dealer. Configurations differ by canopy/cab, tracks and blade."},
-  {"slug":"cat-259d3","make":"CAT","model":"259D3","machineType":"Compact track loader","years":null,"engineSlug":"cat-c3-3b-dit","engineModel":"Cat C3.3B DIT (turbo; confirm installed configuration)","ratedOperatingCapacity":"2,010 lb (915 kg) at 35% tipping load","operatingWeight":"8,987 lb (4,076 kg)","additionalSpecs":[{"label":"Gross power (SAE J1995)","value":"74.3 hp (55.4 kW)","sourceUrl":"https://s7d2.scene7.com/is/content/Caterpillar/CM20190726-932c7-3cd82"},{"label":"Track width","value":"320 mm (12.6 in)","sourceUrl":"https://s7d2.scene7.com/is/content/Caterpillar/CM20190726-932c7-3cd82"}],"serialBreaks":[],"fluidSpecs":[],"filterSlugs":["cat-3776969-oil","cat-5416956-fuel","cat-2656619-cabin","cat-2582829-breather"],"couplerSlugs":["iso-16028-half-inch"],"sources":["https://s7d2.scene7.com/is/content/Caterpillar/CM20190726-932c7-3cd82","https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=X355&gid=17480622&pid=15970466&nc=1","https://parts.cat.com/en/catcorp/equipment/compact-track-loader/259D3-31/parts-diagram","https://parts.cat.com/en/catcorp/product/377-6969","https://parts.cat.com/en/catcorp/product/541-6956","https://parts.cat.com/en/catcorp/product/265-6619","https://shop.donaldson.com/store/en-as/search?Ntk=appid&st=app&Ntt=app537153&N=3024336853&equipmentModel=CATERPILLAR%20259D3"],"fitmentNote":"Caterpillar's parts diagram requires serial-number lookup. Model/market/options and installed arrangement can change parts. Donaldson P583598 is listed for a 259D3/C3.3B DIT application as a hydraulic breather, but that is not evidence for other filter families."},
-  {"slug":"cat-262d3","make":"CAT","model":"262D3","machineType":"Skid steer loader","years":null,"engineSlug":"cat-c3-3b-dit","engineModel":"Cat C3.3B DIT (turbo; confirm installed configuration)","ratedOperatingCapacity":"2,700 lb (1,225 kg)","operatingWeight":"8,296 lb (3,763 kg)","additionalSpecs":[{"label":"Gross power (SAE J1995:2014)","value":"74.3 hp (55.4 kW)","sourceUrl":"https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=T210&gid=155&pid=30056688548127&nc=1"},{"label":"Engine displacement","value":"203 in³ (3.3 L)","sourceUrl":"https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=T210&gid=155&pid=30056688548127&nc=1"}],"serialBreaks":[],"fluidSpecs":[],"filterSlugs":["cat-1106326-air","cat-3635819-fuel","donaldson-p828889-air","donaldson-p551042-oil","donaldson-p583997-fuel"],"couplerSlugs":["iso-16028-half-inch"],"sources":["https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=T210&gid=155&pid=30056688548127&nc=1","https://parts.cat.com/en/catcorp/equipment/skid-steer-loader/262D3-31/shop-parts","https://parts.cat.com/en/catcorp/equipment/skid-steer-loader/262D3-31/parts-diagram","https://shop.donaldson.com/store/en-gu/search?Ntk=appid&st=app&Ntt=app445029&N=3024336853&equipmentModel=CATERPILLAR%20262D3","https://www2.wixfilters.com/Lookup/PartApplications.aspx?Part=24616"],"fitmentNote":"CAT application shown by the cited brochure/product page is a 2019 Tier 4 Final configuration. Cat requires machine serial lookup; region, emissions, arrangement and options may change fitment. Donaldson catalog results include 262D3/C3.3B DIT model applications; exact OE-number equivalence is stated only where a source directly pairs the numbers."},
-  {"slug":"john-deere-333g","make":"John Deere","model":"333G","machineType":"Compact track loader","years":null,"engineSlug":"yanmar-4tnv94fht","engineModel":"Yanmar 4TNV94FHT (cited 333G configuration; verify plate)","ratedOperatingCapacity":"3,700 lb (1,680 kg) at 35% tipping load with foundry bucket","operatingWeight":"12,100 lb (5,493 kg) with standard 450-mm (17.7-in.) tracks","additionalSpecs":[{"label":"Gross rated power","value":"100 hp (74.6 kW) at 2,500 rpm (ISO 14396)","sourceUrl":"https://www.deere.com/assets/pdfs/common/products/sync/DKAGCTL333-333G-compact-track-loader.pdf"},{"label":"Displacement","value":"3.1 L (186.3 cu. in.)","sourceUrl":"https://www.deere.com/assets/pdfs/common/products/sync/DKAGCTL333-333G-compact-track-loader.pdf"}],"serialBreaks":[],"fluidSpecs":[],"filterSlugs":["jd-kv16429-air","jd-miu800650-oil","jd-miu802421-fuel","jd-at314164-hydro"],"couplerSlugs":["iso-16028-half-inch"],"sources":["https://www.deere.com/assets/pdfs/common/products/compact-track-loaders/Compact-Track-Loaders-G-Series-DKAGCTLL.pdf","https://www.deere.com/assets/pdfs/common/products/sync/DKAGCTL333-333G-compact-track-loader.pdf","https://www.deere.com/assets/pdfs/common/qrg/full-tree-skid-steer/333g314413.pdf","https://www.deere.com/assets/pdfs/common/qrg/333GE314413%20.pdf"],"fitmentNote":"Deere replacement-parts guide used for these elements is scoped to PIN 1T0333G___E314413–387237. Confirm machine PIN and current catalog. WIX application listing for WP10175 did not supply a direct OE-number cross, so no WIX cross is asserted."},
-  {"slug":"takeuchi-tl12v2","make":"Takeuchi","model":"TL12V2","machineType":"Compact track loader","years":null,"engineSlug":null,"engineModel":"Verify on unit; cited sources differ on V3800 suffix","ratedOperatingCapacity":"4,107 lb (1,863 kg) at 35% tipping load","operatingWeight":"12,860 lb (5,835 kg) canopy configuration","additionalSpecs":[{"label":"Hydraulic system pressure","value":"3,481 psi (24.0 MPa)","sourceUrl":"https://drupal.takeuchi.prodsr.com/sites/default/files/_documents/tl12v2-trifold-brochure-oct_2022.pdf"},{"label":"Auxiliary flow","value":"23.2 gpm primary / 40.4 gpm high flow (optional)","sourceUrl":"https://drupal.takeuchi.prodsr.com/sites/default/files/_documents/tl12v2-trifold-brochure-oct_2022.pdf"}],"serialBreaks":[],"fluidSpecs":[],"filterSlugs":["takeuchi-khh1c0-32430-oil","takeuchi-k1j301-43010-fuel","baldwin-bf46175-fuel"],"couplerSlugs":["iso-16028-half-inch"],"sources":["https://www.takeuchi-us.com/compact-track-loaders/tl12v2-track-loader","https://drupal.takeuchi.prodsr.com/sites/default/files/_documents/tl12v2-trifold-brochure-oct_2022.pdf","https://www.rentalex.com/wp-content/uploads/2022/11/PARTS-MANUAL-TL12V2-BR0Z001-4-0-SN-412000006-.pdf","https://ph.baldwinfilters.com/baldwin/en/product/baldwin-spin-on-fuel-filters/bf46175"],"fitmentNote":"Cited Takeuchi brochure and parts manual vary on the V3800 engine suffix. Parts manual source covers TL12V2 serial 412000006 and up; check plate and current serial-specific parts list. High-flow auxiliary flow is optional."},
-  {"slug":"case-tr310b","make":"CASE","model":"TR310B","machineType":"Compact track loader","years":null,"engineSlug":"case-f5hfl463a-g032","engineModel":"F5HFL463A*G032 (cited brochure; verify tag)","ratedOperatingCapacity":"3,100 lb (1,406 kg) at 50% tipping load","operatingWeight":null,"additionalSpecs":[{"label":"Gross horsepower","value":"74 hp (55 kW)","sourceUrl":"https://www.casece.com/en-us/northamerica/products/compact-track-loaders/tr310b"},{"label":"Engine displacement","value":"207 in³ (3.4 L)","sourceUrl":"https://www.casece.com/en-us/northamerica/products/compact-track-loaders/tr310b"},{"label":"Auxiliary hydraulics","value":"3,050 psi (210 bar) at 24.2 gpm (91.5 L/min)","sourceUrl":"https://www.casece.com/en-us/northamerica/products/compact-track-loaders/tr310b"}],"serialBreaks":[],"fluidSpecs":[],"filterSlugs":["case-47535939-oil","case-84412164-fuel","case-47710533-hydraulic","wix-wf10445-fuel"],"couplerSlugs":["iso-16028-half-inch"],"sources":["https://www.casece.com/en-us/northamerica/products/compact-track-loaders/tr310b","https://cnhi-p-001-delivery.sitecorecontenthub.cloud/api/public/content/c4c929c850d84c448201ef959851bce0?v=dcc6f126","https://www.mycnhstore.com/mx/es/caseih/category/filtros/filtro-de-aceite-de-motor/cn/smkt_mx_010_002_a","https://www.mycnhstore.com/mx/es/casece/category/filtros/filtro-de-combustible/cn/smkt_mx_010_003_e","https://www.mycnhstore.com/mx/es/casece/category/filtros/filtro-hidrulico/cn/smkt_mx_010_005_e","https://www2.wixfilters.com/Lookup/PartApplications.aspx?Part=WF10445"],"fitmentNote":"The cited CASE/MyCNH application is TR310B Tier 4F, North America, 08/19–03/25. Confirm machine PIN/serial and engine plate. WIX WF10445 application listing includes TR310B; no exact CNH OEM-number cross is asserted without a direct pair."}
+  {
+    "slug": "bobcat-s650",
+    "make": "Bobcat",
+    "model": "S650",
+    "machineType": "Skid steer loader",
+    "years": null,
+    "engineSlug": null,
+    "engineModel": "Verify on unit",
+    "ratedOperatingCapacity": "2,690 lb",
+    "operatingWeight": "7,901 lb",
+    "additionalSpecs": [
+      {
+        "label": "Horsepower",
+        "value": "74 hp",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/loaders/skid-steer-loaders/s650",
+        "context": null
+      },
+      {
+        "label": "Auxiliary hydraulic flow",
+        "value": "23 gpm standard / 30.5 gpm high flow",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/loaders/skid-steer-loaders/s650",
+        "context": null
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [],
+    "filterSlugs": [
+      "bobcat-6667352-fuel",
+      "bobcat-6678233-oil",
+      "bobcat-6692337-hydraulic",
+      "bobcat-7008043-air",
+      "bobcat-7286322-air",
+      "bobcat-7008044-air-inner",
+      "bobcat-7002734-hydraulic-tank"
+    ],
+    "couplerSlugs": [
+      "iso-16028-half-inch"
+    ],
+    "sources": [
+      "https://www.bobcat.com/na/en/equipment/loaders/skid-steer-loaders/s650",
+      "https://assets.bobcat.com/products/skid-steer-loaders/specifications/S650-Specifications-iTier4_EN.pdf",
+      "https://www.bobcat.com/na/en/parts-service/parts-catalog",
+      "https://shop.bobcat.com/500-hour-maintenance-kit-canister-filter-7295488",
+      "https://shop.bobcat.com/1000-2000-hour-maintenance-kit-canister-filter-7316231",
+      "https://www.bobcat.com/mea/en/equipment/loaders/skid-steer-loaders/s650"
+    ],
+    "fitmentNote": "Bobcat says filters vary by serial number and engine. S650 engine configuration is not universal: direct catalog records show S650 variants with Doosan D24 and Kubota V3307DIT. Verify the engine plate and exact serial/PIN in the Bobcat Parts Catalog. The 1000/2000-hour iT4 kit items apply to S650 iT4 only."
+  },
+  {
+    "slug": "bobcat-t770",
+    "make": "Bobcat",
+    "model": "T770",
+    "machineType": "Compact track loader",
+    "years": null,
+    "engineSlug": "kubota-v3800",
+    "engineModel": "Kubota V3800 (verify variant / serial on unit)",
+    "ratedOperatingCapacity": "1,611 kg (3,550 lb) ISO 14397-1",
+    "operatingWeight": "4,683 kg (10,324 lb)",
+    "additionalSpecs": [
+      {
+        "label": "Engine power",
+        "value": "68.6 kW (92 hp) at 2,400 rpm (SAE J1995)",
+        "sourceUrl": "https://assets.bobcat.com/products/compact-track-loader/specs-pdf/T770-Catalogue-Specs.pdf",
+        "context": null
+      },
+      {
+        "label": "Pump capacity",
+        "value": "87.10 L/min standard / 138.00 L/min high flow",
+        "sourceUrl": "https://assets.bobcat.com/products/compact-track-loader/specs-pdf/T770-Catalogue-Specs.pdf",
+        "context": null
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [],
+    "filterSlugs": [
+      "bobcat-7286652-air"
+    ],
+    "couplerSlugs": [
+      "iso-16028-half-inch"
+    ],
+    "sources": [
+      "https://assets.bobcat.com/products/compact-track-loader/specs-pdf/T770-Catalogue-Specs.pdf",
+      "https://shop.bobcat.com/bobcat-t770",
+      "https://shop.bobcat.com/outer-air-filter-7286652",
+      "https://www.bobcat.com/na/en/parts-service/parts-catalog",
+      "https://shop.bobcat.com/t770-loader-service-digital-manual-6990265enuspdf"
+    ],
+    "fitmentNote": "The cited brochure identifies Kubota V3800; confirm the full engine tag and machine serial. 7286652 is the source-backed outer/primary air filter and directly replaces previous OEM number 7010030. No aftermarket cross is asserted."
+  },
+  {
+    "slug": "bobcat-e35",
+    "make": "Bobcat",
+    "model": "E35",
+    "machineType": "Mini excavator",
+    "years": null,
+    "engineSlug": "bobcat-e35-engine",
+    "engineModel": "D1703-M-D1-E4B-BC-2 (current cited E35; verify on unit)",
+    "ratedOperatingCapacity": null,
+    "operatingWeight": "7,659 lb (3,474 kg)",
+    "additionalSpecs": [
+      {
+        "label": "Horsepower",
+        "value": "24.8 hp",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/e35",
+        "context": null
+      },
+      {
+        "label": "Maximum dig depth (standard arm)",
+        "value": "121.2 in (3,077 mm)",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/e35",
+        "context": null
+      },
+      {
+        "label": "Width",
+        "value": "69.7 in (1,769 mm)",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/e35",
+        "context": null
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [],
+    "filterSlugs": [
+      "bobcat-6675517-oil",
+      "bobcat-6672467-air",
+      "bobcat-6667352-fuel-e35"
+    ],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/e35",
+      "https://assets.bobcat.com/literature/b-1857-compact-excavators.pdf",
+      "https://shop.bobcat.com/500-hour-maintenance-kit-for-e32-and-e35-excavators-7324348",
+      "https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/non-current-models/e35",
+      "https://shop.donaldson.com/store/en-pe/search?Ntk=appid&st=app&Ntt=app543002&N=3024336853&equipmentModel=BOBCAT%20E35",
+      "https://www.bobcat.com"
+    ],
+    "fitmentNote": "Bobcat also documents a non-current E35 with a different engine. Donaldson's exact E35 catalog search identifies a Kubota D1803-CR-T configuration for its listed E35 filters. Verify engine plate and serial/model variant; do not apply an aftermarket cross across variants without checking the catalog."
+  },
+  {
+    "slug": "kubota-svl75-2",
+    "make": "Kubota",
+    "model": "SVL75-2",
+    "machineType": "Compact track loader",
+    "years": null,
+    "engineSlug": "kubota-v3307-cr-te4",
+    "engineModel": "Kubota V3307-CR-TE4 (verify plate)",
+    "ratedOperatingCapacity": "2,300 lb (1,043 kg) at 35% tipping load",
+    "operatingWeight": null,
+    "additionalSpecs": [
+      {
+        "label": "Gross engine power",
+        "value": "74.3 hp (55.4 kW) at 2,400 rpm",
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/skid-steer-loaders.pdf?sfvrsn=449e7440_4",
+        "context": null
+      },
+      {
+        "label": "Bucket hinge-pin height",
+        "value": "119.1 in (3,025 mm)",
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/skid-steer-loaders.pdf?sfvrsn=449e7440_4",
+        "context": null
+      },
+      {
+        "label": "Auxiliary hydraulic flow",
+        "value": "17.4 gpm standard / 29.3 gpm high flow",
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/skid-steer-loaders.pdf?sfvrsn=449e7440_4",
+        "context": null
+      }
+    ],
+    "serialBreaks": [
+      {
+        "from": null,
+        "to": "35177",
+        "affectedParts": [
+          "kubota-rd579-51400-separator"
+        ],
+        "sourceUrl": "https://shop.kubotausa.com/oemparts/a/kub/66f409895e09893b5944865b/r06700-kit-filter-fuel-separator-component-parts-option-s-no-35177-s-no-35177",
+        "note": "Kubota option entry is explicitly serial number 35177 and below; confirm exact serial and whether this option is installed."
+      }
+    ],
+    "fluidSpecs": [
+      {
+        "system": "Fuel tank",
+        "fluid": "Diesel fuel",
+        "capacityLiters": 93,
+        "intervalHours": null,
+        "sourceUrl": "https://media.kubota.io/uploads/SVL75-Track-Loader-Operator-Manual.pdf",
+        "note": "Capacity stated as 93 L in the operator manual."
+      },
+      {
+        "system": "Hydraulic tank",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 35,
+        "intervalHours": null,
+        "sourceUrl": "https://media.kubota.io/uploads/SVL75-Track-Loader-Operator-Manual.pdf",
+        "note": "Hydraulic tank volume stated as 35 L."
+      },
+      {
+        "system": "Hydraulic system",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 60,
+        "intervalHours": 1000,
+        "sourceUrl": "https://media.kubota.io/uploads/SVL75-Track-Loader-Operator-Manual.pdf",
+        "note": "Whole oil volume stated as 60 L; hydraulic oil change is specified at 1000 operating hours under normal work."
+      },
+      {
+        "system": "Hydraulic return filter",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": null,
+        "intervalHours": 250,
+        "sourceUrl": "https://media.kubota.io/uploads/SVL75-Track-Loader-Operator-Manual.pdf",
+        "note": "First return-filter change is specified at 250 hours; no capacity applies."
+      }
+    ],
+    "filterSlugs": [
+      "kubota-v0511-65150-hydraulic",
+      "kubota-68773-62210-strainer",
+      "kubota-rd579-51400-separator"
+    ],
+    "couplerSlugs": [
+      "iso-16028-half-inch"
+    ],
+    "sources": [
+      "https://www.kubotausa.com/docs/default-source/brochure-sheets/skid-steer-loaders.pdf?sfvrsn=449e7440_4",
+      "https://www.allcountyequipmentrental.com/ressources/fichiers/db0040bd29cb.pdf",
+      "https://shop.kubotausa.com/oemparts/l/kub/6091832487a86614f81b25ca/svl75-2-parts",
+      "https://shop.kubotausa.com/oemparts/a/kub/66f409895e09893b5944865b/r06700-kit-filter-fuel-separator-component-parts-option-s-no-35177-s-no-35177",
+      "https://shop.donaldson.com/store/en-us/search?Ntk=appid&st=app&Ntt=app494003&N=3024336853&equipmentModel=KUBOTA%20SVL75-2",
+      "https://media.kubota.io/uploads/SVL75-Track-Loader-Operator-Manual.pdf"
+    ],
+    "fitmentNote": "The Donaldson catalog identifies SVL75-2 with V3307-CR-TE4 for listed hydraulic-filter references. Kubota parts evidence includes a SVL75-2C filter/fluid page, not every SVL75-2 serial range; verify exact model and PIN. Fuel-separator part RD579-51400 is listed for serial no. ≤35177 only."
+  },
+  {
+    "slug": "kubota-kx040-4",
+    "make": "Kubota",
+    "model": "KX040-4",
+    "machineType": "Mini excavator",
+    "years": null,
+    "engineSlug": "kubota-d1803-cr-te4",
+    "engineModel": "Kubota D1803-CR-TE4",
+    "ratedOperatingCapacity": null,
+    "operatingWeight": null,
+    "additionalSpecs": [
+      {
+        "label": "Gross engine output",
+        "value": "40.4 HP (30.1 kW) at 2,200 rpm (SAE J1995)",
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/kx040.pdf?sfvrsn=db4b902d_4",
+        "context": null
+      },
+      {
+        "label": "Engine displacement",
+        "value": "111.4 cu. in. (1,826 cc)",
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/kx040.pdf?sfvrsn=db4b902d_4",
+        "context": null
+      },
+      {
+        "label": "Fuel reservoir",
+        "value": "16.9 gal (64 L)",
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/kx040.pdf?sfvrsn=db4b902d_4",
+        "context": null
+      }
+    ],
+    "serialBreaks": [
+      {
+        "from": null,
+        "to": "31771",
+        "affectedParts": [
+          "kubota-rd159-51020-fuel"
+        ],
+        "sourceUrl": "https://shop.kubotausa.com/oemparts/a/kub/6606c426be51a6c1fd1b7e0b/a30100-fuel-filter-component-parts",
+        "note": "Kubota KX040-4 catalog lists RD159-51020 for serial range up to 31771 (per baseline fitment note); confirm PIN and current supersession."
+      },
+      {
+        "from": "31772",
+        "to": null,
+        "affectedParts": [
+          "kubota-rd159-51022-fuel"
+        ],
+        "sourceUrl": "https://shop.kubotausa.com/oemparts/a/kub/6606c426be51a6c1fd1b7e0b/a30100-fuel-filter-component-parts",
+        "note": "Kubota KX040-4 catalog lists RD159-51022 from serial 31772 (per baseline fitment note); confirm PIN and current supersession."
+      }
+    ],
+    "fluidSpecs": [
+      {
+        "system": "Fuel tank",
+        "fluid": "Diesel fuel",
+        "capacityLiters": 64,
+        "intervalHours": null,
+        "sourceUrl": "https://sunflowerrental.com/files/Kubota_KX040-4_2019_Operator_Manual.pdf",
+        "note": "Capacity stated as 64 L (16.9 US gal)."
+      },
+      {
+        "system": "Hydraulic reservoir",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 42,
+        "intervalHours": null,
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/kx040.pdf?sfvrsn=db4b902d_4",
+        "note": "Capacity stated as 11.1 US gal and 42 L in the Kubota brochure."
+      },
+      {
+        "system": "Hydraulic system",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 74,
+        "intervalHours": null,
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/kx040.pdf?sfvrsn=db4b902d_4",
+        "note": "Capacity stated as 19.6 US gal and 74 L in the Kubota brochure."
+      }
+    ],
+    "filterSlugs": [
+      "kubota-v063151880-separator",
+      "kubota-hh164-32430-oil",
+      "kubota-rd461-62120-hydraulic",
+      "kubota-rd411-62210-strainer",
+      "kubota-rd159-51020-fuel",
+      "kubota-rd159-51022-fuel"
+    ],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.kubotausa.com/docs/default-source/brochure-sheets/kx040.pdf?sfvrsn=db4b902d_4",
+      "https://shop.kubotausa.com/oemparts/a/kub/6606c41dbe51a6c1fd1b7dfb/000000-filter-and-fluid-capacity",
+      "https://shop.kubotausa.com/oemparts/a/kub/6606c426be51a6c1fd1b7e0b/a30100-fuel-filter-component-parts",
+      "https://shop.kubotausa.com/oemparts/cl/kub/6606c415be51a6c1fd1b7dec/kx040-4-engine-parts",
+      "https://www.baldwinfilters.com/content/dam/Parker-com/Literature/EMAM/EMAM_Baldwin_Product_Picks_PF46278.pdf",
+      "https://sunflowerrental.com/files/Kubota_KX040-4_2019_Operator_Manual.pdf"
+    ],
+    "fitmentNote": "The Kubota serial-specific catalog lists filter changes at ranges including 28612 and 31772; multiple listed parts are marked discontinued. Confirm exact PIN and current supersession with Kubota/dealer. Configurations differ by canopy/cab, tracks and blade."
+  },
+  {
+    "slug": "cat-259d3",
+    "make": "CAT",
+    "model": "259D3",
+    "machineType": "Compact track loader",
+    "years": null,
+    "engineSlug": "cat-c3-3b-dit",
+    "engineModel": "Cat C3.3B DIT (turbo; confirm installed configuration)",
+    "ratedOperatingCapacity": "2,010 lb (915 kg) at 35% tipping load",
+    "operatingWeight": "8,987 lb (4,076 kg)",
+    "additionalSpecs": [
+      {
+        "label": "Gross power (SAE J1995)",
+        "value": "74.3 hp (55.4 kW)",
+        "sourceUrl": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190726-932c7-3cd82",
+        "context": null
+      },
+      {
+        "label": "Track width",
+        "value": "320 mm (12.6 in)",
+        "sourceUrl": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190726-932c7-3cd82",
+        "context": null
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [
+      {
+        "system": "Fuel tank",
+        "fluid": "Diesel fuel",
+        "capacityLiters": 94,
+        "intervalHours": null,
+        "sourceUrl": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190726-932c7-3cd82",
+        "note": "Service refill capacity stated as 94 L."
+      },
+      {
+        "system": "Engine crankcase",
+        "fluid": "Engine oil",
+        "capacityLiters": 11,
+        "intervalHours": null,
+        "sourceUrl": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190726-932c7-3cd82",
+        "note": "Service refill capacity stated as 11 L."
+      },
+      {
+        "system": "Hydraulic system",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 50,
+        "intervalHours": null,
+        "sourceUrl": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190726-932c7-3cd82",
+        "note": "Service refill capacity stated as 50 L."
+      },
+      {
+        "system": "Cooling system",
+        "fluid": "Engine coolant",
+        "capacityLiters": 14,
+        "intervalHours": null,
+        "sourceUrl": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190726-932c7-3cd82",
+        "note": "Service refill capacity stated as 14 L."
+      }
+    ],
+    "filterSlugs": [
+      "cat-3776969-oil",
+      "cat-5416956-fuel",
+      "cat-2656619-cabin",
+      "cat-2582829-breather"
+    ],
+    "couplerSlugs": [
+      "iso-16028-half-inch"
+    ],
+    "sources": [
+      "https://s7d2.scene7.com/is/content/Caterpillar/CM20190726-932c7-3cd82",
+      "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=X355&gid=17480622&pid=15970466&nc=1",
+      "https://parts.cat.com/en/catcorp/equipment/compact-track-loader/259D3-31/parts-diagram",
+      "https://parts.cat.com/en/catcorp/product/377-6969",
+      "https://parts.cat.com/en/catcorp/product/541-6956",
+      "https://parts.cat.com/en/catcorp/product/265-6619",
+      "https://shop.donaldson.com/store/en-as/search?Ntk=appid&st=app&Ntt=app537153&N=3024336853&equipmentModel=CATERPILLAR%20259D3"
+    ],
+    "fitmentNote": "Caterpillar's parts diagram requires serial-number lookup. Model/market/options and installed arrangement can change parts. Donaldson P583598 is listed for a 259D3/C3.3B DIT application as a hydraulic breather, but that is not evidence for other filter families."
+  },
+  {
+    "slug": "cat-262d3",
+    "make": "CAT",
+    "model": "262D3",
+    "machineType": "Skid steer loader",
+    "years": null,
+    "engineSlug": "cat-c3-3b-dit",
+    "engineModel": "Cat C3.3B DIT (turbo; confirm installed configuration)",
+    "ratedOperatingCapacity": "2,700 lb (1,225 kg)",
+    "operatingWeight": "8,296 lb (3,763 kg)",
+    "additionalSpecs": [
+      {
+        "label": "Gross power (SAE J1995:2014)",
+        "value": "74.3 hp (55.4 kW)",
+        "sourceUrl": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=T210&gid=155&pid=30056688548127&nc=1",
+        "context": null
+      },
+      {
+        "label": "Engine displacement",
+        "value": "203 in3 (3.3 L)",
+        "sourceUrl": "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=T210&gid=155&pid=30056688548127&nc=1",
+        "context": null
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [
+      {
+        "system": "Fuel tank",
+        "fluid": "Diesel fuel",
+        "capacityLiters": 105,
+        "intervalHours": null,
+        "sourceUrl": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190507-6f427-5c2f6",
+        "note": "Service refill capacity stated as 105 L."
+      },
+      {
+        "system": "Engine crankcase",
+        "fluid": "Engine oil",
+        "capacityLiters": 11,
+        "intervalHours": null,
+        "sourceUrl": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190507-6f427-5c2f6",
+        "note": "Service refill capacity stated as 11 L."
+      },
+      {
+        "system": "Hydraulic system",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 52,
+        "intervalHours": null,
+        "sourceUrl": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190507-6f427-5c2f6",
+        "note": "Service refill capacity stated as 52 L."
+      },
+      {
+        "system": "Cooling system",
+        "fluid": "Engine coolant",
+        "capacityLiters": 14,
+        "intervalHours": null,
+        "sourceUrl": "https://s7d2.scene7.com/is/content/Caterpillar/CM20190507-6f427-5c2f6",
+        "note": "Service refill capacity stated as 14 L."
+      }
+    ],
+    "filterSlugs": [
+      "cat-1106326-air",
+      "cat-3635819-fuel",
+      "donaldson-p828889-air",
+      "donaldson-p551042-oil",
+      "donaldson-p583997-fuel"
+    ],
+    "couplerSlugs": [
+      "iso-16028-half-inch"
+    ],
+    "sources": [
+      "https://h-cpc.cat.com/cmms/v2?&f=product&it=product&cid=406&lid=en&sc=T210&gid=155&pid=30056688548127&nc=1",
+      "https://parts.cat.com/en/catcorp/equipment/skid-steer-loader/262D3-31/shop-parts",
+      "https://parts.cat.com/en/catcorp/equipment/skid-steer-loader/262D3-31/parts-diagram",
+      "https://shop.donaldson.com/store/en-gu/search?Ntk=appid&st=app&Ntt=app445029&N=3024336853&equipmentModel=CATERPILLAR%20262D3",
+      "https://www2.wixfilters.com/Lookup/PartApplications.aspx?Part=24616",
+      "https://s7d2.scene7.com/is/content/Caterpillar/CM20190507-6f427-5c2f6"
+    ],
+    "fitmentNote": "CAT application shown by the cited brochure/product page is a 2019 Tier 4 Final configuration. Cat requires machine serial lookup; region, emissions, arrangement and options may change fitment. Donaldson catalog results include 262D3/C3.3B DIT model applications; exact OE-number equivalence is stated only where a source directly pairs the numbers."
+  },
+  {
+    "slug": "john-deere-333g",
+    "make": "John Deere",
+    "model": "333G",
+    "machineType": "Compact track loader",
+    "years": null,
+    "engineSlug": "yanmar-4tnv94fht",
+    "engineModel": "Yanmar 4TNV94FHT (cited 333G configuration; verify plate)",
+    "ratedOperatingCapacity": "3,700 lb (1,680 kg) at 35% tipping load with foundry bucket",
+    "operatingWeight": "12,100 lb (5,493 kg) with standard 450-mm (17.7-in.) tracks",
+    "additionalSpecs": [
+      {
+        "label": "Gross rated power",
+        "value": "100 hp (74.6 kW) at 2,500 rpm (ISO 14396)",
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/products/sync/DKAGCTL333-333G-compact-track-loader.pdf",
+        "context": null
+      },
+      {
+        "label": "Displacement",
+        "value": "3.1 L (186.3 cu. in.)",
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/products/sync/DKAGCTL333-333G-compact-track-loader.pdf",
+        "context": null
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [
+      {
+        "system": "Fuel tank",
+        "fluid": "Diesel fuel",
+        "capacityLiters": 114,
+        "intervalHours": null,
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/products/sync/DKAGCTL333-333G-compact-track-loader.pdf",
+        "note": "Refill capacity stated as 114 L (30 gal)."
+      },
+      {
+        "system": "Engine oil",
+        "fluid": "John Deere Plus-50 10W-30",
+        "capacityLiters": null,
+        "intervalHours": 500,
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/products/sync/DKAGCTL333-333G-compact-track-loader.pdf",
+        "note": "500-hour engine-oil-change interval is stated when John Deere Plus-50 oil and John Deere oil filter are used; capacity not stated."
+      }
+    ],
+    "filterSlugs": [
+      "jd-kv16429-air",
+      "jd-miu800650-oil",
+      "jd-miu802421-fuel",
+      "jd-at314164-hydro"
+    ],
+    "couplerSlugs": [
+      "iso-16028-half-inch"
+    ],
+    "sources": [
+      "https://www.deere.com/assets/pdfs/common/products/compact-track-loaders/Compact-Track-Loaders-G-Series-DKAGCTLL.pdf",
+      "https://www.deere.com/assets/pdfs/common/products/sync/DKAGCTL333-333G-compact-track-loader.pdf",
+      "https://www.deere.com/assets/pdfs/common/qrg/full-tree-skid-steer/333g314413.pdf",
+      "https://www.deere.com/assets/pdfs/common/qrg/333GE314413%20.pdf"
+    ],
+    "fitmentNote": "Deere replacement-parts guide used for these elements is scoped to PIN 1T0333G___E314413-387237. Confirm machine PIN and current catalog. WIX application listing for WP10175 did not supply a direct OE-number cross, so no WIX cross is asserted."
+  },
+  {
+    "slug": "takeuchi-tl12v2",
+    "make": "Takeuchi",
+    "model": "TL12V2",
+    "machineType": "Compact track loader",
+    "years": null,
+    "engineSlug": null,
+    "engineModel": "Verify on unit; cited sources differ on V3800 suffix",
+    "ratedOperatingCapacity": "4,107 lb (1,863 kg) at 35% tipping load",
+    "operatingWeight": "12,860 lb (5,835 kg) canopy configuration",
+    "additionalSpecs": [
+      {
+        "label": "Hydraulic system pressure",
+        "value": "3,481 psi (24.0 MPa)",
+        "sourceUrl": "https://drupal.takeuchi.prodsr.com/sites/default/files/_documents/tl12v2-trifold-brochure-oct_2022.pdf",
+        "context": null
+      },
+      {
+        "label": "Auxiliary flow",
+        "value": "23.2 gpm primary / 40.4 gpm high flow (optional)",
+        "sourceUrl": "https://drupal.takeuchi.prodsr.com/sites/default/files/_documents/tl12v2-trifold-brochure-oct_2022.pdf",
+        "context": null
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [],
+    "filterSlugs": [
+      "takeuchi-khh1c0-32430-oil",
+      "takeuchi-k1j301-43010-fuel",
+      "baldwin-bf46175-fuel"
+    ],
+    "couplerSlugs": [
+      "iso-16028-half-inch"
+    ],
+    "sources": [
+      "https://www.takeuchi-us.com/compact-track-loaders/tl12v2-track-loader",
+      "https://drupal.takeuchi.prodsr.com/sites/default/files/_documents/tl12v2-trifold-brochure-oct_2022.pdf",
+      "https://www.rentalex.com/wp-content/uploads/2022/11/PARTS-MANUAL-TL12V2-BR0Z001-4-0-SN-412000006-.pdf",
+      "https://ph.baldwinfilters.com/baldwin/en/product/baldwin-spin-on-fuel-filters/bf46175"
+    ],
+    "fitmentNote": "Cited Takeuchi brochure and parts manual vary on the V3800 engine suffix. Parts manual source covers TL12V2 serial 412000006 and up; check plate and current serial-specific parts list. High-flow auxiliary flow is optional."
+  },
+  {
+    "slug": "case-tr310b",
+    "make": "CASE",
+    "model": "TR310B",
+    "machineType": "Compact track loader",
+    "years": null,
+    "engineSlug": "case-f5hfl463a-g032",
+    "engineModel": "F5HFL463A*G032 (cited brochure; verify tag)",
+    "ratedOperatingCapacity": "3,100 lb (1,406 kg) at 50% tipping load",
+    "operatingWeight": null,
+    "additionalSpecs": [
+      {
+        "label": "Gross horsepower",
+        "value": "74 hp (55 kW)",
+        "sourceUrl": "https://www.casece.com/en-us/northamerica/products/compact-track-loaders/tr310b",
+        "context": null
+      },
+      {
+        "label": "Engine displacement",
+        "value": "207 in3 (3.4 L)",
+        "sourceUrl": "https://www.casece.com/en-us/northamerica/products/compact-track-loaders/tr310b",
+        "context": null
+      },
+      {
+        "label": "Auxiliary hydraulics",
+        "value": "3,050 psi (210 bar) at 24.2 gpm (91.5 L/min)",
+        "sourceUrl": "https://www.casece.com/en-us/northamerica/products/compact-track-loaders/tr310b",
+        "context": null
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [],
+    "filterSlugs": [
+      "case-47535939-oil",
+      "case-84412164-fuel",
+      "case-47710533-hydraulic",
+      "wix-wf10445-fuel"
+    ],
+    "couplerSlugs": [
+      "iso-16028-half-inch"
+    ],
+    "sources": [
+      "https://www.casece.com/en-us/northamerica/products/compact-track-loaders/tr310b",
+      "https://cnhi-p-001-delivery.sitecorecontenthub.cloud/api/public/content/c4c929c850d84c448201ef959851bce0?v=dcc6f126",
+      "https://www.mycnhstore.com/mx/es/caseih/category/filtros/filtro-de-aceite-de-motor/cn/smkt_mx_010_002_a",
+      "https://www.mycnhstore.com/mx/es/casece/category/filtros/filtro-de-combustible/cn/smkt_mx_010_003_e",
+      "https://www.mycnhstore.com/mx/es/casece/category/filtros/filtro-hidrulico/cn/smkt_mx_010_005_e",
+      "https://www2.wixfilters.com/Lookup/PartApplications.aspx?Part=WF10445"
+    ],
+    "fitmentNote": "The cited CASE/MyCNH application is TR310B Tier 4F, North America, 08/19-03/25. Confirm machine PIN/serial and engine plate. WIX WF10445 application listing includes TR310B; no exact CNH OEM-number cross is asserted without a direct pair."
+  },
+  {
+    "slug": "bobcat-s550",
+    "make": "Bobcat",
+    "model": "S550",
+    "machineType": "Skid steer loader",
+    "years": null,
+    "engineSlug": null,
+    "engineModel": null,
+    "ratedOperatingCapacity": "1750 lb",
+    "operatingWeight": "6213 lb (T4) / 6265 lb (iT4)",
+    "additionalSpecs": [
+      {
+        "label": "horsepower",
+        "value": "61 hp",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/loaders/skid-steer-loaders/non-current-models/s550",
+        "context": "S550 T4 and S550 iT4 official key specifications"
+      },
+      {
+        "label": "tipping load",
+        "value": "3500 lb",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/loaders/skid-steer-loaders/non-current-models/s550",
+        "context": "S550 T4 and S550 iT4 official key specifications"
+      },
+      {
+        "label": "auxiliary standard flow",
+        "value": "17.1 gpm",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/loaders/skid-steer-loaders/non-current-models/s550",
+        "context": "S550 T4 and S550 iT4 official key specifications"
+      },
+      {
+        "label": "overall width",
+        "value": "64.7 in",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/loaders/skid-steer-loaders/non-current-models/s550",
+        "context": "S550 T4 and S550 iT4 official key specifications"
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [],
+    "filterSlugs": [
+      "bobcat-6667352-fuel",
+      "bobcat-6675517-oil"
+    ],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.bobcat.com/na/en/equipment/loaders/skid-steer-loaders/non-current-models/s550",
+      "https://shop.bobcat.com/fuel-filter-with-water-separator-6667352",
+      "https://shop.bobcat.com/6675517-engine-oil-filter"
+    ],
+    "fitmentNote": "Official page labels this a non-current model; filter fitment remains serial/engine dependent."
+  },
+  {
+    "slug": "bobcat-s590",
+    "make": "Bobcat",
+    "model": "S590",
+    "machineType": "Skid steer loader",
+    "years": null,
+    "engineSlug": null,
+    "engineModel": null,
+    "ratedOperatingCapacity": "998 kg",
+    "operatingWeight": "3054 kg",
+    "additionalSpecs": [
+      {
+        "label": "tipping load",
+        "value": "1995 kg",
+        "sourceUrl": "https://www.bobcat.com/mea/en/equipment/loaders/skid-steer-loaders/s590",
+        "context": "official key specifications"
+      },
+      {
+        "label": "engine power",
+        "value": "49.2 kW",
+        "sourceUrl": "https://www.bobcat.com/mea/en/equipment/loaders/skid-steer-loaders/s590",
+        "context": "official key specifications"
+      },
+      {
+        "label": "lift height",
+        "value": "3 m",
+        "sourceUrl": "https://www.bobcat.com/mea/en/equipment/loaders/skid-steer-loaders/s590",
+        "context": "official key specifications"
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [],
+    "filterSlugs": [
+      "bobcat-6667352-fuel",
+      "bobcat-6675517-oil"
+    ],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.bobcat.com/mea/en/equipment/loaders/skid-steer-loaders/s590",
+      "https://shop.bobcat.com/fuel-filter-with-water-separator-6667352",
+      "https://shop.bobcat.com/6675517-engine-oil-filter"
+    ],
+    "fitmentNote": "Regional official page reports metric S590 values; filter fitment remains serial/engine dependent."
+  },
+  {
+    "slug": "bobcat-s770",
+    "make": "Bobcat",
+    "model": "S770",
+    "machineType": "Skid steer loader",
+    "years": "2012",
+    "engineSlug": null,
+    "engineModel": null,
+    "ratedOperatingCapacity": "3350 lb",
+    "operatingWeight": "9314 lb",
+    "additionalSpecs": [
+      {
+        "label": "horsepower",
+        "value": "92 hp",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/loaders/skid-steer-loaders/non-current-models/s770",
+        "context": "official key specifications"
+      },
+      {
+        "label": "tipping load",
+        "value": "6700 lb",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/loaders/skid-steer-loaders/non-current-models/s770",
+        "context": "official key specifications"
+      },
+      {
+        "label": "auxiliary standard flow",
+        "value": "23 gpm",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/loaders/skid-steer-loaders/non-current-models/s770",
+        "context": "official key specifications"
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [],
+    "filterSlugs": [
+      "bobcat-6667352-fuel"
+    ],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.bobcat.com/na/en/equipment/loaders/skid-steer-loaders/non-current-models/s770",
+      "https://shop.bobcat.com/fuel-filter-with-water-separator-6667352"
+    ],
+    "fitmentNote": "Official page documents production year 2012; filter fitment remains serial/engine dependent."
+  },
+  {
+    "slug": "bobcat-t650",
+    "make": "Bobcat",
+    "model": "T650",
+    "machineType": "Compact track loader",
+    "years": null,
+    "engineSlug": null,
+    "engineModel": null,
+    "ratedOperatingCapacity": "2570 lb",
+    "operatingWeight": "9440 lb (listed T650) / 8990 lb (T650) / 8980 lb (T650 2026)",
+    "additionalSpecs": [
+      {
+        "label": "horsepower",
+        "value": "74.3 hp (listed T650) / 74 hp",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/loaders/compact-track-loaders/non-current-models/t650",
+        "context": "official key specifications show multiple T650 configurations"
+      },
+      {
+        "label": "auxiliary standard flow",
+        "value": "23 gpm",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/loaders/compact-track-loaders/non-current-models/t650",
+        "context": "official key specifications"
+      },
+      {
+        "label": "auxiliary high flow",
+        "value": "30.5 gpm",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/loaders/compact-track-loaders/non-current-models/t650",
+        "context": "official key specifications"
+      },
+      {
+        "label": "auxiliary system pressure",
+        "value": "3500 psi",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/loaders/compact-track-loaders/non-current-models/t650",
+        "context": "official key specifications"
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [],
+    "filterSlugs": [
+      "bobcat-6667352-fuel"
+    ],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.bobcat.com/na/en/equipment/loaders/compact-track-loaders/non-current-models/t650",
+      "https://shop.bobcat.com/fuel-filter-with-water-separator-6667352"
+    ],
+    "fitmentNote": "Official page shows multiple configurations and a 2026 row; do not use one weight as a universal serial range."
+  },
+  {
+    "slug": "bobcat-t66",
+    "make": "Bobcat",
+    "model": "T66",
+    "machineType": "Compact track loader",
+    "years": null,
+    "engineSlug": null,
+    "engineModel": null,
+    "ratedOperatingCapacity": "2450 lb",
+    "operatingWeight": "8840 lb",
+    "additionalSpecs": [
+      {
+        "label": "horsepower",
+        "value": "74 hp",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/loaders/compact-track-loaders/non-current-models/t66",
+        "context": "official key specifications"
+      },
+      {
+        "label": "ROC solid undercarriage",
+        "value": "2400 lb",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/loaders/compact-track-loaders/non-current-models/t66",
+        "context": "official key specifications"
+      },
+      {
+        "label": "auxiliary standard flow",
+        "value": "17.6 gpm",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/loaders/compact-track-loaders/non-current-models/t66",
+        "context": "official key specifications"
+      },
+      {
+        "label": "auxiliary high flow",
+        "value": "26.9 gpm",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/loaders/compact-track-loaders/non-current-models/t66",
+        "context": "official key specifications"
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [],
+    "filterSlugs": [],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.bobcat.com/na/en/equipment/loaders/compact-track-loaders/non-current-models/t66"
+    ],
+    "fitmentNote": "Official page labels this a non-current model; no assigned filter was added without explicit fitment evidence."
+  },
+  {
+    "slug": "bobcat-t870",
+    "make": "Bobcat",
+    "model": "T870",
+    "machineType": "Compact track loader",
+    "years": null,
+    "engineSlug": null,
+    "engineModel": null,
+    "ratedOperatingCapacity": "3650 lb",
+    "operatingWeight": "12925 lb",
+    "additionalSpecs": [
+      {
+        "label": "horsepower",
+        "value": "100 hp",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/loaders/compact-track-loaders/non-current-models/t870",
+        "context": "official key specifications"
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [],
+    "filterSlugs": [
+      "bobcat-6667352-fuel"
+    ],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.bobcat.com/na/en/equipment/loaders/compact-track-loaders/non-current-models/t870",
+      "https://shop.bobcat.com/fuel-filter-with-water-separator-6667352"
+    ],
+    "fitmentNote": "Official North America page reports 100 hp, 3650 lb ROC and 12925 lb operating weight."
+  },
+  {
+    "slug": "bobcat-e42",
+    "make": "Bobcat",
+    "model": "E42",
+    "machineType": "Mini excavator",
+    "years": null,
+    "engineSlug": "bobcat-d18",
+    "engineModel": "D18 (US configurations; other listed variants are V2403-M-DI-E3B-BC-5 and D24NAP)",
+    "ratedOperatingCapacity": null,
+    "operatingWeight": "9830 lb (D18 configurations); 9246 lb (other listed configurations)",
+    "additionalSpecs": [
+      {
+        "label": "horsepower",
+        "value": "42.6 hp (D18 configurations); 41.8 hp and 42.7 hp other listed variants",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/non-current-models/e42",
+        "context": "official key specifications"
+      },
+      {
+        "label": "standard arm digging force",
+        "value": "5820 lbf (D18 configurations)",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/non-current-models/e42",
+        "context": "official key specifications"
+      },
+      {
+        "label": "bucket digging force",
+        "value": "9601 lbf (D18 configurations)",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/non-current-models/e42",
+        "context": "official key specifications"
+      },
+      {
+        "label": "maximum standard-arm dig depth",
+        "value": "124.5 in (D18 configurations)",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/non-current-models/e42",
+        "context": "official key specifications"
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [],
+    "filterSlugs": [
+      "bobcat-6667352-fuel",
+      "bobcat-6675517-oil"
+    ],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/non-current-models/e42",
+      "https://shop.bobcat.com/fuel-filter-with-water-separator-6667352",
+      "https://shop.bobcat.com/6675517-engine-oil-filter"
+    ],
+    "fitmentNote": "The official page lists multiple engine/configuration variants; D18 is represented separately as an engine record."
+  },
+  {
+    "slug": "bobcat-e50",
+    "make": "Bobcat",
+    "model": "E50",
+    "machineType": "Mini excavator",
+    "years": null,
+    "engineSlug": "bobcat-d18",
+    "engineModel": "D18 (US configurations; other listed variants are D24NAP and V2403-M-DI-TE3B-BC-4)",
+    "ratedOperatingCapacity": null,
+    "operatingWeight": "11876 lb (D18 configurations); 10677 lb (other listed configurations)",
+    "additionalSpecs": [
+      {
+        "label": "horsepower",
+        "value": "49.7 hp (D18 configurations); 49.8 hp and 48.8 hp other listed variants",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/non-current-models/e50",
+        "context": "official key specifications"
+      },
+      {
+        "label": "standard arm digging force",
+        "value": "6987 lbf (D18 configurations)",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/non-current-models/e50",
+        "context": "official key specifications"
+      },
+      {
+        "label": "bucket digging force",
+        "value": "9511 lbf (D18 configurations)",
+        "sourceUrl": "https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/non-current-models/e50",
+        "context": "official key specifications"
+      },
+      {
+        "label": "fuel tank",
+        "value": "79.9 L",
+        "sourceUrl": "https://assets.bobcat.com/products/compact-excavators/specifications/E50-Specification-iTier4-EN%20_02.pdf",
+        "context": "E50 iTier4 specification PDF"
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [
+      {
+        "system": "Fuel",
+        "fluid": "Diesel fuel",
+        "capacityLiters": 79.9,
+        "intervalHours": null,
+        "sourceUrl": "https://assets.bobcat.com/products/compact-excavators/specifications/E50-Specification-iTier4-EN%20_02.pdf",
+        "note": "E50 specification PDF states fuel tank 79.9 L; fluid type and service interval are not stated there."
+      }
+    ],
+    "filterSlugs": [
+      "bobcat-6667352-fuel",
+      "bobcat-6675517-oil"
+    ],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/non-current-models/e50",
+      "https://assets.bobcat.com/products/compact-excavators/specifications/E50-Specification-iTier4-EN%20_02.pdf",
+      "https://shop.bobcat.com/fuel-filter-with-water-separator-6667352",
+      "https://shop.bobcat.com/6675517-engine-oil-filter"
+    ],
+    "fitmentNote": "The official page lists multiple engine/configuration variants; D18 is represented separately as an engine record."
+  },
+  {
+    "slug": "cat-236d3",
+    "make": "Caterpillar",
+    "model": "236D3",
+    "machineType": "Skid steer loader",
+    "years": null,
+    "engineSlug": "cat-c2-2",
+    "engineModel": "Cat C2.2 (turbo)",
+    "ratedOperatingCapacity": "820 kg (1,808 lb)",
+    "operatingWeight": "2,979 kg (6,568 lb)",
+    "additionalSpecs": [
+      {
+        "label": "Gross power",
+        "value": "50.1 kW (67.2 hp) SAE J1995:2014",
+        "sourceUrl": "https://www.cat.com/en_US/products/new/equipment/skid-steer-and-compact-track-loaders/skid-steer-loaders/30056688546281.html",
+        "context": "Product specifications"
+      },
+      {
+        "label": "Displacement",
+        "value": "2.2 L (134 in3)",
+        "sourceUrl": "https://www.cat.com/en_US/products/new/equipment/skid-steer-and-compact-track-loaders/skid-steer-loaders/30056688546281.html",
+        "context": "Engine specification"
+      },
+      {
+        "label": "ROC with optional counterweight",
+        "value": "910 kg (2,000 lb)",
+        "sourceUrl": "https://www.cat.com/en_US/products/new/equipment/skid-steer-and-compact-track-loaders/skid-steer-loaders/30056688546281.html",
+        "context": "Operating specifications"
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [
+      {
+        "system": "Cooling system",
+        "fluid": "Engine coolant",
+        "capacityLiters": 14,
+        "intervalHours": null,
+        "sourceUrl": "https://www.cat.com/en_US/products/new/equipment/skid-steer-and-compact-track-loaders/skid-steer-loaders/30056688546281.html",
+        "note": "Service refill capacity"
+      },
+      {
+        "system": "Engine crankcase",
+        "fluid": "Engine oil",
+        "capacityLiters": 11,
+        "intervalHours": null,
+        "sourceUrl": "https://www.cat.com/en_US/products/new/equipment/skid-steer-and-compact-track-loaders/skid-steer-loaders/30056688546281.html",
+        "note": "Service refill capacity"
+      },
+      {
+        "system": "Fuel tank",
+        "fluid": "Diesel fuel",
+        "capacityLiters": 94,
+        "intervalHours": null,
+        "sourceUrl": "https://www.cat.com/en_US/products/new/equipment/skid-steer-and-compact-track-loaders/skid-steer-loaders/30056688546281.html",
+        "note": "Service refill capacity"
+      },
+      {
+        "system": "Hydraulic system",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 50,
+        "intervalHours": null,
+        "sourceUrl": "https://www.cat.com/en_US/products/new/equipment/skid-steer-and-compact-track-loaders/skid-steer-loaders/30056688546281.html",
+        "note": "Service refill capacity"
+      },
+      {
+        "system": "Hydraulic tank",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 39,
+        "intervalHours": null,
+        "sourceUrl": "https://www.cat.com/en_US/products/new/equipment/skid-steer-and-compact-track-loaders/skid-steer-loaders/30056688546281.html",
+        "note": "Service refill capacity"
+      }
+    ],
+    "filterSlugs": [
+      "cat-5416956-fuel",
+      "cat-3776969-oil",
+      "cat-1106331-air",
+      "cat-4373512-dpf"
+    ],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.cat.com/en_US/products/new/equipment/skid-steer-and-compact-track-loaders/skid-steer-loaders/30056688546281.html",
+      "https://parts.cat.com/en/catcorp/equipment/skid-steer-loader/236D3-31/parts-diagram"
+    ],
+    "fitmentNote": "CAT product page and CAT parts diagram opened; filter fitment is catalog/configuration dependent."
+  },
+  {
+    "slug": "cat-249d3",
+    "make": "Caterpillar",
+    "model": "249D3",
+    "machineType": "Compact track loader",
+    "years": null,
+    "engineSlug": null,
+    "engineModel": null,
+    "ratedOperatingCapacity": null,
+    "operatingWeight": null,
+    "additionalSpecs": [],
+    "serialBreaks": [],
+    "fluidSpecs": [],
+    "filterSlugs": [
+      "cat-5416956-fuel"
+    ],
+    "couplerSlugs": [],
+    "sources": [
+      "https://parts.cat.com/en/catcorp/product/541-6956"
+    ],
+    "fitmentNote": "CAT filter product page explicitly lists 249D3 as compatible; machine performance specifications were not retained without an opened model-specific CAT specification page."
+  },
+  {
+    "slug": "cat-279d3",
+    "make": "Caterpillar",
+    "model": "279D3",
+    "machineType": "Compact track loader",
+    "years": null,
+    "engineSlug": null,
+    "engineModel": null,
+    "ratedOperatingCapacity": null,
+    "operatingWeight": null,
+    "additionalSpecs": [],
+    "serialBreaks": [],
+    "fluidSpecs": [],
+    "filterSlugs": [
+      "cat-5416956-fuel",
+      "cat-3776969-oil",
+      "cat-1106331-air"
+    ],
+    "couplerSlugs": [],
+    "sources": [
+      "https://parts.cat.com/en/catcorp/product/541-6956",
+      "https://parts.cat.com/en/catcorp/product/377-6969",
+      "https://parts.cat.com/en/catcorp/product/110-6331"
+    ],
+    "fitmentNote": "CAT product pages explicitly list 279D3 for these filters."
+  },
+  {
+    "slug": "cat-299d3",
+    "make": "Caterpillar",
+    "model": "299D3",
+    "machineType": "Compact track loader",
+    "years": null,
+    "engineSlug": null,
+    "engineModel": null,
+    "ratedOperatingCapacity": null,
+    "operatingWeight": null,
+    "additionalSpecs": [],
+    "serialBreaks": [],
+    "fluidSpecs": [],
+    "filterSlugs": [
+      "cat-5416956-fuel",
+      "cat-3776969-oil",
+      "cat-1106331-air",
+      "cat-4373512-dpf"
+    ],
+    "couplerSlugs": [],
+    "sources": [
+      "https://parts.cat.com/en/catcorp/equipment/compact-track-loader/299D3-31/parts-diagram",
+      "https://parts.cat.com/en/catcorp/product/541-6956",
+      "https://parts.cat.com/en/catcorp/product/377-6969",
+      "https://parts.cat.com/en/catcorp/product/110-6331"
+    ],
+    "fitmentNote": "CAT parts diagram opened for 299D3; CAT product pages explicitly list 299D3 for the service filters."
+  },
+  {
+    "slug": "cat-303-5e2-cr",
+    "make": "Caterpillar",
+    "model": "303.5E2 CR",
+    "machineType": "Mini excavator",
+    "years": null,
+    "engineSlug": "cat-c1-7",
+    "engineModel": "Cat C1.7",
+    "ratedOperatingCapacity": null,
+    "operatingWeight": "3,860 kg (8,510 lb)",
+    "additionalSpecs": [
+      {
+        "label": "Displacement",
+        "value": "1.7 L (104 in3)",
+        "sourceUrl": "https://s7d2.scene7.com/is/content/Caterpillar/CM20151207-45447-52782",
+        "context": "Engine specification"
+      },
+      {
+        "label": "Rated net power",
+        "value": "17.5 kW (23.5 hp) at 2,200 rpm",
+        "sourceUrl": "https://s7d2.scene7.com/is/content/Caterpillar/CM20151207-45447-52782",
+        "context": "Engine specification"
+      },
+      {
+        "label": "Operating weight variants",
+        "value": "Canopy 3,675-3,706 kg; cab 3,860-3,891 kg depending on stick",
+        "sourceUrl": "https://s7d2.scene7.com/is/content/Caterpillar/CM20151207-45447-52782",
+        "context": "Weights include counterweight, rubber tracks, bucket, operator, full fuel and auxiliary lines"
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [
+      {
+        "system": "Cooling system",
+        "fluid": "Engine coolant",
+        "capacityLiters": 5.5,
+        "intervalHours": null,
+        "sourceUrl": "https://s7d2.scene7.com/is/content/Caterpillar/CM20151207-45447-52782",
+        "note": "Service refill capacity"
+      },
+      {
+        "system": "Engine oil",
+        "fluid": "Engine oil",
+        "capacityLiters": 7,
+        "intervalHours": 500,
+        "sourceUrl": "https://s7d2.scene7.com/is/content/Caterpillar/CM20151207-45447-52782",
+        "note": "Specalog states 500 hour engine oil and filter change period"
+      },
+      {
+        "system": "Fuel tank",
+        "fluid": "Diesel fuel",
+        "capacityLiters": 46,
+        "intervalHours": null,
+        "sourceUrl": "https://s7d2.scene7.com/is/content/Caterpillar/CM20151207-45447-52782",
+        "note": "Service refill capacity"
+      },
+      {
+        "system": "Hydraulic tank",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 42.3,
+        "intervalHours": null,
+        "sourceUrl": "https://s7d2.scene7.com/is/content/Caterpillar/CM20151207-45447-52782",
+        "note": "Service refill capacity"
+      },
+      {
+        "system": "Hydraulic system",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 65,
+        "intervalHours": null,
+        "sourceUrl": "https://s7d2.scene7.com/is/content/Caterpillar/CM20151207-45447-52782",
+        "note": "Service refill capacity"
+      }
+    ],
+    "filterSlugs": [
+      "cat-5759920-kit",
+      "cat-2658579-fuel-strainer",
+      "cat-2845686-cabin",
+      "cat-3776969-oil"
+    ],
+    "couplerSlugs": [],
+    "sources": [
+      "https://s7d2.scene7.com/is/content/Caterpillar/CM20151207-45447-52782",
+      "https://parts.cat.com/en/catcorp/product/575-9920",
+      "https://parts.cat.com/en/catcorp/product/265-8579",
+      "https://parts.cat.com/en/catcorp/product/284-5686",
+      "https://parts.cat.com/en/catcorp/product/377-6969"
+    ],
+    "fitmentNote": "CAT specalog and CAT parts product pages opened; weights vary by canopy/cab and stick."
+  },
+  {
+    "slug": "cat-305-5e2-cr",
+    "make": "Caterpillar",
+    "model": "305.5E2 CR",
+    "machineType": "Mini excavator",
+    "years": null,
+    "engineSlug": "cat-c2-4",
+    "engineModel": "Cat C2.4",
+    "ratedOperatingCapacity": null,
+    "operatingWeight": "5,380 kg (11,861 lb)",
+    "additionalSpecs": [
+      {
+        "label": "Displacement",
+        "value": "2.4 L (146 in3)",
+        "sourceUrl": "https://s7d2.scene7.com/is/content/Caterpillar/C10790354",
+        "context": "Engine specification"
+      },
+      {
+        "label": "Rated net power",
+        "value": "32.9 kW (44.1 hp) at 2,200 rpm",
+        "sourceUrl": "https://s7d2.scene7.com/is/content/Caterpillar/C10790354",
+        "context": "Engine specification"
+      },
+      {
+        "label": "Operating weight variants",
+        "value": "Canopy 5,217-5,259 kg; cab 5,380-5,423 kg depending on stick",
+        "sourceUrl": "https://s7d2.scene7.com/is/content/Caterpillar/C10790354",
+        "context": "Weights include counterweight, rubber tracks, bucket, operator, full fuel and auxiliary lines"
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [
+      {
+        "system": "Cooling system",
+        "fluid": "Engine coolant",
+        "capacityLiters": 10.5,
+        "intervalHours": null,
+        "sourceUrl": "https://s7d2.scene7.com/is/content/Caterpillar/C10790354",
+        "note": "Service refill capacity"
+      },
+      {
+        "system": "Engine oil",
+        "fluid": "Engine oil",
+        "capacityLiters": 9.5,
+        "intervalHours": 500,
+        "sourceUrl": "https://s7d2.scene7.com/is/content/Caterpillar/C10790354",
+        "note": "Specalog states 500 hour engine oil and filter change period"
+      },
+      {
+        "system": "Fuel tank",
+        "fluid": "Diesel fuel",
+        "capacityLiters": 63,
+        "intervalHours": null,
+        "sourceUrl": "https://s7d2.scene7.com/is/content/Caterpillar/C10790354",
+        "note": "Service refill capacity"
+      },
+      {
+        "system": "Hydraulic tank",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 68.3,
+        "intervalHours": null,
+        "sourceUrl": "https://s7d2.scene7.com/is/content/Caterpillar/C10790354",
+        "note": "Service refill capacity"
+      },
+      {
+        "system": "Hydraulic system",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 78,
+        "intervalHours": null,
+        "sourceUrl": "https://s7d2.scene7.com/is/content/Caterpillar/C10790354",
+        "note": "Service refill capacity"
+      }
+    ],
+    "filterSlugs": [
+      "cat-5759920-kit",
+      "cat-2658579-fuel-strainer",
+      "cat-2845686-cabin",
+      "cat-3776969-oil"
+    ],
+    "couplerSlugs": [],
+    "sources": [
+      "https://s7d2.scene7.com/is/content/Caterpillar/C10790354",
+      "https://parts.cat.com/en/catcorp/product/575-9920",
+      "https://parts.cat.com/en/catcorp/product/265-8579",
+      "https://parts.cat.com/en/catcorp/product/284-5686",
+      "https://parts.cat.com/en/catcorp/product/377-6969"
+    ],
+    "fitmentNote": "CAT specalog and CAT parts product pages opened; weights vary by canopy/cab and stick."
+  },
+  {
+    "slug": "kubota-ssv65",
+    "make": "Kubota",
+    "model": "SSV65",
+    "machineType": "Skid steer loader",
+    "years": null,
+    "engineSlug": "kubota-v2607-cr-te4",
+    "engineModel": "V2607-CR-TE4",
+    "ratedOperatingCapacity": "885 kg (1,951 lb)",
+    "operatingWeight": "3,080 kg (6,790 lb)",
+    "additionalSpecs": [
+      {
+        "label": "engine displacement liters",
+        "value": "2.615",
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/skid-steer-loaders.pdf?sfvrsn=449e7440_4",
+        "context": "159.7 cu in / 2615 cc."
+      },
+      {
+        "label": "gross horsepower",
+        "value": "64.0",
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/skid-steer-loaders.pdf?sfvrsn=449e7440_4",
+        "context": "Specification table."
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [
+      {
+        "system": "Fuel",
+        "fluid": "Diesel fuel",
+        "capacityLiters": 96,
+        "intervalHours": null,
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/skid-steer-loaders.pdf?sfvrsn=449e7440_4",
+        "note": "Fuel tank capacity."
+      }
+    ],
+    "filterSlugs": [
+      "baldwin-pf46278-fuel"
+    ],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.kubotausa.com/docs/default-source/brochure-sheets/skid-steer-loaders.pdf?sfvrsn=449e7440_4"
+    ],
+    "fitmentNote": "Baldwin confirms PF46278 application."
+  },
+  {
+    "slug": "kubota-ssv75",
+    "make": "Kubota",
+    "model": "SSV75",
+    "machineType": "Skid steer loader",
+    "years": null,
+    "engineSlug": "kubota-v3307-cr-te4",
+    "engineModel": "V3307-CR-TE4",
+    "ratedOperatingCapacity": "1,220 kg (2,690 lb)",
+    "operatingWeight": "3,700 kg (8,157 lb)",
+    "additionalSpecs": [
+      {
+        "label": "engine displacement liters",
+        "value": "3.331",
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/skid-steer-loaders.pdf?sfvrsn=449e7440_4",
+        "context": "203.3 cu in / 3331 cc."
+      },
+      {
+        "label": "gross horsepower",
+        "value": "74.3",
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/skid-steer-loaders.pdf?sfvrsn=449e7440_4",
+        "context": "Specification table."
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [
+      {
+        "system": "Fuel",
+        "fluid": "Diesel fuel",
+        "capacityLiters": 102,
+        "intervalHours": null,
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/skid-steer-loaders.pdf?sfvrsn=449e7440_4",
+        "note": "Fuel tank capacity."
+      }
+    ],
+    "filterSlugs": [
+      "baldwin-pf46278-fuel"
+    ],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.kubotausa.com/docs/default-source/brochure-sheets/skid-steer-loaders.pdf?sfvrsn=449e7440_4"
+    ],
+    "fitmentNote": "Baldwin confirms PF46278 application."
+  },
+  {
+    "slug": "kubota-svl95-2s",
+    "make": "Kubota",
+    "model": "SVL95-2s",
+    "machineType": "Compact track loader",
+    "years": null,
+    "engineSlug": "kubota-v3800-tief4",
+    "engineModel": "V3800-TIEF4",
+    "ratedOperatingCapacity": null,
+    "operatingWeight": null,
+    "additionalSpecs": [
+      {
+        "label": "gross horsepower",
+        "value": "87.0",
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/svl97-final-2021.pdf?sfvrsn=912ff6c5_4",
+        "context": "Kubota SVL brochure family reference and Baldwin application guide."
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [],
+    "filterSlugs": [
+      "baldwin-pf46278-fuel"
+    ],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.kubotausa.com/docs/default-source/brochure-sheets/svl97-final-2021.pdf?sfvrsn=912ff6c5_4",
+      "https://www.baldwinfilters.com/content/dam/Parker-com/Literature/EMAM/EMAM_Baldwin_Product_Picks_PF46278.pdf"
+    ],
+    "fitmentNote": "Model-specific ROC/weight not separately confirmed."
+  },
+  {
+    "slug": "kubota-svl97-2",
+    "make": "Kubota",
+    "model": "SVL97-2",
+    "machineType": "Compact track loader",
+    "years": null,
+    "engineSlug": "kubota-v3800-tief4",
+    "engineModel": "V3800-TIEF4",
+    "ratedOperatingCapacity": "1,451 kg (3,199 lb)",
+    "operatingWeight": "5,125 kg (11,299 lb)",
+    "additionalSpecs": [
+      {
+        "label": "gross horsepower",
+        "value": "96.4",
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/svl97-final-2021.pdf?sfvrsn=912ff6c5_4",
+        "context": "Specification table."
+      },
+      {
+        "label": "auxiliary hydraulic flow liters per minute",
+        "value": "152",
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/svl97-final-2021.pdf?sfvrsn=912ff6c5_4",
+        "context": "High auxiliary flow."
+      },
+      {
+        "label": "hydraulic pressure psi",
+        "value": "3553",
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/svl97-final-2021.pdf?sfvrsn=912ff6c5_4",
+        "context": "Auxiliary pressure."
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [
+      {
+        "system": "Hydraulic system",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 68,
+        "intervalHours": null,
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/svl97-final-2021.pdf?sfvrsn=912ff6c5_4",
+        "note": "Service refill."
+      },
+      {
+        "system": "Fuel",
+        "fluid": "Diesel fuel",
+        "capacityLiters": 109,
+        "intervalHours": null,
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/svl97-final-2021.pdf?sfvrsn=912ff6c5_4",
+        "note": "Fuel tank."
+      },
+      {
+        "system": "Def",
+        "fluid": "Diesel exhaust fluid",
+        "capacityLiters": 13,
+        "intervalHours": null,
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/svl97-final-2021.pdf?sfvrsn=912ff6c5_4",
+        "note": "DEF tank."
+      }
+    ],
+    "filterSlugs": [
+      "baldwin-pf46278-fuel",
+      "kubota-hh1c0-32430-oil",
+      "kubota-hhta0-59900-hydraulic",
+      "kubota-59700-26112-air",
+      "kubota-55231-26150-air-inner"
+    ],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.kubotausa.com/docs/default-source/brochure-sheets/svl97-final-2021.pdf?sfvrsn=912ff6c5_4",
+      "https://shop.kubotausa.com/oemcatalogs/c/kubota_track_loaders_s_svl97_2_v3800_pn_1j586_00002/kubota_frequently_used_parts-frequently_used_parts",
+      "https://www.baldwinfilters.com/content/dam/Parker-com/Literature/EMAM/EMAM_Baldwin_Product_Picks_PF46278.pdf"
+    ],
+    "fitmentNote": "OEM catalog and Baldwin confirm fitment."
+  },
+  {
+    "slug": "kubota-kx057-4",
+    "make": "Kubota",
+    "model": "KX057-4",
+    "machineType": "Mini excavator",
+    "years": null,
+    "engineSlug": "kubota-v2607-cr-te4",
+    "engineModel": "V2607-CR-E4",
+    "ratedOperatingCapacity": null,
+    "operatingWeight": "5,625 kg (12,401 lb)",
+    "additionalSpecs": [
+      {
+        "label": "gross horsepower",
+        "value": "47.6",
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/kx057.pdf?sfvrsn=caf9156a_4",
+        "context": "Specification table."
+      },
+      {
+        "label": "hydraulic reservoir liters",
+        "value": "45",
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/kx057.pdf?sfvrsn=caf9156a_4",
+        "context": "Reservoir capacity."
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [
+      {
+        "system": "Hydraulic oil reservoir",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 45,
+        "intervalHours": null,
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/kx057.pdf?sfvrsn=caf9156a_4",
+        "note": "Reservoir."
+      },
+      {
+        "system": "Hydraulic system",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 79,
+        "intervalHours": null,
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/kx057.pdf?sfvrsn=caf9156a_4",
+        "note": "System."
+      },
+      {
+        "system": "Fuel",
+        "fluid": "Diesel fuel",
+        "capacityLiters": 75,
+        "intervalHours": null,
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/kx057.pdf?sfvrsn=caf9156a_4",
+        "note": "Fuel reservoir."
+      }
+    ],
+    "filterSlugs": [
+      "baldwin-pf46278-fuel",
+      "kubota-r1411-64930-hydraulic"
+    ],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.kubotausa.com/docs/default-source/brochure-sheets/kx057.pdf?sfvrsn=caf9156a_4",
+      "https://shop.kubotausa.com/oemparts/a/kub/6606c103be51a6c1fd1b7acc/c50400-oil-filter",
+      "https://www.baldwinfilters.com/content/dam/Parker-com/Literature/EMAM/EMAM_Baldwin_Product_Picks_PF46278.pdf"
+    ],
+    "fitmentNote": "Kubota and Baldwin pages confirm specifications/fitment."
+  },
+  {
+    "slug": "kubota-u35-4",
+    "make": "Kubota",
+    "model": "U35-4",
+    "machineType": "Mini excavator",
+    "years": null,
+    "engineSlug": "kubota-d1703m-di-e4",
+    "engineModel": "D1703M-DI-E4",
+    "ratedOperatingCapacity": null,
+    "operatingWeight": "3,845 kg (8,477 lb)",
+    "additionalSpecs": [
+      {
+        "label": "gross horsepower",
+        "value": "24.8",
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/u35.pdf",
+        "context": "Specification table."
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [
+      {
+        "system": "Hydraulic oil reservoir",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 44.6,
+        "intervalHours": null,
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/u35.pdf",
+        "note": "Reservoir."
+      },
+      {
+        "system": "Hydraulic system",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 61,
+        "intervalHours": null,
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/u35.pdf",
+        "note": "System."
+      },
+      {
+        "system": "Fuel",
+        "fluid": "Diesel fuel",
+        "capacityLiters": 46.9,
+        "intervalHours": null,
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/u35.pdf",
+        "note": "Fuel reservoir."
+      }
+    ],
+    "filterSlugs": [
+      "kubota-hh151-32430-oil",
+      "kubota-11151-41350-fuel",
+      "kubota-v0511-65150-hydraulic",
+      "kubota-68773-62210-strainer"
+    ],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.kubotausa.com/docs/default-source/brochure-sheets/u35.pdf",
+      "https://shop.kubotausa.com/oemparts/a/kub/6606c762be51a6c1fd1b85a4/000000-filter-and-fluid-capacity"
+    ],
+    "fitmentNote": "Official U35-4 OEM catalog."
+  },
+  {
+    "slug": "kubota-l3902",
+    "make": "Kubota",
+    "model": "L3902",
+    "machineType": "Compact tractor",
+    "years": null,
+    "engineSlug": "kubota-l3902-engine",
+    "engineModel": null,
+    "ratedOperatingCapacity": null,
+    "operatingWeight": "1,495 kg (3,296 lb)",
+    "additionalSpecs": [
+      {
+        "label": "engine displacement liters",
+        "value": "2.434",
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/l02-brochure94d1fc18-71d8-40e0-b75a-1b8f1a52a115.pdf",
+        "context": "148.5 cu in / 2434 cc, 3 cylinders."
+      },
+      {
+        "label": "gross horsepower",
+        "value": "37.5",
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/l02-brochure94d1fc18-71d8-40e0-b75a-1b8f1a52a115.pdf",
+        "context": "Specification table."
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [],
+    "filterSlugs": [],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.kubotausa.com/docs/default-source/brochure-sheets/l02-brochure94d1fc18-71d8-40e0-b75a-1b8f1a52a115.pdf"
+    ],
+    "fitmentNote": "Engine data only where unambiguous."
+  },
+  {
+    "slug": "kubota-l4701",
+    "make": "Kubota",
+    "model": "L4701",
+    "machineType": "Compact tractor",
+    "years": null,
+    "engineSlug": "kubota-l4701-engine",
+    "engineModel": null,
+    "ratedOperatingCapacity": null,
+    "operatingWeight": "1,500 kg (3,307 lb)",
+    "additionalSpecs": [
+      {
+        "label": "engine displacement liters",
+        "value": "2.434",
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/l4701-brochure3fbb0fca2191441cb174488574ff11e0.pdf?sfvrsn=562a4b36_8",
+        "context": "148.5 cu in / 2434 cc, 4 cylinders."
+      },
+      {
+        "label": "gross horsepower",
+        "value": "47.3",
+        "sourceUrl": "https://www.kubotausa.com/docs/default-source/brochure-sheets/l4701-brochure3fbb0fca2191441cb174488574ff11e0.pdf?sfvrsn=562a4b36_8",
+        "context": "Specification table."
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [],
+    "filterSlugs": [],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.kubotausa.com/docs/default-source/brochure-sheets/l4701-brochure3fbb0fca2191441cb174488574ff11e0.pdf?sfvrsn=562a4b36_8"
+    ],
+    "fitmentNote": "Engine data only where unambiguous."
+  },
+  {
+    "slug": "john-deere-317g",
+    "make": "John Deere",
+    "model": "317G",
+    "machineType": "Compact track loader",
+    "years": null,
+    "engineSlug": "yanmar-4tnv86cht",
+    "engineModel": "Yanmar 4TNV86CHT",
+    "ratedOperatingCapacity": "965 kg (2,125 lb) at 35% tipping load",
+    "operatingWeight": "3824 kg (8,423 lb) with standard 320-mm track; 3942 kg (8,683 lb) with optional 400-mm track",
+    "additionalSpecs": [
+      {
+        "label": "Tipping load",
+        "value": "2756 kg (6,070 lb)",
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/products/sync/DKAGCTL317-317G-compact-track-loader.pdf",
+        "context": "317G compact track loader specifications"
+      },
+      {
+        "label": "Fuel tank",
+        "value": "71 L (19 gal.)",
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/products/sync/DKAGCTL317-317G-compact-track-loader.pdf",
+        "context": "Serviceability refill capacities"
+      },
+      {
+        "label": "Hydraulic system pressure at couplers",
+        "value": "23,787 kPa (3,450 psi)",
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/products/sync/DKAGCTL317-317G-compact-track-loader.pdf",
+        "context": "Hydraulics"
+      }
+    ],
+    "serialBreaks": [
+      {
+        "from": "1T0317G___J366358",
+        "to": null,
+        "affectedParts": [
+          "filters",
+          "fluids"
+        ],
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/qrg/full-tree-skid-steer/317g366358.pdf",
+        "note": "Replacement parts guide PIN range."
+      }
+    ],
+    "fluidSpecs": [
+      {
+        "system": "Engine oil",
+        "fluid": "John Deere Plus-50 II Engine Oil",
+        "capacityLiters": 7.5,
+        "intervalHours": 500,
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/qrg/full-tree-skid-steer/317g366358.pdf",
+        "note": "Guide lists 7.5 L with filter."
+      },
+      {
+        "system": "Hydraulic and hydrostatic oil",
+        "fluid": "John Deere Hydrau hydraulic and hydrostatic oil",
+        "capacityLiters": 22.7,
+        "intervalHours": 1000,
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/qrg/full-tree-skid-steer/317g366358.pdf",
+        "note": "Guide capacity and interval."
+      },
+      {
+        "system": "Cooling system",
+        "fluid": "John Deere Cool-Gard II premix",
+        "capacityLiters": 12.0,
+        "intervalHours": 6000,
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/qrg/full-tree-skid-steer/317g366358.pdf",
+        "note": "Guide capacity and interval."
+      }
+    ],
+    "filterSlugs": [
+      "jd-at338105-air",
+      "jd-at336803-air",
+      "jd-at314164-hydro",
+      "jd-miu802421-fuel",
+      "jd-miu805005-fuel",
+      "jd-miu800650-oil"
+    ],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.deere.com/assets/pdfs/common/products/sync/DKAGCTL317-317G-compact-track-loader.pdf",
+      "https://www.deere.com/assets/pdfs/common/qrg/full-tree-skid-steer/317g366358.pdf"
+    ],
+    "fitmentNote": "Verify PIN and options, including cab filters, before ordering."
+  },
+  {
+    "slug": "john-deere-325g",
+    "make": "John Deere",
+    "model": "325G",
+    "machineType": "Compact track loader",
+    "years": null,
+    "engineSlug": "yanmar-4tnv98ct",
+    "engineModel": "Yanmar 4TNV98CT",
+    "ratedOperatingCapacity": "1176 kg (2,590 lb) at 35% tipping load",
+    "operatingWeight": "4313 kg (9,500 lb) with standard track; 4381 kg (9,650 lb) with optional track",
+    "additionalSpecs": [
+      {
+        "label": "Tipping load",
+        "value": "3360 kg (7,400 lb)",
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/products/compact-track-loaders/325g-331g-333g/Compact-Track-Loaders-G-Series-DKAGCTLL.pdf",
+        "context": "325G loader performance"
+      },
+      {
+        "label": "Fuel tank",
+        "value": "79 L (21 gal.)",
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/products/compact-track-loaders/325g-331g-333g/Compact-Track-Loaders-G-Series-DKAGCTLL.pdf",
+        "context": "325G serviceability"
+      }
+    ],
+    "serialBreaks": [
+      {
+        "from": "1T0325G___J387407",
+        "to": null,
+        "affectedParts": [
+          "filters",
+          "fluids"
+        ],
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/qrg/full-tree-skid-steer/325g387407.pdf",
+        "note": "Replacement parts guide PIN range."
+      }
+    ],
+    "fluidSpecs": [
+      {
+        "system": "Engine oil",
+        "fluid": "John Deere Plus-50 II Engine Oil",
+        "capacityLiters": 12.5,
+        "intervalHours": 500,
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/qrg/full-tree-skid-steer/325g387407.pdf",
+        "note": "Guide capacity and interval."
+      },
+      {
+        "system": "Hydraulic and hydrostatic oil",
+        "fluid": "John Deere Hydrau hydraulic and hydrostatic oil",
+        "capacityLiters": 26.5,
+        "intervalHours": 1000,
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/qrg/full-tree-skid-steer/325g387407.pdf",
+        "note": "Guide capacity and interval."
+      },
+      {
+        "system": "Cooling system",
+        "fluid": "John Deere Cool-Gard II premix",
+        "capacityLiters": 12.5,
+        "intervalHours": 6000,
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/qrg/full-tree-skid-steer/325g387407.pdf",
+        "note": "Guide capacity and interval."
+      }
+    ],
+    "filterSlugs": [
+      "jd-at338105-air",
+      "jd-at336803-air",
+      "jd-at435649-hydro",
+      "jd-miu802421-fuel",
+      "jd-miu805005-fuel",
+      "jd-miu800650-oil"
+    ],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.deere.com/assets/pdfs/common/products/compact-track-loaders/325g-331g-333g/Compact-Track-Loaders-G-Series-DKAGCTLL.pdf",
+      "https://www.deere.com/assets/pdfs/common/qrg/full-tree-skid-steer/325g387407.pdf"
+    ],
+    "fitmentNote": "Verify PIN and options before ordering."
+  },
+  {
+    "slug": "john-deere-331g",
+    "make": "John Deere",
+    "model": "331G",
+    "machineType": "Compact track loader",
+    "years": null,
+    "engineSlug": "yanmar-4tnv94fht",
+    "engineModel": "Yanmar 4TNV94FHT",
+    "ratedOperatingCapacity": "1407 kg (3,100 lb) at 35% tipping load",
+    "operatingWeight": "5403 kg (11,900 lb) with standard 400-mm track",
+    "additionalSpecs": [
+      {
+        "label": "Tipping load",
+        "value": "4021 kg (8,857 lb)",
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/products/compact-track-loaders/325g-331g-333g/Compact-Track-Loaders-G-Series-DKAGCTLL.pdf",
+        "context": "331G loader performance"
+      },
+      {
+        "label": "Fuel tank",
+        "value": "114 L (30 gal.)",
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/products/compact-track-loaders/325g-331g-333g/Compact-Track-Loaders-G-Series-DKAGCTLL.pdf",
+        "context": "331G serviceability"
+      }
+    ],
+    "serialBreaks": [
+      {
+        "from": "1T0331G___F387881",
+        "to": null,
+        "affectedParts": [
+          "filters",
+          "fluids"
+        ],
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/qrg/331GF387881.pdf",
+        "note": "Replacement parts guide PIN range."
+      }
+    ],
+    "fluidSpecs": [
+      {
+        "system": "Engine oil",
+        "fluid": "John Deere Plus-50 II Engine Oil",
+        "capacityLiters": 12.6,
+        "intervalHours": 500,
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/qrg/331GF387881.pdf",
+        "note": "Guide capacity and interval."
+      },
+      {
+        "system": "Hydraulic and hydrostatic oil",
+        "fluid": "John Deere Hydrau hydraulic and hydrostatic oil",
+        "capacityLiters": 33.1,
+        "intervalHours": 1000,
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/qrg/331GF387881.pdf",
+        "note": "Guide capacity and interval."
+      },
+      {
+        "system": "Cooling system",
+        "fluid": "John Deere Cool-Gard II premix",
+        "capacityLiters": 14.9,
+        "intervalHours": 6000,
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/qrg/331GF387881.pdf",
+        "note": "Guide capacity and interval."
+      }
+    ],
+    "filterSlugs": [
+      "jd-kv16429-air",
+      "jd-at171854-air",
+      "jd-miu800650-oil",
+      "jd-miu802421-fuel",
+      "jd-miu805005-fuel",
+      "jd-at314164-hydro",
+      "jd-at495722-hydro"
+    ],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.deere.com/assets/pdfs/common/products/compact-track-loaders/325g-331g-333g/Compact-Track-Loaders-G-Series-DKAGCTLL.pdf",
+      "https://www.deere.com/assets/pdfs/common/qrg/331GF387881.pdf"
+    ],
+    "fitmentNote": "Verify PIN and whether optional hydraulic filter/cab filters are equipped."
+  },
+  {
+    "slug": "john-deere-35g",
+    "make": "John Deere",
+    "model": "35G",
+    "machineType": "Mini excavator",
+    "years": null,
+    "engineSlug": "yanmar-3tnv88f",
+    "engineModel": "Yanmar 3TNV88F",
+    "ratedOperatingCapacity": null,
+    "operatingWeight": "3520-3953 kg (7,760-8,715 lb), configuration dependent",
+    "additionalSpecs": [
+      {
+        "label": "Fuel tank",
+        "value": "42 L (11.1 gal.)",
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/products/excavators/excavators-mini-g-series-35g-50g-60g.pdf",
+        "context": "35G refill capacities"
+      },
+      {
+        "label": "Maximum digging depth",
+        "value": "3.06-3.46 m, configuration dependent",
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/products/excavators/excavators-mini-g-series-35g-50g-60g.pdf",
+        "context": "35G operating dimensions"
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [
+      {
+        "system": "Engine oil with filter",
+        "fluid": "Engine oil",
+        "capacityLiters": 5.0,
+        "intervalHours": null,
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/products/excavators/excavators-mini-g-series-35g-50g-60g.pdf",
+        "note": "Capacity is stated; interval not stated in the extracted specification."
+      },
+      {
+        "system": "Hydraulic tank",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 32.0,
+        "intervalHours": null,
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/products/excavators/excavators-mini-g-series-35g-50g-60g.pdf",
+        "note": "Capacity is stated; fluid and interval not stated in the extracted specification."
+      }
+    ],
+    "filterSlugs": [],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.deere.com/assets/pdfs/common/products/excavators/excavators-mini-g-series-35g-50g-60g.pdf"
+    ],
+    "fitmentNote": "Configuration and serial-specific filter guide not verified; do not infer filter fitment."
+  },
+  {
+    "slug": "john-deere-50g",
+    "make": "John Deere",
+    "model": "50G",
+    "machineType": "Mini excavator",
+    "years": null,
+    "engineSlug": "yanmar-4tnv88c",
+    "engineModel": "Yanmar 4TNV88C",
+    "ratedOperatingCapacity": null,
+    "operatingWeight": "4790-5148 kg (10,560-11,349 lb), configuration dependent",
+    "additionalSpecs": [
+      {
+        "label": "Fuel tank",
+        "value": "70 L (18.5 gal.)",
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/products/excavators/excavators-mini-g-series-35g-50g-60g.pdf",
+        "context": "50G refill capacities"
+      },
+      {
+        "label": "Maximum digging depth",
+        "value": "3.53-3.83 m, configuration dependent",
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/products/excavators/excavators-mini-g-series-35g-50g-60g.pdf",
+        "context": "50G operating dimensions"
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [
+      {
+        "system": "Engine oil with filter",
+        "fluid": "Engine oil",
+        "capacityLiters": 5.0,
+        "intervalHours": null,
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/products/excavators/excavators-mini-g-series-35g-50g-60g.pdf",
+        "note": "Capacity is stated; interval not stated in the extracted specification."
+      },
+      {
+        "system": "Hydraulic tank",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 56.0,
+        "intervalHours": null,
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/products/excavators/excavators-mini-g-series-35g-50g-60g.pdf",
+        "note": "Capacity is stated; fluid and interval not stated in the extracted specification."
+      }
+    ],
+    "filterSlugs": [],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.deere.com/assets/pdfs/common/products/excavators/excavators-mini-g-series-35g-50g-60g.pdf"
+    ],
+    "fitmentNote": "Configuration and serial-specific filter guide not verified; do not infer filter fitment."
+  },
+  {
+    "slug": "john-deere-3038e",
+    "make": "John Deere",
+    "model": "3038E",
+    "machineType": "Compact tractor",
+    "years": null,
+    "engineSlug": "yanmar-3tnv86ct-njt2",
+    "engineModel": "Yanmar 3TNV86CT-NJT2",
+    "ratedOperatingCapacity": null,
+    "operatingWeight": null,
+    "additionalSpecs": [
+      {
+        "label": "Drive type",
+        "value": "4WD",
+        "sourceUrl": "https://www-cm-us.deere.com/en-us/products-solutions/tractors/compact-tractors/3038e-compact-tractor-mtq4q0xw",
+        "context": "Machine configuration"
+      },
+      {
+        "label": "Rated engine power",
+        "value": "37 hp SAE J1995",
+        "sourceUrl": "https://www-cm-us.deere.com/en-us/products-solutions/tractors/compact-tractors/3038e-compact-tractor-mtq4q0xw",
+        "context": "Engine specifications"
+      }
+    ],
+    "serialBreaks": [
+      {
+        "from": "1LV3038E*LL300001",
+        "to": null,
+        "affectedParts": [
+          "filters",
+          "fluids"
+        ],
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/qrg/3038e-tractor-ll300001-worldwide-edition.pdf",
+        "note": "Worldwide replacement parts guide PIN range."
+      }
+    ],
+    "fluidSpecs": [
+      {
+        "system": "Engine oil",
+        "fluid": "John Deere Plus-50 II Premium 10W-30",
+        "capacityLiters": 4.5,
+        "intervalHours": 400,
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/qrg/3038e-tractor-ll300001-worldwide-edition.pdf",
+        "note": "With filter; change every 400 hours/annually."
+      },
+      {
+        "system": "Transmission/hydraulic oil",
+        "fluid": "John Deere Low Viscosity Hy-Gard",
+        "capacityLiters": 20.8,
+        "intervalHours": 400,
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/qrg/3038e-tractor-ll300001-worldwide-edition.pdf",
+        "note": "Guide capacity and interval."
+      },
+      {
+        "system": "Front axle oil",
+        "fluid": "John Deere Low Viscosity Hy-Gard",
+        "capacityLiters": 3.8,
+        "intervalHours": 600,
+        "sourceUrl": "https://www.deere.com/assets/pdfs/common/qrg/3038e-tractor-ll300001-worldwide-edition.pdf",
+        "note": "Guide capacity and interval."
+      }
+    ],
+    "filterSlugs": [
+      "jd-miu800645-fuel",
+      "jd-miu803127-fuel",
+      "jd-miu802421-fuel",
+      "jd-lva16054-hydraulic",
+      "jd-lva14703-hydraulic",
+      "jd-m806419-oil",
+      "jd-m131802-air",
+      "jd-m131803-air"
+    ],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www-cm-us.deere.com/en-us/products-solutions/tractors/compact-tractors/3038e-compact-tractor-mtq4q0xw",
+      "https://www.deere.com/assets/pdfs/common/qrg/3038e-tractor-ll300001-worldwide-edition.pdf"
+    ],
+    "fitmentNote": "Guide is worldwide edition; verify market and PIN before ordering."
+  },
+  {
+    "slug": "takeuchi-tl8r2",
+    "make": "Takeuchi",
+    "model": "TL8R2",
+    "machineType": "Compact track loader",
+    "years": null,
+    "engineSlug": "kubota-v3307-cr-te5b-takeuchi",
+    "engineModel": "Kubota V3307-CR-TE5B",
+    "ratedOperatingCapacity": "2,115 lb (960 kg)",
+    "operatingWeight": "8,807 lb (3,995 kg) canopy; 9,182 lb (4,165 kg) cab",
+    "additionalSpecs": [
+      {
+        "label": "Engine output",
+        "value": "74.3 hp (55.4 kW)",
+        "sourceUrl": "https://www.takeuchi-us.com/compact-track-loaders/tl8r2-track-loader",
+        "context": "Official Takeuchi product page"
+      },
+      {
+        "label": "Lift design",
+        "value": "Radial lift",
+        "sourceUrl": "https://www.takeuchi-us.com/compact-track-loaders/tl8r2-track-loader",
+        "context": "Official Takeuchi product page"
+      },
+      {
+        "label": "Engine displacement",
+        "value": "203.2 cu in (3,331 ml)",
+        "sourceUrl": "https://www.smsequipment.com/getmedia/981660d5-2ea8-4405-a345-b989c7a43f57/Brochure-TL8R2.pdf",
+        "context": "Takeuchi TL8R2 brochure specifications"
+      },
+      {
+        "label": "Tipping load",
+        "value": "6,041 lb (2,740 kg)",
+        "sourceUrl": "https://www.smsequipment.com/getmedia/981660d5-2ea8-4405-a345-b989c7a43f57/Brochure-TL8R2.pdf",
+        "context": "Takeuchi TL8R2 brochure specifications"
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [
+      {
+        "system": "Fuel tank",
+        "fluid": "Diesel fuel",
+        "capacityLiters": 107.0,
+        "intervalHours": null,
+        "sourceUrl": "https://www.smsequipment.com/getmedia/981660d5-2ea8-4405-a345-b989c7a43f57/Brochure-TL8R2.pdf",
+        "note": "Fuel tank capacity 28.3 gal (107.0 L) in Takeuchi TL8R2 brochure."
+      },
+      {
+        "system": "Engine lubrication",
+        "fluid": "Engine oil",
+        "capacityLiters": 11.2,
+        "intervalHours": null,
+        "sourceUrl": "https://www.smsequipment.com/getmedia/981660d5-2ea8-4405-a345-b989c7a43f57/Brochure-TL8R2.pdf",
+        "note": "Engine lubrication 11.8 qt (11.2 L) in Takeuchi TL8R2 brochure."
+      },
+      {
+        "system": "Cooling system",
+        "fluid": "Engine coolant",
+        "capacityLiters": 15.0,
+        "intervalHours": null,
+        "sourceUrl": "https://www.smsequipment.com/getmedia/981660d5-2ea8-4405-a345-b989c7a43f57/Brochure-TL8R2.pdf",
+        "note": "Cooling system 15.9 qt (15.0 L) in Takeuchi TL8R2 brochure."
+      },
+      {
+        "system": "Hydraulic reservoir",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 36.5,
+        "intervalHours": null,
+        "sourceUrl": "https://www.smsequipment.com/getmedia/981660d5-2ea8-4405-a345-b989c7a43f57/Brochure-TL8R2.pdf",
+        "note": "Hydraulic reservoir capacity 9.6 gal (36.5 L) in Takeuchi TL8R2 brochure."
+      },
+      {
+        "system": "Hydraulic system",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 60.0,
+        "intervalHours": null,
+        "sourceUrl": "https://www.smsequipment.com/getmedia/981660d5-2ea8-4405-a345-b989c7a43f57/Brochure-TL8R2.pdf",
+        "note": "Hydraulic system capacity 15.9 gal (60.0 L) in Takeuchi TL8R2 brochure."
+      }
+    ],
+    "filterSlugs": [
+      "takeuchi-khh1c0-32430-oil-tl8r2",
+      "takeuchi-k1j301-43172-fuel",
+      "takeuchi-k16631-43560-fuel",
+      "takeuchi-1551101001-hydraulic",
+      "takeuchi-1551103900-hydraulic",
+      "takeuchi-1911112001-air-outer",
+      "takeuchi-1911112002-air-inner"
+    ],
+    "couplerSlugs": [
+      "iso-16028-half-inch"
+    ],
+    "sources": [
+      "https://www.takeuchi-us.com/compact-track-loaders/tl8r2-track-loader",
+      "https://www.smsequipment.com/getmedia/981660d5-2ea8-4405-a345-b989c7a43f57/Brochure-TL8R2.pdf",
+      "https://shop.equipmentshare.com/products/takeuchi-tl8r2-annual-filter-kit-k48839902-2"
+    ],
+    "fitmentNote": "Takeuchi TL8R2 brochure identifies Kubota V3307-CR-TE5B. Annual filter kit K48839902-2 (EquipmentShare listing of the Takeuchi kit) lists KHH1C0-32430 oil, K1J301-43172 and K16631-43560 fuel, 1551101001 and 1551103900 hydraulic, and 1911112001/1911112002 air filters for TL8R2; confirm serial and installed configuration before ordering."
+  },
+  {
+    "slug": "takeuchi-tl10v2",
+    "make": "Takeuchi",
+    "model": "TL10V2",
+    "machineType": "Compact track loader",
+    "years": null,
+    "engineSlug": "kubota-v3307-cr-te4b-takeuchi",
+    "engineModel": "Kubota V3307CR-TE4B",
+    "ratedOperatingCapacity": "2,525 lb (1,144 kg)",
+    "operatingWeight": "9,950 lb (4,515 kg) canopy; 10,270 lb (4,660 kg) cab",
+    "additionalSpecs": [
+      {
+        "label": "Engine output",
+        "value": "74.3 hp (55.4 kW)",
+        "sourceUrl": "https://www.takeuchi-us.com/compact-track-loaders/tl10v2-track-loader",
+        "context": "Official Takeuchi product page"
+      },
+      {
+        "label": "Lift design",
+        "value": "Vertical lift",
+        "sourceUrl": "https://www.takeuchi-us.com/compact-track-loaders/tl10v2-track-loader",
+        "context": "Official Takeuchi product page"
+      },
+      {
+        "label": "Emissions feature",
+        "value": "No DEF",
+        "sourceUrl": "https://www.takeuchi-us.com/compact-track-loaders/tl10v2-track-loader",
+        "context": "Official Takeuchi product page"
+      },
+      {
+        "label": "Engine displacement",
+        "value": "203 cu in (3.3 L)",
+        "sourceUrl": "https://houstonmachinery.com/wp-content/uploads/2024/11/Brochure-TL10V2-US.pdf",
+        "context": "Takeuchi TL10V2 brochure specifications"
+      },
+      {
+        "label": "Tipping load",
+        "value": "7,205 lb (3,268 kg)",
+        "sourceUrl": "https://houstonmachinery.com/wp-content/uploads/2024/11/Brochure-TL10V2-US.pdf",
+        "context": "Takeuchi TL10V2 brochure specifications"
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [
+      {
+        "system": "Fuel tank",
+        "fluid": "Diesel fuel",
+        "capacityLiters": 81.0,
+        "intervalHours": null,
+        "sourceUrl": "https://houstonmachinery.com/wp-content/uploads/2024/11/Brochure-TL10V2-US.pdf",
+        "note": "Fuel tank capacity 21.5 gal (81.0 L) in Takeuchi TL10V2 brochure."
+      },
+      {
+        "system": "Engine lubrication",
+        "fluid": "Engine oil",
+        "capacityLiters": 11.2,
+        "intervalHours": null,
+        "sourceUrl": "https://houstonmachinery.com/wp-content/uploads/2024/11/Brochure-TL10V2-US.pdf",
+        "note": "Engine lubrication 11.8 qt (11.2 L) in Takeuchi TL10V2 brochure."
+      },
+      {
+        "system": "Cooling system",
+        "fluid": "Engine coolant",
+        "capacityLiters": 15.0,
+        "intervalHours": null,
+        "sourceUrl": "https://houstonmachinery.com/wp-content/uploads/2024/11/Brochure-TL10V2-US.pdf",
+        "note": "Cooling system 15.9 qt (15.0 L) in Takeuchi TL10V2 brochure."
+      },
+      {
+        "system": "Hydraulic reservoir",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 36.0,
+        "intervalHours": null,
+        "sourceUrl": "https://houstonmachinery.com/wp-content/uploads/2024/11/Brochure-TL10V2-US.pdf",
+        "note": "Hydraulic reservoir capacity 9.5 gal (36.0 L) in Takeuchi TL10V2 brochure."
+      },
+      {
+        "system": "Hydraulic system",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 65.0,
+        "intervalHours": null,
+        "sourceUrl": "https://houstonmachinery.com/wp-content/uploads/2024/11/Brochure-TL10V2-US.pdf",
+        "note": "Hydraulic system capacity 17.2 gal (65.0 L) in Takeuchi TL10V2 brochure."
+      }
+    ],
+    "filterSlugs": [
+      "takeuchi-khh1c0-32430-oil-tl8r2",
+      "takeuchi-k1j301-43172-fuel",
+      "takeuchi-k16631-43560-fuel"
+    ],
+    "couplerSlugs": [
+      "iso-16028-half-inch"
+    ],
+    "sources": [
+      "https://www.takeuchi-us.com/compact-track-loaders/tl10v2-track-loader",
+      "https://houstonmachinery.com/wp-content/uploads/2024/11/Brochure-TL10V2-US.pdf"
+    ],
+    "fitmentNote": "Takeuchi TL10V2 brochure identifies Kubota V3307CR-TE4B, EPA Final Tier 4. Oil/fuel filter numbers shown are the Takeuchi V3307-service numbers published for the TL8R2 kit (KHH1C0-32430, K1J301-43172, K16631-43560); TL10V2 uses the same Kubota V3307 family, but confirm the exact serial-specific parts list before ordering - TL10V2 air/hydraulic filter numbers were not verified from an opened TL10V2 parts catalog."
+  },
+  {
+    "slug": "takeuchi-tb240",
+    "make": "Takeuchi",
+    "model": "TB240",
+    "machineType": "Mini excavator",
+    "years": null,
+    "engineSlug": "yanmar-4tnv88c-takeuchi",
+    "engineModel": "Yanmar 4TNV88C",
+    "ratedOperatingCapacity": null,
+    "operatingWeight": "8,570 lb (3,890 kg) canopy; 8,990 lb (4,080 kg) cab",
+    "additionalSpecs": [
+      {
+        "label": "Engine output",
+        "value": "35.8 hp (26.7 kW)",
+        "sourceUrl": "https://www.takeuchi-us.com/compact-excavators/tb240-compact-excavator",
+        "context": "Official Takeuchi product page"
+      },
+      {
+        "label": "Dig depth",
+        "value": "11 ft 4.4 in (3,465 mm)",
+        "sourceUrl": "https://www.takeuchi-us.com/compact-excavators/tb240-compact-excavator",
+        "context": "Official Takeuchi product page"
+      },
+      {
+        "label": "Tail swing",
+        "value": "Conventional tail swing",
+        "sourceUrl": "https://www.takeuchi-us.com/compact-excavators/tb240-compact-excavator",
+        "context": "Official Takeuchi product page"
+      },
+      {
+        "label": "Engine displacement",
+        "value": "133.6 cu in (2.2 L)",
+        "sourceUrl": "https://www.centralilag.com/wp-content/uploads/2024/07/Brochure-TB240-Excavator-min.pdf",
+        "context": "Takeuchi TB240 brochure specifications"
+      },
+      {
+        "label": "Emissions",
+        "value": "U.S. EPA Final Tier 4 compliant (DOC+DPF)",
+        "sourceUrl": "https://www.centralilag.com/wp-content/uploads/2024/07/Brochure-TB240-Excavator-min.pdf",
+        "context": "Takeuchi TB240 brochure specifications"
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [
+      {
+        "system": "Fuel tank",
+        "fluid": "Diesel fuel",
+        "capacityLiters": 70.0,
+        "intervalHours": null,
+        "sourceUrl": "https://www.centralilag.com/wp-content/uploads/2024/07/Brochure-TB240-Excavator-min.pdf",
+        "note": "Fuel tank capacity 18.5 gal (70.0 L) in Takeuchi TB240 brochure."
+      },
+      {
+        "system": "Engine lubrication",
+        "fluid": "Engine oil",
+        "capacityLiters": 7.4,
+        "intervalHours": null,
+        "sourceUrl": "https://www.centralilag.com/wp-content/uploads/2024/07/Brochure-TB240-Excavator-min.pdf",
+        "note": "Engine lubrication 7.8 qt (7.4 L) in Takeuchi TB240 brochure."
+      },
+      {
+        "system": "Cooling system",
+        "fluid": "Engine coolant",
+        "capacityLiters": 9.0,
+        "intervalHours": null,
+        "sourceUrl": "https://www.centralilag.com/wp-content/uploads/2024/07/Brochure-TB240-Excavator-min.pdf",
+        "note": "Cooling system 9.5 qt (9.0 L) in Takeuchi TB240 brochure."
+      },
+      {
+        "system": "Hydraulic reservoir",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 41.0,
+        "intervalHours": null,
+        "sourceUrl": "https://www.centralilag.com/wp-content/uploads/2024/07/Brochure-TB240-Excavator-min.pdf",
+        "note": "Hydraulic reservoir capacity 10.8 gal (41.0 L) in Takeuchi TB240 brochure."
+      },
+      {
+        "system": "Hydraulic system",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 74.0,
+        "intervalHours": null,
+        "sourceUrl": "https://www.centralilag.com/wp-content/uploads/2024/07/Brochure-TB240-Excavator-min.pdf",
+        "note": "Hydraulic system capacity 19.5 gal (74.0 L) in Takeuchi TB240 brochure."
+      }
+    ],
+    "filterSlugs": [],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.takeuchi-us.com/compact-excavators/tb240-compact-excavator",
+      "https://www.centralilag.com/wp-content/uploads/2024/07/Brochure-TB240-Excavator-min.pdf"
+    ],
+    "fitmentNote": "Takeuchi TB240 brochure identifies Yanmar 4TNV88C, U.S. EPA Final Tier 4. Exact TB240 OEM oil/fuel/hydraulic filter part numbers were not verified from an opened TB240 parts catalog in this enrichment; filterSlugs left empty rather than inferred."
+  },
+  {
+    "slug": "takeuchi-tb260",
+    "make": "Takeuchi",
+    "model": "TB260",
+    "machineType": "Mini excavator",
+    "years": null,
+    "engineSlug": "yanmar-4tnv86ct-takeuchi",
+    "engineModel": "Yanmar 4TNV86CT",
+    "ratedOperatingCapacity": null,
+    "operatingWeight": "12,125 lb (5,500 kg) canopy; 12,645 lb (5,735 kg) cab",
+    "additionalSpecs": [
+      {
+        "label": "Engine output",
+        "value": "47.6 hp (35.5 kW)",
+        "sourceUrl": "https://www.takeuchi-us.com/compact-excavators/tb260-compact-excavator",
+        "context": "Official Takeuchi product page"
+      },
+      {
+        "label": "Dig depth",
+        "value": "12 ft 9.3 in (3,895 mm)",
+        "sourceUrl": "https://www.takeuchi-us.com/compact-excavators/tb260-compact-excavator",
+        "context": "Official Takeuchi product page"
+      },
+      {
+        "label": "Auxiliary circuits",
+        "value": "Three aux circuits",
+        "sourceUrl": "https://www.takeuchi-us.com/compact-excavators/tb260-compact-excavator",
+        "context": "Official Takeuchi product page"
+      },
+      {
+        "label": "Engine displacement",
+        "value": "127.6 cu in (2.1 L)",
+        "sourceUrl": "https://houstonmachinery.com/wp-content/uploads/2024/10/Brochure-TB260-US.pdf",
+        "context": "Takeuchi TB260 brochure specifications"
+      },
+      {
+        "label": "Emissions",
+        "value": "U.S. EPA Final Tier 4 compliant (DOC+DPF)",
+        "sourceUrl": "https://houstonmachinery.com/wp-content/uploads/2024/10/Brochure-TB260-US.pdf",
+        "context": "Takeuchi TB260 brochure specifications"
+      }
+    ],
+    "serialBreaks": [
+      {
+        "from": "126100003",
+        "to": null,
+        "affectedParts": [
+          "takeuchi-1911112001-air-outer",
+          "takeuchi-1911112002-air-inner",
+          "takeuchi-y129a00-55600-fuel",
+          "takeuchi-y129a00-55800-fuel",
+          "takeuchi-y129e00-55700-fuel"
+        ],
+        "sourceUrl": "https://www.rentalex.com/wp-content/uploads/2022/11/PARTS-MANUAL-TB260-BQ1Z002-5-0-SN-126100003-.pdf",
+        "note": "Takeuchi TB260 parts manual BQ1Z002-5-0 covers S/N 126100003 and up; engine listed as Yanmar 4TNV86CT-PTB (cab) / 4TNV86CT-PTB1 (canopy). Air cleaner assembly lists 1911112001 (outer) and 1911112002 (inner); fuel system lists Y129A00-55600, Y129A00-55800 and Y129E00-55700. Confirm exact serial/configuration."
+      }
+    ],
+    "fluidSpecs": [
+      {
+        "system": "Fuel tank",
+        "fluid": "Diesel fuel",
+        "capacityLiters": 81.0,
+        "intervalHours": null,
+        "sourceUrl": "https://houstonmachinery.com/wp-content/uploads/2024/10/Brochure-TB260-US.pdf",
+        "note": "Fuel tank capacity 21.3 gal (81.0 L) in Takeuchi TB260 brochure."
+      },
+      {
+        "system": "Engine lubrication",
+        "fluid": "Engine oil",
+        "capacityLiters": 7.4,
+        "intervalHours": null,
+        "sourceUrl": "https://houstonmachinery.com/wp-content/uploads/2024/10/Brochure-TB260-US.pdf",
+        "note": "Engine lubrication 7.8 qt (7.4 L) in Takeuchi TB260 brochure."
+      },
+      {
+        "system": "Cooling system",
+        "fluid": "Engine coolant",
+        "capacityLiters": 11.0,
+        "intervalHours": null,
+        "sourceUrl": "https://houstonmachinery.com/wp-content/uploads/2024/10/Brochure-TB260-US.pdf",
+        "note": "Cooling system 11.6 qt (11.0 L) in Takeuchi TB260 brochure."
+      },
+      {
+        "system": "Hydraulic reservoir",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 49.0,
+        "intervalHours": null,
+        "sourceUrl": "https://houstonmachinery.com/wp-content/uploads/2024/10/Brochure-TB260-US.pdf",
+        "note": "Hydraulic reservoir capacity 12.9 gal (49.0 L) in Takeuchi TB260 brochure."
+      },
+      {
+        "system": "Hydraulic system",
+        "fluid": "Hydraulic oil",
+        "capacityLiters": 90.0,
+        "intervalHours": null,
+        "sourceUrl": "https://houstonmachinery.com/wp-content/uploads/2024/10/Brochure-TB260-US.pdf",
+        "note": "Hydraulic system capacity 23.8 gal (90.0 L) in Takeuchi TB260 brochure."
+      }
+    ],
+    "filterSlugs": [
+      "takeuchi-1911112001-air-outer",
+      "takeuchi-1911112002-air-inner",
+      "takeuchi-y129a00-55600-fuel",
+      "takeuchi-y129a00-55800-fuel",
+      "takeuchi-y129e00-55700-fuel"
+    ],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.takeuchi-us.com/compact-excavators/tb260-compact-excavator",
+      "https://houstonmachinery.com/wp-content/uploads/2024/10/Brochure-TB260-US.pdf",
+      "https://www.rentalex.com/wp-content/uploads/2022/11/PARTS-MANUAL-TB260-BQ1Z002-5-0-SN-126100003-.pdf"
+    ],
+    "fitmentNote": "Takeuchi TB260 brochure (Jan 2019, cab s/n 126101605~) identifies Yanmar 4TNV86CT, U.S. EPA Final Tier 4. Parts manual BQ1Z002-5-0 (S/N 126100003-) lists the air and fuel filters above; engine oil and hydraulic filter numbers were not verified from the opened manual sections and are left out rather than inferred."
+  },
+  {
+    "slug": "case-sv280b",
+    "make": "CASE",
+    "model": "SV280B",
+    "machineType": "Skid steer loader",
+    "years": null,
+    "engineSlug": "case-f5hfl463ag032",
+    "engineModel": "F5HFL463A*G032",
+    "ratedOperatingCapacity": "2,800 lb (1,270 kg) at 50% of tipping load",
+    "operatingWeight": null,
+    "additionalSpecs": [
+      {
+        "label": "Gross engine power",
+        "value": "74 hp (55 kW)",
+        "sourceUrl": "https://www.casece.com/en-ca/northamerica/products/skid-steer-loaders/sv280b",
+        "context": "Official CASE product page"
+      },
+      {
+        "label": "Hydraulic auxiliary flow",
+        "value": "24.2 gpm (91.5 L/min) at 3,050 psi (210 bar)",
+        "sourceUrl": "https://www.casece.com/en-ca/northamerica/products/skid-steer-loaders/sv280b",
+        "context": "Standard auxiliary hydraulics"
+      },
+      {
+        "label": "Lift geometry",
+        "value": "Vertical lift",
+        "sourceUrl": "https://www.casece.com/en-ca/northamerica/products/skid-steer-loaders/sv280b",
+        "context": "Official CASE product page"
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [],
+    "filterSlugs": [],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.casece.com/en-ca/northamerica/products/skid-steer-loaders/sv280b"
+    ],
+    "fitmentNote": "CASE page confirms model, ROC, engine model, power, and standard hydraulic flow. Operating weight, years, serial breaks, fluids, and service filter fitment remain unverified."
+  },
+  {
+    "slug": "case-tv370b",
+    "make": "CASE",
+    "model": "TV370B",
+    "machineType": "Compact track loader",
+    "years": null,
+    "engineSlug": "case-f5hfl463ag032",
+    "engineModel": "F5HFL463A*G032",
+    "ratedOperatingCapacity": "3,700 lb (1,682 kg) at 50% of tipping load",
+    "operatingWeight": null,
+    "additionalSpecs": [
+      {
+        "label": "Gross engine power",
+        "value": "74 hp (55 kW)",
+        "sourceUrl": "https://www.casece.com/en-us/northamerica/products/compact-track-loaders/tv370b",
+        "context": "Official CASE product page"
+      },
+      {
+        "label": "Hydraulic auxiliary flow",
+        "value": "24.2 gpm (91.5 L/min) at 3,050 psi (210 bar)",
+        "sourceUrl": "https://www.casece.com/en-us/northamerica/products/compact-track-loaders/tv370b",
+        "context": "Standard auxiliary hydraulics"
+      },
+      {
+        "label": "Lift geometry",
+        "value": "Vertical lift",
+        "sourceUrl": "https://www.casece.com/en-us/northamerica/products/compact-track-loaders/tv370b",
+        "context": "Official CASE product page"
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [],
+    "filterSlugs": [],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.casece.com/en-us/northamerica/products/compact-track-loaders/tv370b"
+    ],
+    "fitmentNote": "CASE page confirms model, ROC, engine model, power, and standard hydraulic flow. Operating weight, years, serial breaks, fluids, and service filter fitment remain unverified."
+  },
+  {
+    "slug": "case-cx37c",
+    "make": "CASE",
+    "model": "CX37C",
+    "machineType": "Mini excavator",
+    "years": null,
+    "engineSlug": "case-yanmar-3tnv88f-eshyb",
+    "engineModel": "Yanmar 3TNV88F-ESHYB",
+    "ratedOperatingCapacity": null,
+    "operatingWeight": "7,990 lb",
+    "additionalSpecs": [
+      {
+        "label": "Dig depth",
+        "value": "10 ft 3 in",
+        "sourceUrl": "https://www.casece.com/en-us/northamerica/products/excavators/mini-excavators/cx37c",
+        "context": "Official CASE product page"
+      },
+      {
+        "label": "Tail swing",
+        "value": "Zero tailswing",
+        "sourceUrl": "https://www.casece.com/en-us/northamerica/products/excavators/mini-excavators/cx37c",
+        "context": "Official CASE product page"
+      },
+      {
+        "label": "Auxiliary hydraulics",
+        "value": "Single/bi-directional auxiliary hydraulics with plumbing to arm",
+        "sourceUrl": "https://www.casece.com/en-us/northamerica/products/excavators/mini-excavators/cx37c",
+        "context": "Standard equipment"
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [],
+    "filterSlugs": [],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.casece.com/en-us/northamerica/products/excavators/mini-excavators/cx37c"
+    ],
+    "fitmentNote": "CASE page confirms operating weight, dig depth, Yanmar engine model, and auxiliary arrangement. Rated operating capacity, years, serial breaks, fluids, and service filter fitment remain unverified."
+  },
+  {
+    "slug": "new-holland-l320",
+    "make": "New Holland",
+    "model": "L320",
+    "machineType": "Skid steer loader",
+    "years": null,
+    "engineSlug": null,
+    "engineModel": null,
+    "ratedOperatingCapacity": "2,000 lb (905 kg)",
+    "operatingWeight": "6,470 lb (2,930 kg)",
+    "additionalSpecs": [
+      {
+        "label": "Gross engine power",
+        "value": "67 hp (50 kW)",
+        "sourceUrl": "https://construction.newholland.com/en-us/northamerica/products/light-construction-equipment/skid-steer-loaders/l320",
+        "context": "Official New Holland product page"
+      },
+      {
+        "label": "Dump height",
+        "value": "94.7 in",
+        "sourceUrl": "https://construction.newholland.com/en-us/northamerica/products/light-construction-equipment/skid-steer-loaders/l320",
+        "context": "Official New Holland product page"
+      },
+      {
+        "label": "Low-range travel speed",
+        "value": "Up to 7.8 mph (12.5 kph)",
+        "sourceUrl": "https://construction.newholland.com/en-us/northamerica/products/light-construction-equipment/skid-steer-loaders/l320",
+        "context": "Official New Holland product page"
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [],
+    "filterSlugs": [],
+    "couplerSlugs": [],
+    "sources": [
+      "https://construction.newholland.com/en-us/northamerica/products/light-construction-equipment/skid-steer-loaders/l320"
+    ],
+    "fitmentNote": "Core ratings verified on the official New Holland product page; exact engine model, years, serial breaks, fluids, and service filter fitment were not verified from an opened OEM catalog or manual."
+  },
+  {
+    "slug": "new-holland-c332",
+    "make": "New Holland",
+    "model": "C332",
+    "machineType": "Compact track loader",
+    "years": null,
+    "engineSlug": null,
+    "engineModel": null,
+    "ratedOperatingCapacity": "3,200 lb (1,451 kg) at 50% tip",
+    "operatingWeight": "9,630 lb (4,370 kg)",
+    "additionalSpecs": [
+      {
+        "label": "Gross engine power",
+        "value": "74 hp (55 kW)",
+        "sourceUrl": "https://construction.newholland.com/en-us/northamerica/products/light-construction-equipment/compact-track-loaders",
+        "context": "Official New Holland C332 model listing"
+      },
+      {
+        "label": "Lift type",
+        "value": "Vertical lift",
+        "sourceUrl": "https://construction.newholland.com/en-us/northamerica/products/light-construction-equipment/compact-track-loaders",
+        "context": "Official New Holland C332 model listing"
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [],
+    "filterSlugs": [],
+    "couplerSlugs": [],
+    "sources": [
+      "https://construction.newholland.com/en-us/northamerica/products/light-construction-equipment/compact-track-loaders"
+    ],
+    "fitmentNote": "Core ratings verified on the official New Holland C332 model listing; exact engine model, years, serial breaks, fluids, and service filter fitment were not verified from an opened OEM catalog or manual."
+  },
+  {
+    "slug": "gehl-r220",
+    "make": "Gehl",
+    "model": "R220",
+    "machineType": "Skid steer loader",
+    "years": null,
+    "engineSlug": "yanmar-4tnv98t-zxnmi",
+    "engineModel": "4TNV98T ZXNMI",
+    "ratedOperatingCapacity": "998 kg (2,200 lb)",
+    "operatingWeight": "3,578 kg (7,888 lb)",
+    "additionalSpecs": [
+      {
+        "label": "Tipping capacity",
+        "value": "1996 kg",
+        "sourceUrl": "https://views.manitou-group.com/machines/50810122?p=c&locale=en-AU&unit=metric&format=pdf",
+        "context": "Official Gehl/Manitou R220 technical sheet"
+      },
+      {
+        "label": "Overall width less bucket",
+        "value": "1716 mm",
+        "sourceUrl": "https://www.gehl.com/en-AU/our-machines/compact-skid-loaders/r220",
+        "context": "Official Gehl R220 specifications"
+      },
+      {
+        "label": "Auxiliary hydraulic standard flow",
+        "value": "89 l/min",
+        "sourceUrl": "https://www.gehl.com/en-AU/our-machines/compact-skid-loaders/r220",
+        "context": "Official Gehl R220 specifications"
+      },
+      {
+        "label": "High-flow auxiliary hydraulic option",
+        "value": "132 l/min",
+        "sourceUrl": "https://www.gehl.com/en-AU/our-machines/compact-skid-loaders/r220",
+        "context": "Official Gehl R220 specifications"
+      },
+      {
+        "label": "Fuel tank capacity",
+        "value": "64 l",
+        "sourceUrl": "https://www.gehl.com/en-AU/our-machines/compact-skid-loaders/r220",
+        "context": "Official Gehl R220 specifications"
+      },
+      {
+        "label": "Hydraulic tank capacity",
+        "value": "30 l",
+        "sourceUrl": "https://www.gehl.com/en-AU/our-machines/compact-skid-loaders/r220",
+        "context": "Official Gehl R220 specifications"
+      },
+      {
+        "label": "Engine displacement",
+        "value": "3.31 l",
+        "sourceUrl": "https://views.manitou-group.com/machines/50810122?p=c&locale=en-AU&unit=metric&format=pdf",
+        "context": "Official Gehl/Manitou R220 technical sheet"
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [],
+    "filterSlugs": [],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.gehl.com/en-AU/our-machines/compact-skid-loaders/r220",
+      "https://views.manitou-group.com/machines/50810122?p=c&locale=en-AU&unit=metric&format=pdf"
+    ],
+    "fitmentNote": "Specifications and engine identity are confirmed from official Gehl/Manitou sources. No exact OEM filter part numbers were verified in an authoritative catalog for this report."
+  },
+  {
+    "slug": "gehl-vt320",
+    "make": "Gehl",
+    "model": "VT320",
+    "machineType": "Compact track loader",
+    "years": null,
+    "engineSlug": "deutz-td-3-6-epa",
+    "engineModel": "TD 3.6 EPA",
+    "ratedOperatingCapacity": "1,452 kg (3,201 lb)",
+    "operatingWeight": "5,352 kg (11,799 lb)",
+    "additionalSpecs": [
+      {
+        "label": "Rated operating capacity at 50% tipping load",
+        "value": "2074 kg",
+        "sourceUrl": "https://views.manitou-group.com/machines/VT_320?p=c&locale=en-CA&unit=metric&format=pdf",
+        "context": "Official Gehl/Manitou VT320 technical sheet"
+      },
+      {
+        "label": "Tipping capacity",
+        "value": "4148 kg",
+        "sourceUrl": "https://www.gehl.com/en-CA/our-machines/compact-track-loaders/vt320",
+        "context": "Official Gehl VT320 specifications"
+      },
+      {
+        "label": "Overall width less bucket",
+        "value": "1766 mm",
+        "sourceUrl": "https://www.gehl.com/en-CA/our-machines/compact-track-loaders/vt320",
+        "context": "Official Gehl VT320 specifications"
+      },
+      {
+        "label": "Auxiliary hydraulic standard flow",
+        "value": "110 l/min",
+        "sourceUrl": "https://www.gehl.com/en-CA/our-machines/compact-track-loaders/vt320",
+        "context": "Official Gehl VT320 specifications"
+      },
+      {
+        "label": "High-flow auxiliary hydraulic option",
+        "value": "142.71 l/min",
+        "sourceUrl": "https://www.gehl.com/en-CA/our-machines/compact-track-loaders/vt320",
+        "context": "Official Gehl VT320 specifications"
+      },
+      {
+        "label": "Fuel tank capacity",
+        "value": "121.10 l",
+        "sourceUrl": "https://www.gehl.com/en-CA/our-machines/compact-track-loaders/vt320",
+        "context": "Official Gehl VT320 specifications"
+      },
+      {
+        "label": "Hydraulic tank capacity",
+        "value": "37.60 l",
+        "sourceUrl": "https://www.gehl.com/en-CA/our-machines/compact-track-loaders/vt320",
+        "context": "Official Gehl VT320 specifications"
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [],
+    "filterSlugs": [],
+    "couplerSlugs": [],
+    "sources": [
+      "https://www.gehl.com/en-CA/our-machines/compact-track-loaders/vt320",
+      "https://views.manitou-group.com/machines/VT_320?p=c&locale=en-CA&unit=metric&format=pdf"
+    ],
+    "fitmentNote": "Specifications and engine identity are confirmed from official Gehl/Manitou sources. No exact OEM filter part numbers were verified in an authoritative catalog for this report."
+  },
+  {
+    "slug": "yanmar-vio35-6a",
+    "make": "Yanmar",
+    "model": "ViO35-6A",
+    "machineType": "Mini excavator",
+    "years": null,
+    "engineSlug": "yanmar-3tnv88f-esbv",
+    "engineModel": "3TNV88F-ESBV",
+    "ratedOperatingCapacity": null,
+    "operatingWeight": "3,580 kg (7,893 lb)",
+    "additionalSpecs": [
+      {
+        "label": "Operating weight cabin, rubber track",
+        "value": "3720 kg",
+        "sourceUrl": "https://yanmarce.com/wp-content/uploads/2023/11/YAN_230912_ViO35-6A_SpecSheet_FINAL-Web.pdf",
+        "context": "Official Yanmar Compact Equipment North America ViO35-6A specification sheet"
+      },
+      {
+        "label": "Operating weight canopy, steel track",
+        "value": "3680 kg",
+        "sourceUrl": "https://yanmarce.com/wp-content/uploads/2023/11/YAN_230912_ViO35-6A_SpecSheet_FINAL-Web.pdf",
+        "context": "Official Yanmar Compact Equipment North America ViO35-6A specification sheet"
+      },
+      {
+        "label": "Operating weight cabin, steel track",
+        "value": "3830 kg",
+        "sourceUrl": "https://yanmarce.com/wp-content/uploads/2023/11/YAN_230912_ViO35-6A_SpecSheet_FINAL-Web.pdf",
+        "context": "Official Yanmar Compact Equipment North America ViO35-6A specification sheet"
+      },
+      {
+        "label": "Maximum digging depth",
+        "value": "3429 mm",
+        "sourceUrl": "https://yanmarce.com/product/vio35-6a/",
+        "context": "Official Yanmar Compact Equipment North America product page"
+      },
+      {
+        "label": "Bucket digging force",
+        "value": "32.1 kN",
+        "sourceUrl": "https://yanmarce.com/wp-content/uploads/2023/11/YAN_230912_ViO35-6A_SpecSheet_FINAL-Web.pdf",
+        "context": "Without quick coupler"
+      },
+      {
+        "label": "Arm digging force",
+        "value": "20.4 kN",
+        "sourceUrl": "https://yanmarce.com/wp-content/uploads/2023/11/YAN_230912_ViO35-6A_SpecSheet_FINAL-Web.pdf",
+        "context": "Without quick coupler"
+      },
+      {
+        "label": "Fuel tank capacity",
+        "value": "41 l",
+        "sourceUrl": "https://yanmarce.com/wp-content/uploads/2023/11/YAN_230912_ViO35-6A_SpecSheet_FINAL-Web.pdf",
+        "context": "Official Yanmar Compact Equipment North America ViO35-6A specification sheet"
+      },
+      {
+        "label": "Blade width",
+        "value": "1740 mm",
+        "sourceUrl": "https://yanmarce.com/wp-content/uploads/2023/11/YAN_230912_ViO35-6A_SpecSheet_FINAL-Web.pdf",
+        "context": "Official Yanmar Compact Equipment North America ViO35-6A specification sheet"
+      }
+    ],
+    "serialBreaks": [],
+    "fluidSpecs": [],
+    "filterSlugs": [],
+    "couplerSlugs": [],
+    "sources": [
+      "https://yanmarce.com/product/vio35-6a/",
+      "https://yanmarce.com/wp-content/uploads/2023/11/YAN_230912_ViO35-6A_SpecSheet_FINAL-Web.pdf"
+    ],
+    "fitmentNote": "Engine model, Tier 4 Final status, weights, dimensions, and performance are confirmed from Yanmar Compact Equipment North America sources. Rated operating capacity and fluid service capacities were not stated in the opened sources and remain null/empty."
+  }
 ]
