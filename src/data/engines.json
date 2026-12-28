@@ -3,32 +3,35 @@
     "slug": "kubota-v3307-cr-te4",
     "manufacturer": "Kubota",
     "model": "V3307-CR-TE4",
-    "displacementLiters": null,
+    "displacementLiters": 3.331,
     "fuelType": "Diesel",
-    "emissionsTier": null,
+    "emissionsTier": "EPA Tier 4",
     "machineSlugs": [
-      "kubota-svl75-2"
+      "kubota-svl75-2",
+      "kubota-ssv75"
     ],
     "sources": [
       "https://www.kubotausa.com/docs/default-source/brochure-sheets/skid-steer-loaders.pdf?sfvrsn=449e7440_4",
-      "https://shop.donaldson.com/store/en-us/search?Ntk=appid&st=app&Ntt=app494003&N=3024336853&equipmentModel=KUBOTA%20SVL75-2"
+      "https://shop.donaldson.com/store/en-us/search?Ntk=appid&st=app&Ntt=app494003&N=3024336853&equipmentModel=KUBOTA%20SVL75-2",
+      "https://media.kubota.io/uploads/SVL75-Track-Loader-Operator-Manual.pdf"
     ],
-    "note": "The cited Kubota SVL75-2 brochure and Donaldson application identify this engine. Confirm full engine tag and serial-specific machine fitment."
+    "note": "The cited Kubota SVL75-2 brochure and Donaldson application identify this engine. Confirm full engine tag and serial-specific machine fitment. Enrichment: SVL75-2 operator manual states 3331 cc and EPA Tier 4."
   },
   {
     "slug": "kubota-v3800",
     "manufacturer": "Kubota",
     "model": "V3800",
-    "displacementLiters": null,
+    "displacementLiters": 3.77,
     "fuelType": "Diesel",
-    "emissionsTier": null,
+    "emissionsTier": "EPA Tier 4",
     "machineSlugs": [
       "bobcat-t770"
     ],
     "sources": [
-      "https://assets.bobcat.com/products/compact-track-loader/specs-pdf/T770-Catalogue-Specs.pdf"
+      "https://assets.bobcat.com/products/compact-track-loader/specs-pdf/T770-Catalogue-Specs.pdf",
+      "https://www.kubotausa.com/docs/default-source/brochure-sheets/construction-full-product-line-2024.pdf?sfvrsn=92feb8f7_4"
     ],
-    "note": "T770 brochure identifies Kubota V3800. Confirm suffix, emissions version and serial range on machine/engine plates."
+    "note": "T770 brochure identifies Kubota V3800. Confirm suffix, emissions version and serial range on machine/engine plates. Enrichment: Kubota construction brochure lists V3800 at 230 cu in (converted to 3.77 L) and CRS-TE4; conversion uses 230 cu in x 0.016387064."
   },
   {
     "slug": "kubota-d1803-cr-te4",
@@ -36,7 +39,7 @@
     "model": "D1803-CR-TE4",
     "displacementLiters": 1.826,
     "fuelType": "Diesel",
-    "emissionsTier": "Verify on unit",
+    "emissionsTier": "Tier 4 Final",
     "machineSlugs": [
       "kubota-kx040-4"
     ],
@@ -44,7 +47,7 @@
       "https://www.kubotausa.com/docs/default-source/brochure-sheets/kx040.pdf?sfvrsn=db4b902d_4",
       "https://www.baldwinfilters.com/content/dam/Parker-com/Literature/EMAM/EMAM_Baldwin_Product_Picks_PF46278.pdf"
     ],
-    "note": "Official Kubota brochure identifies D1803-CR-TE4 for the cited KX040-4. Verify emissions variant and full engine tag."
+    "note": "Official Kubota brochure identifies D1803-CR-TE4 for the cited KX040-4. Verify emissions variant and full engine tag. Enrichment: Kubota brochure states 1826 cc and Tier 4 Final."
   },
   {
     "slug": "bobcat-e35-engine",
@@ -58,7 +61,8 @@
     ],
     "sources": [
       "https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/e35",
-      "https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/non-current-models/e35"
+      "https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/non-current-models/e35",
+      "https://www.bobcat.com"
     ],
     "note": "Cited current Bobcat E35 product page identifies this engine; Bobcat also documents a non-current E35 with a different engine. Confirm machine variant and serial."
   },
@@ -68,7 +72,7 @@
     "model": "C3.3B DIT",
     "displacementLiters": 3.3,
     "fuelType": "Diesel",
-    "emissionsTier": "Verify on unit",
+    "emissionsTier": "EPA Tier 4 Final",
     "machineSlugs": [
       "cat-259d3",
       "cat-262d3"
@@ -76,9 +80,10 @@
     "sources": [
       "https://s7d2.scene7.com/is/content/Caterpillar/CM20190726-932c7-3cd82",
       "https://shop.donaldson.com/store/en-as/search?Ntk=appid&st=app&Ntt=app537153&N=3024336853&equipmentModel=CATERPILLAR%20259D3",
-      "https://shop.donaldson.com/store/en-gu/search?Ntk=appid&st=app&Ntt=app445029&N=3024336853&equipmentModel=CATERPILLAR%20262D3"
+      "https://shop.donaldson.com/store/en-gu/search?Ntk=appid&st=app&Ntt=app445029&N=3024336853&equipmentModel=CATERPILLAR%20262D3",
+      "https://s7d2.scene7.com/is/content/Caterpillar/CM20190507-6f427-5c2f6"
     ],
-    "note": "Referenced 259D3 and 262D3 configurations use Cat C3.3B DIT. Verify emission family, arrangement and machine serial."
+    "note": "Referenced 259D3 and 262D3 configurations use Cat C3.3B DIT. Verify emission family, arrangement and machine serial. Enrichment: Cat specification sheets state 3.3 L; 262D3 sheet states Tier 4 Final/Stage V."
   },
   {
     "slug": "yanmar-4tnv94fht",
@@ -86,25 +91,29 @@
     "model": "4TNV94FHT",
     "displacementLiters": 3.1,
     "fuelType": "Diesel",
-    "emissionsTier": "Verify on unit",
+    "emissionsTier": "EPA Final Tier 4 / EU Stage IV",
     "machineSlugs": [
-      "john-deere-333g"
+      "john-deere-333g",
+      "john-deere-331g"
     ],
     "sources": [
-      "https://www.deere.com/assets/pdfs/common/products/sync/DKAGCTL333-333G-compact-track-loader.pdf"
+      "https://www.deere.com/assets/pdfs/common/products/sync/DKAGCTL333-333G-compact-track-loader.pdf",
+      "https://www.deere.com/assets/pdfs/common/products/compact-track-loaders/325g-331g-333g/Compact-Track-Loaders-G-Series-DKAGCTLL.pdf"
     ],
-    "note": "The cited Deere 333G specification identifies Yanmar 4TNV94FHT, not 4TNV98C. Confirm full engine tag and machine PIN."
+    "note": "The cited Deere 333G specification identifies Yanmar 4TNV94FHT, not 4TNV98C. Confirm full engine tag and machine PIN. Enrichment: John Deere OEM specification PDF states 3.1 L and EPA Final Tier 4/EU Stage IV."
   },
   {
     "slug": "yanmar-4tnv98c",
     "manufacturer": "Yanmar",
     "model": "4TNV98C",
-    "displacementLiters": null,
+    "displacementLiters": 3.319,
     "fuelType": "Diesel",
-    "emissionsTier": null,
+    "emissionsTier": "EPA Tier 4 Final / EU Stage V",
     "machineSlugs": [],
-    "sources": [],
-    "note": "Requested engine-family directory stub. No exact fitment to the ten verified machine records was established in the reviewed sources."
+    "sources": [
+      "https://www.yanmar.com/eu/industrial/product/engines/4tnv98c/"
+    ],
+    "note": "Requested engine-family directory stub. No exact fitment to the ten verified machine records was established in the reviewed sources. Enrichment: Yanmar manufacturer page states 3.319 L and EPA Tier 4 Final/EU Stage V."
   },
   {
     "slug": "doosan-d24",
@@ -123,12 +132,14 @@
     "slug": "kubota-v3307",
     "manufacturer": "Kubota",
     "model": "V3307",
-    "displacementLiters": null,
+    "displacementLiters": 3.331,
     "fuelType": "Diesel",
     "emissionsTier": null,
     "machineSlugs": [],
-    "sources": [],
-    "note": "Requested engine family. This generic family label is intentionally not linked to the SVL75-2 CR-TE4 variant."
+    "sources": [
+      "https://www.kubotausa.com/docs/default-source/brochure-sheets/construction-full-product-line-2024.pdf?sfvrsn=92feb8f7_4"
+    ],
+    "note": "Requested engine family. This generic family label is intentionally not linked to the SVL75-2 CR-TE4 variant. Enrichment: Kubota brochure identifies V3307 family at 203.3 cu in; converted to 3.331 L. Exact emissions tier for this generic existing slug is not assigned."
   },
   {
     "slug": "case-f5hfl463a-g032",
@@ -145,5 +156,362 @@
       "https://cnhi-p-001-delivery.sitecorecontenthub.cloud/api/public/content/c4c929c850d84c448201ef959851bce0?v=dcc6f126"
     ],
     "note": "Cited CASE TR310B brochure specifies this engine. Verify installed engine label and PIN/serial before service-part lookup."
+  },
+  {
+    "slug": "bobcat-d18",
+    "manufacturer": "Bobcat",
+    "model": "D18",
+    "displacementLiters": null,
+    "fuelType": "Diesel",
+    "emissionsTier": null,
+    "machineSlugs": [
+      "bobcat-e42",
+      "bobcat-e50"
+    ],
+    "sources": [
+      "https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/non-current-models/e42",
+      "https://www.bobcat.com/na/en/equipment/excavators/compact-excavators/non-current-models/e50"
+    ],
+    "note": "Official Bobcat model pages list D18 as an engine model for E42 and E50. Displacement and emissions tier were not stated on the opened authoritative pages, so they remain null."
+  },
+  {
+    "slug": "cat-c2-2",
+    "manufacturer": "Caterpillar",
+    "model": "C2.2 (turbo)",
+    "displacementLiters": 2.2,
+    "fuelType": "Diesel",
+    "emissionsTier": "U.S. EPA Tier 4 Final / EU Stage V",
+    "machineSlugs": [
+      "cat-236d3"
+    ],
+    "sources": [
+      "https://www.cat.com/en_US/products/new/equipment/skid-steer-and-compact-track-loaders/skid-steer-loaders/30056688546281.html"
+    ],
+    "note": "CAT 236D3 product specifications identify the engine and displacement; sustainability section states emissions standards."
+  },
+  {
+    "slug": "cat-c1-7",
+    "manufacturer": "Caterpillar",
+    "model": "C1.7",
+    "displacementLiters": 1.7,
+    "fuelType": "Diesel",
+    "emissionsTier": "U.S. EPA Tier 4 Final",
+    "machineSlugs": [
+      "cat-303-5e2-cr"
+    ],
+    "sources": [
+      "https://s7d2.scene7.com/is/content/Caterpillar/CM20151207-45447-52782"
+    ],
+    "note": "CAT 303.5E2 CR specalog identifies C1.7 and states U.S. EPA Tier 4 Final."
+  },
+  {
+    "slug": "cat-c2-4",
+    "manufacturer": "Caterpillar",
+    "model": "C2.4",
+    "displacementLiters": 2.4,
+    "fuelType": "Diesel",
+    "emissionsTier": "U.S. EPA Tier 4 Final / EU Stage IIIA (Tier 4 Interim outside North America)",
+    "machineSlugs": [
+      "cat-305-5e2-cr"
+    ],
+    "sources": [
+      "https://s7d2.scene7.com/is/content/Caterpillar/C10790354"
+    ],
+    "note": "CAT 305.5E2 CR specalog identifies C2.4 and region-specific emissions statements."
+  },
+  {
+    "slug": "kubota-v2607-cr-te4",
+    "manufacturer": "Kubota",
+    "model": "V2607-CR-TE4",
+    "displacementLiters": 2.615,
+    "fuelType": "Diesel",
+    "emissionsTier": "Tier 4",
+    "machineSlugs": [
+      "kubota-ssv65",
+      "kubota-kx057-4"
+    ],
+    "sources": [
+      "https://www.kubotausa.com/docs/default-source/brochure-sheets/skid-steer-loaders.pdf?sfvrsn=449e7440_4",
+      "https://www.kubotausa.com/docs/default-source/brochure-sheets/kx057.pdf?sfvrsn=caf9156a_4"
+    ],
+    "note": "Kubota brochures identify model and displacement."
+  },
+  {
+    "slug": "kubota-v3800-tief4",
+    "manufacturer": "Kubota",
+    "model": "V3800-TIEF4",
+    "displacementLiters": 3.769,
+    "fuelType": "Diesel",
+    "emissionsTier": "Tier 4 Final",
+    "machineSlugs": [
+      "kubota-svl95-2s",
+      "kubota-svl97-2"
+    ],
+    "sources": [
+      "https://www.kubotausa.com/docs/default-source/brochure-sheets/svl97-final-2021.pdf?sfvrsn=912ff6c5_4",
+      "https://www.baldwinfilters.com/content/dam/Parker-com/Literature/EMAM/EMAM_Baldwin_Product_Picks_PF46278.pdf"
+    ],
+    "note": "Kubota brochure and Baldwin application guide."
+  },
+  {
+    "slug": "kubota-d1703m-di-e4",
+    "manufacturer": "Kubota",
+    "model": "D1703M-DI-E4",
+    "displacementLiters": 1.647,
+    "fuelType": "Diesel",
+    "emissionsTier": "Tier 4",
+    "machineSlugs": [
+      "kubota-u35-4"
+    ],
+    "sources": [
+      "https://www.kubotausa.com/docs/default-source/brochure-sheets/u35.pdf"
+    ],
+    "note": "Kubota U35-4 specification table."
+  },
+  {
+    "slug": "kubota-l3902-engine",
+    "manufacturer": "Kubota",
+    "model": "2434 cc 3-cylinder diesel (model name not stated in brochure)",
+    "displacementLiters": 2.434,
+    "fuelType": "Diesel",
+    "emissionsTier": "Tier 4 Final",
+    "machineSlugs": [
+      "kubota-l3902"
+    ],
+    "sources": [
+      "https://www.kubotausa.com/docs/default-source/brochure-sheets/l02-brochure94d1fc18-71d8-40e0-b75a-1b8f1a52a115.pdf"
+    ],
+    "note": "Kubota L02 brochure verifies 3-cylinder 2434 cc engine; model name not stated."
+  },
+  {
+    "slug": "kubota-l4701-engine",
+    "manufacturer": "Kubota",
+    "model": "2434 cc 4-cylinder diesel (model name not stated in brochure)",
+    "displacementLiters": 2.434,
+    "fuelType": "Diesel",
+    "emissionsTier": "Tier 4 Final",
+    "machineSlugs": [
+      "kubota-l4701"
+    ],
+    "sources": [
+      "https://www.kubotausa.com/docs/default-source/brochure-sheets/l4701-brochure3fbb0fca2191441cb174488574ff11e0.pdf?sfvrsn=562a4b36_8"
+    ],
+    "note": "Kubota L4701 brochure verifies 4-cylinder 2434 cc engine; model name not stated."
+  },
+  {
+    "slug": "yanmar-4tnv86cht",
+    "manufacturer": "Yanmar",
+    "model": "4TNV86CHT",
+    "displacementLiters": 2.1,
+    "fuelType": "Diesel",
+    "emissionsTier": "EPA Final Tier 4 / EU Stage IV",
+    "machineSlugs": [
+      "john-deere-317g"
+    ],
+    "sources": [
+      "https://www.deere.com/assets/pdfs/common/products/sync/DKAGCTL317-317G-compact-track-loader.pdf"
+    ],
+    "note": "Deere specification states 2.1 L."
+  },
+  {
+    "slug": "yanmar-4tnv98ct",
+    "manufacturer": "Yanmar",
+    "model": "4TNV98CT",
+    "displacementLiters": 3.3,
+    "fuelType": "Diesel",
+    "emissionsTier": "EPA Final Tier 4 / EU Stage IV",
+    "machineSlugs": [
+      "john-deere-325g"
+    ],
+    "sources": [
+      "https://www.deere.com/assets/pdfs/common/products/compact-track-loaders/325g-331g-333g/Compact-Track-Loaders-G-Series-DKAGCTLL.pdf"
+    ],
+    "note": "Deere specification states 3.3 L."
+  },
+  {
+    "slug": "yanmar-3tnv88f",
+    "manufacturer": "Yanmar",
+    "model": "3TNV88F",
+    "displacementLiters": 1.642,
+    "fuelType": "Diesel",
+    "emissionsTier": "EPA Final Tier 4 / EU Stage IV",
+    "machineSlugs": [
+      "john-deere-35g"
+    ],
+    "sources": [
+      "https://www.deere.com/assets/pdfs/common/products/excavators/excavators-mini-g-series-35g-50g-60g.pdf"
+    ],
+    "note": "Deere specification states 1.642 L."
+  },
+  {
+    "slug": "yanmar-4tnv88c",
+    "manufacturer": "Yanmar",
+    "model": "4TNV88C",
+    "displacementLiters": 2.19,
+    "fuelType": "Diesel",
+    "emissionsTier": "EPA Final Tier 4 / EU Stage IV",
+    "machineSlugs": [
+      "john-deere-50g"
+    ],
+    "sources": [
+      "https://www.deere.com/assets/pdfs/common/products/excavators/excavators-mini-g-series-35g-50g-60g.pdf"
+    ],
+    "note": "Deere specification states 2.19 L."
+  },
+  {
+    "slug": "yanmar-3tnv86ct-njt2",
+    "manufacturer": "Yanmar",
+    "model": "3TNV86CT-NJT2",
+    "displacementLiters": 1.573,
+    "fuelType": "Diesel",
+    "emissionsTier": "Final Tier 4",
+    "machineSlugs": [
+      "john-deere-3038e"
+    ],
+    "sources": [
+      "https://www-cm-us.deere.com/en-us/products-solutions/tractors/compact-tractors/3038e-compact-tractor-mtq4q0xw"
+    ],
+    "note": "Deere page states 96 cu in displacement; converted to 1.573 L."
+  },
+  {
+    "slug": "case-f5hfl463ag032",
+    "manufacturer": "FPT Industrial",
+    "model": "F5HFL463A*G032",
+    "displacementLiters": null,
+    "fuelType": "Diesel",
+    "emissionsTier": "Tier 4 Final",
+    "machineSlugs": [
+      "case-sv280b",
+      "case-tv370b"
+    ],
+    "sources": [
+      "https://www.casece.com/en-ca/northamerica/products/skid-steer-loaders/sv280b",
+      "https://www.casece.com/en-us/northamerica/products/compact-track-loaders/tv370b"
+    ],
+    "note": "Engine model and Tier 4 Final certification are stated on the official CASE product pages; displacement was not stated there."
+  },
+  {
+    "slug": "case-yanmar-3tnv88f-eshyb",
+    "manufacturer": "Yanmar",
+    "model": "3TNV88F-ESHYB",
+    "displacementLiters": null,
+    "fuelType": "Diesel",
+    "emissionsTier": null,
+    "machineSlugs": [
+      "case-cx37c"
+    ],
+    "sources": [
+      "https://www.casece.com/en-us/northamerica/products/excavators/mini-excavators/cx37c"
+    ],
+    "note": "The exact engine model is stated in CASE standard equipment; displacement and emissions tier were not stated on the opened page."
+  },
+  {
+    "slug": "yanmar-4tnv98t-zxnmi",
+    "manufacturer": "Yanmar",
+    "model": "4TNV98T ZXNMI",
+    "displacementLiters": 3.31,
+    "fuelType": "Diesel",
+    "emissionsTier": "iT4",
+    "machineSlugs": [
+      "gehl-r220"
+    ],
+    "sources": [
+      "https://www.gehl.com/en-AU/our-machines/compact-skid-loaders/r220",
+      "https://views.manitou-group.com/machines/50810122?p=c&locale=en-AU&unit=metric&format=pdf"
+    ],
+    "note": "Official Gehl/Manitou sources identify the Yanmar engine model, diesel fuel, iT4 norm, and 3.31 l displacement."
+  },
+  {
+    "slug": "deutz-td-3-6-epa",
+    "manufacturer": "Deutz",
+    "model": "TD 3.6 EPA",
+    "displacementLiters": 3.6,
+    "fuelType": null,
+    "emissionsTier": "Tier IV",
+    "machineSlugs": [
+      "gehl-vt320"
+    ],
+    "sources": [
+      "https://www.gehl.com/en-CA/our-machines/compact-track-loaders/vt320",
+      "https://views.manitou-group.com/machines/VT_320?p=c&locale=en-CA&unit=metric&format=pdf"
+    ],
+    "note": "Official Gehl/Manitou sources identify the Deutz TD 3.6 EPA engine, Tier IV designation, and 3.60 l displacement; fuel type was not explicitly stated on the opened pages."
+  },
+  {
+    "slug": "yanmar-3tnv88f-esbv",
+    "manufacturer": "Yanmar",
+    "model": "3TNV88F-ESBV",
+    "displacementLiters": null,
+    "fuelType": "Diesel",
+    "emissionsTier": "Tier 4 Final",
+    "machineSlugs": [
+      "yanmar-vio35-6a"
+    ],
+    "sources": [
+      "https://yanmarce.com/product/vio35-6a/",
+      "https://yanmarce.com/wp-content/uploads/2023/11/YAN_230912_ViO35-6A_SpecSheet_FINAL-Web.pdf"
+    ],
+    "note": "Official Yanmar Compact Equipment North America sources identify the model, water-cooled 4-cycle diesel type, 24.4 hp at 2200 rpm, and Tier 4 Final; displacement was not stated and remains null."
+  },
+  {
+    "slug": "kubota-v3307-cr-te5b-takeuchi",
+    "manufacturer": "Kubota",
+    "model": "V3307-CR-TE5B",
+    "displacementLiters": 3.331,
+    "fuelType": "Diesel",
+    "emissionsTier": null,
+    "machineSlugs": [
+      "takeuchi-tl8r2"
+    ],
+    "sources": [
+      "https://www.smsequipment.com/getmedia/981660d5-2ea8-4405-a345-b989c7a43f57/Brochure-TL8R2.pdf"
+    ],
+    "note": "Takeuchi TL8R2 brochure identifies Kubota V3307-CR-TE5B, 203.2 cu in (3331 ml), 74.3 hp at 2,600 rpm. Emissions tier designation for the TE5B suffix was not stated in the opened brochure text, so it remains null; confirm engine tag."
+  },
+  {
+    "slug": "kubota-v3307-cr-te4b-takeuchi",
+    "manufacturer": "Kubota",
+    "model": "V3307CR-TE4B",
+    "displacementLiters": 3.3,
+    "fuelType": "Diesel",
+    "emissionsTier": "EPA Final Tier 4",
+    "machineSlugs": [
+      "takeuchi-tl10v2"
+    ],
+    "sources": [
+      "https://houstonmachinery.com/wp-content/uploads/2024/11/Brochure-TL10V2-US.pdf"
+    ],
+    "note": "Takeuchi TL10V2 brochure identifies Kubota V3307CR-TE4B, 203 cu in (3.3 L), EPA Final Tier 4 emission compliant. Confirm full engine tag."
+  },
+  {
+    "slug": "yanmar-4tnv88c-takeuchi",
+    "manufacturer": "Yanmar",
+    "model": "4TNV88C",
+    "displacementLiters": 2.2,
+    "fuelType": "Diesel",
+    "emissionsTier": "U.S. EPA Final Tier 4",
+    "machineSlugs": [
+      "takeuchi-tb240"
+    ],
+    "sources": [
+      "https://www.centralilag.com/wp-content/uploads/2024/07/Brochure-TB240-Excavator-min.pdf"
+    ],
+    "note": "Takeuchi TB240 brochure identifies Yanmar 4TNV88C, 133.6 cu in (2.2 L), U.S. EPA Final Tier 4 compliant with DOC+DPF. Distinct from john-deere-50g record yanmar-4tnv88c (same engine family, different machine application record)."
+  },
+  {
+    "slug": "yanmar-4tnv86ct-takeuchi",
+    "manufacturer": "Yanmar",
+    "model": "4TNV86CT",
+    "displacementLiters": 2.1,
+    "fuelType": "Diesel",
+    "emissionsTier": "U.S. EPA Final Tier 4",
+    "machineSlugs": [
+      "takeuchi-tb260"
+    ],
+    "sources": [
+      "https://houstonmachinery.com/wp-content/uploads/2024/10/Brochure-TB260-US.pdf",
+      "https://www.rentalex.com/wp-content/uploads/2022/11/PARTS-MANUAL-TB260-BQ1Z002-5-0-SN-126100003-.pdf"
+    ],
+    "note": "Takeuchi TB260 brochure identifies Yanmar 4TNV86CT, 127.6 cu in (2.1 L), U.S. EPA Final Tier 4 compliant. Parts manual lists 4TNV86CT-PTB (cab) / PTB1 (canopy) variants from S/N 126100003. Distinct from john-deere-317g record yanmar-4tnv86cht."
   }
 ]
