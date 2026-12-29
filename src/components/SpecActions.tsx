@@ -1,16 +1,53 @@
 "use client";
 
-import { useState } from "react";
-import { AffiliateDisclosure } from "@/components/AffiliateDisclosure";
+import Link from "next/link";
+import { AffiliateDisclosure } from "./AffiliateDisclosure";
 
-export function SpecActions({ title, partNumber }: { title: string; partNumber?: string }) {
-  const [copied, setCopied] = useState(false);
-  const share = async () => { const data = { title, text: partNumber ? `${title} — ${partNumber}` : title, url: window.location.href }; try { if (navigator.share) await navigator.share(data); else { await navigator.clipboard.writeText(data.url); setCopied(true); setTimeout(() => setCopied(false), 2000); } } catch { /* user dismissed native share */ } };
-  return <div className="spec-actions"><button type="button" className="button button--outline" onClick={() => window.print()}>PRINT SPEC / STICKER</button><button type="button" className="button button--outline" onClick={share}>{copied ? "LINK COPIED" : "SHARE / COPY LINK"}</button>{partNumber && partNumber !== "LOOKUP REQUIRED" && <><a className="button button--amber" href={`/api/out?q=${encodeURIComponent(partNumber)}&vendor=amazon`} rel="sponsored nofollow noopener noreferrer">SEARCH AMAZON ↗</a><a className="button button--outline" href={`/api/out?q=${encodeURIComponent(partNumber)}&vendor=ebay`} rel="sponsored nofollow noopener noreferrer">SEARCH EBAY ↗</a><AffiliateDisclosure/></>}</div>;
+interface SpecActionsProps {
+  query: string;
+  slug?: string;
+  sourceUrl?: string;
 }
 
-export function ReportFitmentLink({ machine, part }: { machine: string; part?: string }) {
-  const subject = encodeURIComponent(`Fitment check: ${machine}`);
-  const body = encodeURIComponent(`Please review this SkidSpecs catalog entry for a possible fitment mismatch.\nMachine: ${machine}\nPart: ${part ?? "not listed"}\n\nAdd serial/PIN range and source reference if available.`);
-  return <a className="text-link" href={`mailto:parts@skidspecs.com?subject=${subject}&body=${body}`}>Report possible mismatch ↗</a>;
+export function SpecActions({ query, slug, sourceUrl }: SpecActionsProps) {
+  const params = new URLSearchParams();
+  params.set("q", query);
+  if (slug) params.set("slug", slug);
+
+  const amazonHref = `/api/out?${params.toString()}&vendor=amazon`;
+  const ebayHref = `/api/out?${params.toString()}&vendor=ebay`;
+
+  return (
+    <div className="spec-actions">
+      <div className="action-row">
+        <a
+          href={amazonHref}
+          target="_blank"
+          rel="sponsored nofollow noopener noreferrer"
+          className="btn-primary"
+        >
+          SEARCH AMAZON ↗
+        </a>
+        <a
+          href={ebayHref}
+          target="_blank"
+          rel="sponsored nofollow noopener noreferrer"
+          className="btn-secondary"
+        >
+          SEARCH EBAY ↗
+        </a>
+        {sourceUrl && (
+          <Link
+            href={sourceUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-ghost"
+          >
+            OEM SOURCE ↗
+          </Link>
+        )}
+      </div>
+      <AffiliateDisclosure />
+    </div>
+  );
 }
