@@ -1,0 +1,2056 @@
+{
+  "bobcat-6667352-fuel": {
+    "slug": "bobcat-6667352-fuel",
+    "partNumber": "6667352",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Amazon ASIN B01B0UT86U title says Donaldson P551039 but structured brand is Aftermarket Filtration Experts (third-party 3-pack); Donaldson brand identity not confirmed on the listing, so left null under strict exact-brand rule. Donaldson P551039 does cross to Bobcat 6667352 in the manufacturer catalog.",
+    "evidence": [
+      "https://shop.bobcat.com/fuel-filter-with-water-separator-6667352",
+      "https://shop.donaldson.com/store/en-at/product/P551039/7632",
+      "https://www.amazon.com/DONALDSON-P551039-FILTER-BOBCAT-6667352/dp/B01B0UT86U"
+    ],
+    "catalogChanges": []
+  },
+  "bobcat-6678233-oil": {
+    "slug": "bobcat-6678233-oil",
+    "partNumber": "6678233",
+    "matchedBrand": "Donaldson",
+    "matchedPartNumber": "P551042",
+    "asin": "B0161MZUNC",
+    "amazonUrl": "https://www.amazon.com/dp/B0161MZUNC?tag=skidspecs-20",
+    "rating": "3.4",
+    "reviewCount": 5,
+    "status": "verified",
+    "specNote": "Cross-record reuse: Donaldson P551042 manufacturer catalog explicitly lists Bobcat 6678233 as a cross-reference; the donaldson-p551042-oil record verified Amazon ASIN B0161MZUNC (Donaldson brand, 3.4/5 from 5 ratings, in stock). The SEGULER listing found for this slug itself was excluded as a generic seller.",
+    "evidence": [
+      "https://shop.donaldson.com/store/en-lu/product/p551042/25154",
+      "https://www.amazon.com/Donaldson-P551042-Lube-Filter/dp/B0161MZUNC"
+    ],
+    "catalogChanges": [
+      {
+        "field": "thread",
+        "oldValue": null,
+        "newValue": "3/4-16 UN",
+        "kind": "enrichment",
+        "source": "https://shop.bobcat.com/6678233-engine-oil-filter"
+      },
+      {
+        "field": "outsideDiameterMm",
+        "oldValue": null,
+        "newValue": 93,
+        "kind": "enrichment",
+        "source": "https://shop.bobcat.com/6678233-engine-oil-filter"
+      },
+      {
+        "field": "lengthMm",
+        "oldValue": null,
+        "newValue": 93,
+        "kind": "enrichment",
+        "source": "https://shop.bobcat.com/6678233-engine-oil-filter"
+      },
+      {
+        "field": "gasketOdMm",
+        "oldValue": null,
+        "newValue": 72,
+        "kind": "enrichment",
+        "source": "https://shop.bobcat.com/6678233-engine-oil-filter"
+      },
+      {
+        "field": "micronRating",
+        "oldValue": null,
+        "newValue": 40,
+        "kind": "enrichment",
+        "source": "https://shop.bobcat.com/6678233-engine-oil-filter"
+      },
+      {
+        "field": "crossReferences",
+        "oldValue": "[] (none added previously for this cross)",
+        "newValue": "Bobcat 6678233 -> Donaldson P551042",
+        "kind": "enrichment",
+        "source": "https://shop.donaldson.com/store/en-lu/product/p551042/25154"
+      }
+    ]
+  },
+  "bobcat-6692337-hydraulic": {
+    "slug": "bobcat-6692337-hydraulic",
+    "partNumber": "6692337",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only live Amazon listings found were generic aftermarket sellers (e.g. GETOPAUTO) claiming 6692337; no Bobcat-branded or verified Donaldson/Baldwin/WIX listing established.",
+    "evidence": [
+      "https://shop.bobcat.com/6692337-hydraulic-filter-cartridge",
+      "https://www.amazon.com/dp/B0CKDWX8NX",
+      "https://shop.donaldson.com/store/en-us/search?Ntk=appid&st=app&Ntt=6692337"
+    ],
+    "catalogChanges": [
+      {
+        "field": "outsideDiameterMm",
+        "oldValue": null,
+        "newValue": 72,
+        "kind": "enrichment",
+        "source": "https://shop.bobcat.com/6692337-hydraulic-filter-cartridge"
+      },
+      {
+        "field": "lengthMm",
+        "oldValue": null,
+        "newValue": 121.4,
+        "kind": "enrichment",
+        "source": "https://shop.bobcat.com/6692337-hydraulic-filter-cartridge"
+      },
+      {
+        "field": "gasketOdMm",
+        "oldValue": null,
+        "newValue": 32.05,
+        "kind": "enrichment",
+        "source": "https://shop.bobcat.com/6692337-hydraulic-filter-cartridge"
+      }
+    ]
+  },
+  "bobcat-7008043-air": {
+    "slug": "bobcat-7008043-air",
+    "partNumber": "7008043",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only live Amazon listing found was FLTRUCKTOP aftermarket kit claiming 7008043; no Bobcat-branded or verified Donaldson P628328 listing established.",
+    "evidence": [
+      "https://shop.bobcat.com/7008043-outer-air-filter",
+      "https://shop.donaldson.com/store/en-us/product/p628328/64567",
+      "https://www.dieselequipmentinc.com/products/p628328",
+      "https://www.amazon.com/dp/B0CQKVHMJC"
+    ],
+    "catalogChanges": [
+      {
+        "field": "outsideDiameterMm",
+        "oldValue": null,
+        "newValue": 164.9,
+        "kind": "enrichment",
+        "source": "https://shop.bobcat.com/7008043-outer-air-filter"
+      },
+      {
+        "field": "lengthMm",
+        "oldValue": null,
+        "newValue": 257.9,
+        "kind": "enrichment",
+        "source": "https://shop.bobcat.com/7008043-outer-air-filter"
+      },
+      {
+        "field": "crossReferences",
+        "oldValue": "[] (none added previously for this cross)",
+        "newValue": "Bobcat 7008043 -> Donaldson P628328",
+        "kind": "enrichment",
+        "source": "https://shop.donaldson.com/store/en-us/product/p628328/64567"
+      }
+    ]
+  },
+  "bobcat-7286322-air": {
+    "slug": "bobcat-7286322-air",
+    "partNumber": "7286322",
+    "matchedBrand": "Baldwin Filters",
+    "matchedPartNumber": "PA31013",
+    "asin": "B08B9N1726",
+    "amazonUrl": "https://www.amazon.com/dp/B08B9N1726?tag=skidspecs-20",
+    "rating": "4.9",
+    "reviewCount": 12,
+    "status": "verified",
+    "specNote": "Baldwin PA31013 listing explicitly lists Bobcat OEM 7286322 (and predecessor 7221933); Donaldson DBA5306 independently cross-references Bobcat 7286322. 4.9/5 from 12 ratings; only 1 left in stock when checked.",
+    "evidence": [
+      "https://shop.bobcat.com/outer-air-filter-7286322",
+      "https://www.amazon.com/PA31013-Baldwin-Primary-Element-Replaces/dp/B08B9N1726",
+      "https://shop.donaldson.com/store/en-us/product/DBA5306/prod390132"
+    ],
+    "catalogChanges": []
+  },
+  "bobcat-7008044-air-inner": {
+    "slug": "bobcat-7008044-air-inner",
+    "partNumber": "7008044",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Amazon P629468 listing found was Generic-branded (B0DHPPQFK5), not Donaldson; second listing (B0GKNYYLRY) unavailable. No verified Donaldson-branded listing.",
+    "evidence": [
+      "https://shop.bobcat.com/7008044-inner-air-filter",
+      "https://shop.donaldson.com/store/en-us/product/P629468/64568",
+      "https://d378uqpffdqxi2.cloudfront.net/Donaldson%20Datasheets/P629468.pdf",
+      "https://www.amazon.com/Generic-Filter-Safety-Radialseal-P629468/dp/B0DHPPQFK5",
+      "https://www.amazon.com/Filter-7008043-7008044-P628328-P629468/dp/B0GKNYYLRY"
+    ],
+    "catalogChanges": [
+      {
+        "field": "outsideDiameterMm",
+        "oldValue": null,
+        "newValue": 126,
+        "kind": "enrichment",
+        "source": "https://d378uqpffdqxi2.cloudfront.net/Donaldson%20Datasheets/P629468.pdf"
+      },
+      {
+        "field": "lengthMm",
+        "oldValue": null,
+        "newValue": 234,
+        "kind": "enrichment",
+        "source": "https://d378uqpffdqxi2.cloudfront.net/Donaldson%20Datasheets/P629468.pdf"
+      }
+    ]
+  },
+  "bobcat-7002734-hydraulic-tank": {
+    "slug": "bobcat-7002734-hydraulic-tank",
+    "partNumber": "7002734",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only live Amazon listing found was HIFI aftermarket (SH51505V) claiming to replace 7002734; no Bobcat-branded or verified Donaldson P583981 listing established.",
+    "evidence": [
+      "https://www.amazon.com/dp/B07V4NYQFR",
+      "https://shop.bobcat.com/hydraulic-oil-tank-filter-7002734",
+      "https://shop.bobcat.com/1000-2000-hour-maintenance-kit-canister-filter-7316231",
+      "https://shop.donaldson.com/store/en-us/product/p583981/prod2740008",
+      "https://shop.donaldson.com/store/product/P583981/prod2740008",
+      "https://shop.donaldson.com/store/fr-vu/product/p583981/prod2740008"
+    ],
+    "catalogChanges": [
+      {
+        "field": "outsideDiameterMm",
+        "oldValue": null,
+        "newValue": 102,
+        "kind": "enrichment",
+        "source": "https://shop.donaldson.com/store/product/P583981/prod2740008"
+      },
+      {
+        "field": "lengthMm",
+        "oldValue": null,
+        "newValue": 278.1,
+        "kind": "enrichment",
+        "source": "https://shop.donaldson.com/store/product/P583981/prod2740008"
+      }
+    ]
+  },
+  "bobcat-7286652-air": {
+    "slug": "bobcat-7286652-air",
+    "partNumber": "7286652",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Amazon listing B089PNJKKP is Notonmek-branded aftermarket claiming Bobcat 7286652/7010030, not a Bobcat-branded listing; Donaldson DBA5307 cross exists but no Donaldson-branded Amazon listing was verified.",
+    "evidence": [
+      "https://shop.bobcat.com/outer-air-filter-7286652",
+      "https://shop.donaldson.com/store/en-fI/product/DBA5307/74340",
+      "https://www.amazon.com/dp/B089PNJKKP",
+      "https://assets.bobcat.com/products/compact-track-loader/specs-pdf/T770-Catalogue-Specs.pdf"
+    ],
+    "catalogChanges": []
+  },
+  "bobcat-6675517-oil": {
+    "slug": "bobcat-6675517-oil",
+    "partNumber": "6675517",
+    "matchedBrand": "Donaldson",
+    "matchedPartNumber": "P550318",
+    "asin": "B00KQPNOD4",
+    "amazonUrl": "https://www.amazon.com/dp/B00KQPNOD4?tag=skidspecs-20",
+    "rating": "4.1",
+    "reviewCount": 16,
+    "status": "verified",
+    "specNote": "Donaldson P550318 is the manufacturer cross for Bobcat 6675517 (existing verified crossReference in catalog). Amazon page brand Donaldson, title Donaldson P550318 - Lube Filter, Spin-On Full Flow, In stock (8 offers/new from $22.90 at re-check). 4.1/5 from 16 ratings.",
+    "evidence": [
+      "https://shop.donaldson.com/store/en-us/search?Ntk=appid&st=app&Ntt=98958&N=3024336853&equipmentModel=BOBCAT+743DS",
+      "https://www.amazon.com/dp/B00KQPNOD4",
+      "https://shop.bobcat.com/6675517-engine-oil-filter"
+    ],
+    "catalogChanges": []
+  },
+  "bobcat-6672467-air": {
+    "slug": "bobcat-6672467-air",
+    "partNumber": "6672467",
+    "matchedBrand": "Donaldson",
+    "matchedPartNumber": "P821575",
+    "asin": "B00KNIUUCC",
+    "amazonUrl": "https://www.amazon.com/dp/B00KNIUUCC?tag=skidspecs-20",
+    "rating": "4.8",
+    "reviewCount": 499,
+    "status": "verified",
+    "specNote": "Donaldson P821575 manufacturer cross to Bobcat 6672467; Amazon listing brand Donaldson, OEM 6672467-BOBCAT in details, In Stock, 4.8/5 from 499 ratings.",
+    "evidence": [
+      "https://shop.bobcat.com/6672467-outer-air-filter",
+      "https://shop.donaldson.com/store/en-mx/product/p821575/22362",
+      "https://www.amazon.com/Donaldson-P821575-Air-Filter-Primary/dp/B00KNIUUCC"
+    ],
+    "catalogChanges": [
+      {
+        "field": "outsideDiameterMm",
+        "oldValue": null,
+        "newValue": 105.5,
+        "kind": "enrichment",
+        "source": "https://shop.bobcat.com/6672467-outer-air-filter"
+      },
+      {
+        "field": "lengthMm",
+        "oldValue": null,
+        "newValue": 265,
+        "kind": "enrichment",
+        "source": "https://shop.bobcat.com/6672467-outer-air-filter"
+      }
+    ]
+  },
+  "bobcat-6667352-fuel-e35": {
+    "slug": "bobcat-6667352-fuel-e35",
+    "partNumber": "6667352",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Same listing as bobcat-6667352-fuel (B01B0UT86U): title says Donaldson P551039 but structured brand is Aftermarket Filtration Experts; brand identity not confirmed, left null.",
+    "evidence": [
+      "https://shop.bobcat.com/fuel-filter-with-water-separator-6667352",
+      "https://shop.donaldson.com/store/en-pe/product/p551039/7632",
+      "https://shop.donaldson.com/store/en-pe/search?Ntk=appid&st=app&Ntt=app543002&N=3024336853&equipmentModel=BOBCAT%20E35",
+      "https://www.amazon.com/dp/B01B0UT86U"
+    ],
+    "catalogChanges": [
+      {
+        "field": "thread",
+        "oldValue": null,
+        "newValue": "M16 x 1.5",
+        "kind": "enrichment",
+        "source": "https://shop.bobcat.com/fuel-filter-with-water-separator-6667352"
+      },
+      {
+        "field": "outsideDiameterMm",
+        "oldValue": null,
+        "newValue": 77,
+        "kind": "enrichment",
+        "source": "https://shop.bobcat.com/fuel-filter-with-water-separator-6667352"
+      },
+      {
+        "field": "lengthMm",
+        "oldValue": null,
+        "newValue": 102,
+        "kind": "enrichment",
+        "source": "https://shop.bobcat.com/fuel-filter-with-water-separator-6667352"
+      },
+      {
+        "field": "gasketOdMm",
+        "oldValue": null,
+        "newValue": 70,
+        "kind": "enrichment",
+        "source": "https://shop.bobcat.com/fuel-filter-with-water-separator-6667352"
+      },
+      {
+        "field": "micronRating",
+        "oldValue": null,
+        "newValue": 15,
+        "kind": "enrichment",
+        "source": "https://shop.bobcat.com/fuel-filter-with-water-separator-6667352"
+      }
+    ]
+  },
+  "kubota-v0511-65150-hydraulic": {
+    "slug": "kubota-v0511-65150-hydraulic",
+    "partNumber": "V0511-65150",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was YIFALAI generic claiming V0511-65150; no Kubota-branded or verified Donaldson P584517 listing established.",
+    "evidence": [
+      "https://www.amazon.com/dp/B0CYL7R6H5",
+      "https://shop.donaldson.com/store/en-mv/product/P584517/prod2870006",
+      "https://shop.donaldson.com/store/en-us/product/p584517/prod2870006",
+      "https://shop.donaldson.com/store/en-us/search?Ntk=appid&st=app&Ntt=app494003&N=3024336853&equipmentModel=KUBOTA%20SVL75-2",
+      "https://shop.kubotausa.com/oemparts/p/kubota_tractor/v0511-65150/filter-return",
+      "https://shop.kubotausa.com/oemparts/a/kub/6606c762be51a6c1fd1b85a4/000000-filter-and-fluid-capacity"
+    ],
+    "catalogChanges": []
+  },
+  "kubota-68773-62210-strainer": {
+    "slug": "kubota-68773-62210-strainer",
+    "partNumber": "68773-62210",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was Mhrxusd generic claiming 68773-62210; no Kubota-branded or verified Donaldson P171885 listing established.",
+    "evidence": [
+      "https://www.amazon.com/Mhrxusd-68773-62210-Replacement-6877362210-21E-60-11130/dp/B0HC74G5ZR",
+      "https://shop.donaldson.com/store/en-us/search?Ntk=appid&st=app&Ntt=app494003&N=3024336853&equipmentModel=KUBOTA%20SVL75-2",
+      "https://shop.donaldson.com/store/en-tj/product/p171885/17064",
+      "https://www.purvisindustries.com/1246647/product/n/donaldson-p171885",
+      "https://www.messicks.com/parts/kubota/68773-62210",
+      "https://www.tractorpartsasap.com/suction-strainer-kubota-kx033-4-kx61-2-kx91-3-3s-u35-68773-62210.html"
+    ],
+    "catalogChanges": []
+  },
+  "kubota-rd579-51400-separator": {
+    "slug": "kubota-rd579-51400-separator",
+    "partNumber": "RD579-51400",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "No exact Amazon listing for RD579-51400 could be opened (search returned unrelated products). Kubota marks this separator assembly discontinued.",
+    "evidence": [
+      "https://shop.kubotausa.com/oemparts/a/kub/66f409895e09893b5944865b/r06700-kit-filter-fuel-separator-component-parts-option-s-no-35177-s-no-35177",
+      "https://shop.kubotausa.com/oemparts/p/kubota_tractor/rd579-51400/filter-assy-separator",
+      "https://www.messicks.com/parts/kubota/rd579-51400",
+      "https://www.colemanequip.com/parts/details/KubotaParts/Fuel-Filter--Water-Separator-Assembly/RD579-51400/",
+      "https://www.binghamequipment.com/products/parts/maintenance-items/filters/kubota/kubota-rd579-51400-assemblyseparato-filter",
+      "https://www.amazon.com/s?k=RD579-51400"
+    ],
+    "catalogChanges": [
+      {
+        "field": "fitmentNote (ASCII normalization)",
+        "oldValue": "Kubota option entry is explicitly serial number \u226435177. Confirm the exact machine serial and whether this option is installed.",
+        "newValue": "Kubota option entry is explicitly serial number <=35177. Confirm the exact machine serial and whether this option is installed.",
+        "kind": "fix",
+        "source": "ASCII output requirement; semantic unchanged"
+      }
+    ]
+  },
+  "kubota-v063151880-separator": {
+    "slug": "kubota-v063151880-separator",
+    "partNumber": "V0631-51880",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was Koreyoshi generic claiming V0631-51880; no Kubota-branded or verified Baldwin PF46278 / WIX WF10631 listing established.",
+    "evidence": [
+      "https://www.amazon.com/dp/B0DKDN99G7",
+      "https://www.baldwinfilters.com/content/dam/Parker-com/Literature/EMAM/EMAM_Baldwin_Product_Picks_PF46278.pdf",
+      "https://shop.kubotausa.com/oemparts/a/kub/6606c426be51a6c1fd1b7e0b/a30100-fuel-filter-component-parts",
+      "https://shop.kubotausa.com/oemparts/a/kub/6606c41dbe51a6c1fd1b7dfb/000000-filter-and-fluid-capacity"
+    ],
+    "catalogChanges": []
+  },
+  "kubota-hh164-32430-oil": {
+    "slug": "kubota-hh164-32430-oil",
+    "partNumber": "HH164-32430",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was BCXFORK generic claiming HH164-32430; no Kubota-branded listing established.",
+    "evidence": [
+      "https://shop.kubotausa.com/oemcatalogs/p/all/kubota_frequently_used_parts-frequently_used_parts-engine_components/60866176736717bec46ec035/cartridge-oil-filter",
+      "https://shop.kubotausa.com/oemparts/a/kub/6606c41dbe51a6c1fd1b7dfb/000000-filter-and-fluid-capacity",
+      "https://shop.kubotausa.com/oemparts/cl/kub/6606c415be51a6c1fd1b7dec/kx040-4-engine-parts",
+      "https://www.kubotaengine.com/wp-content/uploads/2024/02/Kubota_Parts_OilFilter_EN_HR.pdf",
+      "https://www.amazon.com/dp/B0F31TQ596"
+    ],
+    "catalogChanges": [
+      {
+        "field": "fitmentNote",
+        "oldValue": "Listed in the Kubota KX040-4 engine parts catalog; some referenced parts are discontinued. Confirm current replacement and exact serial.\"",
+        "newValue": "Listed in the Kubota KX040-4 engine parts catalog; some referenced parts are discontinued. Confirm current replacement and exact serial.",
+        "kind": "fix",
+        "source": "https://www.mycnhstore.com/eu/en/casece/cn/fuel-filter/p/84412164"
+      }
+    ]
+  },
+  "kubota-rd461-62120-hydraulic": {
+    "slug": "kubota-rd461-62120-hydraulic",
+    "partNumber": "RD461-62120",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was FridayParts generic claiming RD461-62120; no Kubota-branded listing established.",
+    "evidence": [
+      "https://www.amazon.com/dp/B0D17FC1RB",
+      "https://shop.kubotausa.com/oemparts/a/kub/6606c41dbe51a6c1fd1b7dfb/000000-filter-and-fluid-capacity",
+      "https://shop.kubotausa.com/oemparts/unitlist?id=kubota_tractor&assemid=RD461-62120",
+      "https://catalog.hifi-filter.com/en-GB/product-compatible/kubota/rd-461-62120",
+      "https://www.colemanequip.com/parts/details/KubotaParts/Kubota-Return-Filter/RD461-62120/"
+    ],
+    "catalogChanges": []
+  },
+  "kubota-rd411-62210-strainer": {
+    "slug": "kubota-rd411-62210-strainer",
+    "partNumber": "RD411-62210",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Amazon listing B009L75TQ8 is Kubota-branded but its metadata states thread M16 x 1.5, conflicting with manufacturer catalogs (1-1/2 BSPT / 1-1/2-11 BSPT). Material thread conflict unresolved, left null.",
+    "evidence": [
+      "https://www.amazon.com/-/es/Kubota-RD411-62210-Filtro-succi%C3%B3n/dp/B009L75TQ8",
+      "https://shop.kubotausa.com/oemparts/a/kub/6606c41dbe51a6c1fd1b7dfb/000000-filter-and-fluid-capacity",
+      "https://crossfilters.com/products/sfh2210-sure-filter-hydraulic-oil-filter-kubota-rd411-62210-w9505-55061",
+      "https://www.northernfilters.co.uk/product/kubota-rd41162210/",
+      "https://shop.kubotausa.com/oemparts/cl/kub/6606c415be51a6c1fd1b7dec/kx040-4-engine-parts"
+    ],
+    "catalogChanges": []
+  },
+  "kubota-rd159-51020-fuel": {
+    "slug": "kubota-rd159-51020-fuel",
+    "partNumber": "RD159-51020",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Amazon Donaldson P550049 listing (B08573H89L) found, but the explicit Donaldson-to-RD159-51020 cross was not established on the opened manufacturer cross page (it maps to SF SK 3805), and Kubota marks RD159-51020 discontinued. Cross not proven, left null.",
+    "evidence": [
+      "https://www.amazon.com/P550049-Donaldson-Filter-Replaces-ME016823/dp/B08573H89L",
+      "https://shop.kubotausa.com/oemparts/a/kub/6606c426be51a6c1fd1b7e0b/a30100-fuel-filter-component-parts",
+      "https://shop.donaldson.com/store/en-dm/product/p550049/20051",
+      "https://crossfilters.com/products/p550049-donaldson-fuel-filter-spin-on-primary",
+      "https://www.sf-filter.com/en/cross-reference-list?searchValue=RD159-51020"
+    ],
+    "catalogChanges": [
+      {
+        "field": "fitmentNote",
+        "oldValue": "KX040-4 serial range \u226431771 per Kubota catalog. Confirm PIN; later serials use a different listed part.",
+        "newValue": "KX040-4 serial range 28612-31771 per Kubota catalog (RD159-51020 from serial 28612; RD159-51022 from serial 31772; earlier serials use 1J800-43170). Confirm PIN; later serials use a different listed part.",
+        "kind": "fix",
+        "source": "https://shop.kubotausa.com/oemparts/a/kub/6606c426be51a6c1fd1b7e0b/a30100-fuel-filter-component-parts"
+      }
+    ]
+  },
+  "kubota-rd159-51022-fuel": {
+    "slug": "kubota-rd159-51022-fuel",
+    "partNumber": "RD159-51022",
+    "matchedBrand": "MANN-FILTER",
+    "matchedPartNumber": "WK 10 019",
+    "asin": "B0BFBYJZ5W",
+    "amazonUrl": "https://www.amazon.com/dp/B0BFBYJZ5W?tag=skidspecs-20",
+    "rating": null,
+    "reviewCount": null,
+    "status": "verified",
+    "specNote": "MANN-FILTER WK 10 019 listing, brand/manufacturer MANN, In Stock when checked; page exposed no numeric rating/count, so both are null. MANN official catalog lists RD159-51022-KUBOTA as OEM number. Kubota marks RD159-51022 discontinued (KX040-4 serial >=31772).",
+    "evidence": [
+      "https://shop.kubotausa.com/oemparts/a/kub/6606c426be51a6c1fd1b7e0b/a30100-fuel-filter-component-parts",
+      "https://www.mann-filter.com/us-en/catalog/search-results/product.html/wk10019_mann-filter.html",
+      "https://www.amazon.com/Mann-WK-10-019-Filter/dp/B0BFBYJZ5W"
+    ],
+    "catalogChanges": [
+      {
+        "field": "thread",
+        "oldValue": null,
+        "newValue": "M20 x 1.5",
+        "kind": "enrichment",
+        "source": "https://www.mann-filter.com/us-en/catalog/search-results/product.html/wk10019_mann-filter.html"
+      },
+      {
+        "field": "outsideDiameterMm",
+        "oldValue": null,
+        "newValue": 92,
+        "kind": "enrichment",
+        "source": "https://www.lsengineers.co.uk/filter-for-kubota-machines-oem-no-rd159-51022.html"
+      },
+      {
+        "field": "lengthMm",
+        "oldValue": null,
+        "newValue": 100,
+        "kind": "enrichment",
+        "source": "https://www.lsengineers.co.uk/filter-for-kubota-machines-oem-no-rd159-51022.html"
+      },
+      {
+        "field": "gasketOdMm",
+        "oldValue": null,
+        "newValue": 63,
+        "kind": "enrichment",
+        "source": "https://www.mann-filter.com/us-en/catalog/search-results/product.html/wk10019_mann-filter.html"
+      },
+      {
+        "field": "fitmentNote (ASCII normalization)",
+        "oldValue": "KX040-4 serial range \u226531772 per Kubota catalog. Confirm PIN and current part supersession.",
+        "newValue": "KX040-4 serial range >=31772 per Kubota catalog. Confirm PIN and current part supersession.",
+        "kind": "fix",
+        "source": "ASCII output requirement; semantic unchanged"
+      }
+    ]
+  },
+  "cat-3776969-oil": {
+    "slug": "cat-3776969-oil",
+    "partNumber": "377-6969",
+    "matchedBrand": "CAT",
+    "matchedPartNumber": "377-6969",
+    "asin": "B0FPGK1KMT",
+    "amazonUrl": "https://www.amazon.com/dp/B0FPGK1KMT?tag=skidspecs-20",
+    "rating": "5.0",
+    "reviewCount": 6,
+    "status": "verified",
+    "specNote": "Genuine CAT 377-6969 listing, CAT brand, only 11 left in stock when checked, 5.0/5 from 6 ratings. CAT official page confirms Standard Efficiency spin-on, 93 mm dia x 93 mm length.",
+    "evidence": [
+      "https://parts.cat.com/en/catcorp/product/377-6969",
+      "https://www.amazon.com/dp/B0FPGK1KMT"
+    ],
+    "catalogChanges": [
+      {
+        "field": "thread",
+        "oldValue": null,
+        "newValue": "3/4-16 UN",
+        "kind": "enrichment",
+        "source": "https://shop.donaldson.com/store/en-lu/product/p551042/25154"
+      },
+      {
+        "field": "outsideDiameterMm",
+        "oldValue": 92.99,
+        "newValue": 93,
+        "kind": "fix",
+        "source": "https://parts.cat.com/en/catcorp/product/377-6969"
+      },
+      {
+        "field": "lengthMm",
+        "oldValue": 92.99,
+        "newValue": 93,
+        "kind": "fix",
+        "source": "https://shop.donaldson.com/store/en-lu/product/p551042/25154"
+      },
+      {
+        "field": "crossReferences",
+        "oldValue": "[] (none added previously for this cross)",
+        "newValue": "Caterpillar 3776969 -> Donaldson P551042",
+        "kind": "enrichment",
+        "source": "https://shop.donaldson.com/store/en-us/product/P551042/25154"
+      }
+    ]
+  },
+  "cat-5416956-fuel": {
+    "slug": "cat-5416956-fuel",
+    "partNumber": "541-6956",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "CAT-branded listing exists but title says Advanced Efficiency while official CAT page says Standard Efficiency (and Ultra High Efficiency in its spec field) - unresolved efficiency conflict, not labeled verified.",
+    "evidence": [
+      "https://www.amazon.com/CAT-541-6956-Water-Separator-Filter/dp/B0FPGNQH5B",
+      "https://parts.cat.com/en/catcorp/product/541-6956",
+      "https://parts.cat.com/en/catcorp/equipment/compact-track-loader/259D3-31/parts-diagram",
+      "https://www.sf-filter.com/en/cross-reference-list?searchValue=541-6956",
+      "https://www.sf-filter.com/en/p/sk-48972--562830"
+    ],
+    "catalogChanges": []
+  },
+  "cat-2656619-cabin": {
+    "slug": "cat-2656619-cabin",
+    "partNumber": "265-6619",
+    "matchedBrand": "CAT",
+    "matchedPartNumber": "265-6619",
+    "asin": "B0H9SZWPMY",
+    "amazonUrl": "https://www.amazon.com/dp/B0H9SZWPMY?tag=skidspecs-20",
+    "rating": null,
+    "reviewCount": null,
+    "status": "verified",
+    "specNote": "CAT-branded 265-6619 listing, only 3 left in stock when checked; Amazon page exposed no star rating/review count, so both are null. CAT official page confirms standard-efficiency cabin filter.",
+    "evidence": [
+      "https://parts.cat.com/en/catcorp/product/265-6619",
+      "https://www.amazon.com/dp/B0H9SZWPMY"
+    ],
+    "catalogChanges": [
+      {
+        "field": "lengthMm",
+        "oldValue": null,
+        "newValue": 270,
+        "kind": "enrichment",
+        "source": "https://parts.cat.com/en/catcorp/product/265-6619"
+      }
+    ]
+  },
+  "cat-2582829-breather": {
+    "slug": "cat-2582829-breather",
+    "partNumber": "2582829",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listings found were OKwillBE / Ternksfittins generic sellers claiming 258-2829; no Caterpillar- or Donaldson-branded listing established.",
+    "evidence": [
+      "https://shop.donaldson.com/store/en-us/search?Ntk=appid&st=app&Ntt=app537153&N=3024336853&equipmentModel=CATERPILLAR%20259D3",
+      "https://shop.donaldson.com/store/en-us/product/P583598/prod2490178",
+      "https://parts.cat.com/en/catcorp/equipment/compact-track-loader/259D3-31/parts-diagram",
+      "https://www.amazon.com/Breather-258-2829-Caterpillar-259D-262C2/dp/B0C9TKSZW7",
+      "https://www.amazon.com/Breather-258-2829-Caterpillar-279D-287D/dp/B0C1G6GSYM"
+    ],
+    "catalogChanges": [
+      {
+        "field": "outsideDiameterMm",
+        "oldValue": null,
+        "newValue": 83.3,
+        "kind": "enrichment",
+        "source": "https://shop.donaldson.com/store/en-us/product/P583598/prod2490178"
+      },
+      {
+        "field": "micronRating",
+        "oldValue": null,
+        "newValue": 3,
+        "kind": "enrichment",
+        "source": "https://shop.donaldson.com/store/en-us/product/P583598/prod2490178"
+      }
+    ]
+  },
+  "cat-1106326-air": {
+    "slug": "cat-1106326-air",
+    "partNumber": "1106326",
+    "matchedBrand": "CAT",
+    "matchedPartNumber": "110-6326",
+    "asin": "B0H9V5ZSZC",
+    "amazonUrl": "https://www.amazon.com/dp/B0H9V5ZSZC?tag=skidspecs-20",
+    "rating": null,
+    "reviewCount": null,
+    "status": "verified",
+    "specNote": "CAT-branded 110-6326 primary element listing, only 4 left in stock when checked; review module did not expose a rating/count for this ASIN, so both are null. CAT catalog confirms 262D3 application.",
+    "evidence": [
+      "https://parts.cat.com/en/catcorp/product/110-6326",
+      "https://www.amazon.com/CAT-110-6326-Cleaner-Primary-Element/dp/B0H9V5ZSZC"
+    ],
+    "catalogChanges": [
+      {
+        "field": "outsideDiameterMm",
+        "oldValue": null,
+        "newValue": 164.49,
+        "kind": "enrichment",
+        "source": "https://parts.cat.com/en/catcorp/product/110-6326"
+      },
+      {
+        "field": "lengthMm",
+        "oldValue": null,
+        "newValue": 356.01,
+        "kind": "enrichment",
+        "source": "https://parts.cat.com/en/catcorp/product/110-6326"
+      }
+    ]
+  },
+  "cat-3635819-fuel": {
+    "slug": "cat-3635819-fuel",
+    "partNumber": "3635819",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was Bskoveval aftermarket 3-pack claiming 363-5819; no Caterpillar-branded listing established.",
+    "evidence": [
+      "https://parts.cat.com/en/catcorp/product/363-5819",
+      "https://shop.donaldson.com/store/en-as/search?Ntk=appid&st=app&Ntt=app445029&N=3024336853&equipmentModel=CATERPILLAR%20262D3",
+      "https://shop.donaldson.com/store/en-ad/product/p583997/74726",
+      "https://www.amazon.com/dp/B0H2D65CQT",
+      "https://parts.cat.com/en/catcorp/equipment/skid-steer-loader/262D3-31/parts-diagram"
+    ],
+    "catalogChanges": [
+      {
+        "field": "filterType",
+        "oldValue": "Fuel filter, water-separator cartridge",
+        "newValue": "Standard-efficiency fuel water separator, cartridge",
+        "kind": "enrichment",
+        "source": "https://parts.cat.com/en/catcorp/product/363-5819"
+      },
+      {
+        "field": "outsideDiameterMm",
+        "oldValue": null,
+        "newValue": 72.39,
+        "kind": "enrichment",
+        "source": "https://parts.cat.com/en/catcorp/product/363-5819"
+      },
+      {
+        "field": "lengthMm",
+        "oldValue": null,
+        "newValue": 140.49,
+        "kind": "enrichment",
+        "source": "https://parts.cat.com/en/catcorp/product/363-5819"
+      }
+    ]
+  },
+  "donaldson-p828889-air": {
+    "slug": "donaldson-p828889-air",
+    "partNumber": "P828889",
+    "matchedBrand": "Donaldson",
+    "matchedPartNumber": "P828889",
+    "asin": "B00KNIV6DY",
+    "amazonUrl": "https://www.amazon.com/dp/B00KNIV6DY?tag=skidspecs-20",
+    "rating": "4.2",
+    "reviewCount": 30,
+    "status": "verified",
+    "specNote": "Donaldson-brand P828889 listing, only 16 left in stock when checked, 4.2/5 from 30 ratings. Donaldson CAT 262D3 application lists P828889 with Caterpillar OEM 1106326.",
+    "evidence": [
+      "https://shop.donaldson.com/store/en-us/product/p828889/22390/1000",
+      "https://www.amazon.com/Donaldson-P828889-Air-Filter-Primary/dp/B00KNIV6DY"
+    ],
+    "catalogChanges": [
+      {
+        "field": "outsideDiameterMm",
+        "oldValue": null,
+        "newValue": 164.5,
+        "kind": "enrichment",
+        "source": "https://shop.donaldson.com/store/en-us/product/p828889/22390/1000"
+      },
+      {
+        "field": "lengthMm",
+        "oldValue": null,
+        "newValue": 347,
+        "kind": "enrichment",
+        "source": "https://shop.donaldson.com/store/en-us/product/p828889/22390/1000"
+      },
+      {
+        "field": "crossReferences",
+        "oldValue": "[] (none added previously for this cross)",
+        "newValue": "Donaldson P828889 -> Caterpillar 1106326",
+        "kind": "enrichment",
+        "source": "https://shop.donaldson.com/store/en-gu/search?Ntk=appid&st=app&Ntt=app445029&N=3024336853&equipmentModel=CATERPILLAR%20262D3"
+      }
+    ]
+  },
+  "donaldson-p551042-oil": {
+    "slug": "donaldson-p551042-oil",
+    "partNumber": "P551042",
+    "matchedBrand": "Donaldson",
+    "matchedPartNumber": "P551042",
+    "asin": "B0161MZUNC",
+    "amazonUrl": "https://www.amazon.com/dp/B0161MZUNC?tag=skidspecs-20",
+    "rating": "3.4",
+    "reviewCount": 5,
+    "status": "verified",
+    "specNote": "Donaldson-brand P551042 listing, only 10 left in stock when checked, 3.4/5 from 5 ratings. Donaldson catalog cross-references CAT 3776969 and Bobcat 6678233.",
+    "evidence": [
+      "https://shop.donaldson.com/store/en-us/product/P551042/25154",
+      "https://www.amazon.com/Donaldson-P551042-Lube-Filter/dp/B0161MZUNC"
+    ],
+    "catalogChanges": [
+      {
+        "field": "thread",
+        "oldValue": null,
+        "newValue": "3/4-16 UN",
+        "kind": "enrichment",
+        "source": "https://shop.donaldson.com/store/en-us/product/P551042/25154"
+      },
+      {
+        "field": "outsideDiameterMm",
+        "oldValue": null,
+        "newValue": 93,
+        "kind": "enrichment",
+        "source": "https://shop.donaldson.com/store/en-us/product/P551042/25154"
+      },
+      {
+        "field": "lengthMm",
+        "oldValue": null,
+        "newValue": 93,
+        "kind": "enrichment",
+        "source": "https://shop.donaldson.com/store/en-us/product/P551042/25154"
+      },
+      {
+        "field": "gasketOdMm",
+        "oldValue": null,
+        "newValue": 72,
+        "kind": "enrichment",
+        "source": "https://crossfilters.com/products/p551042-donaldson-lube-filter-spin-on-full-flow"
+      },
+      {
+        "field": "micronRating",
+        "oldValue": null,
+        "newValue": 40,
+        "kind": "enrichment",
+        "source": "https://crossfilters.com/products/p551042-donaldson-lube-filter-spin-on-full-flow"
+      },
+      {
+        "field": "crossReferences",
+        "oldValue": "[] (none added previously for this cross)",
+        "newValue": "Donaldson P551042 -> Caterpillar 3776969",
+        "kind": "enrichment",
+        "source": "https://shop.donaldson.com/store/en-us/product/P551042/25154"
+      },
+      {
+        "field": "crossReferences",
+        "oldValue": "[] (none added previously for this cross)",
+        "newValue": "Donaldson P551042 -> Bobcat 6678233",
+        "kind": "enrichment",
+        "source": "https://shop.donaldson.com/store/en-us/product/P551042/25154"
+      }
+    ]
+  },
+  "donaldson-p583997-fuel": {
+    "slug": "donaldson-p583997-fuel",
+    "partNumber": "P583997",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was MASBYJX-branded claiming P583997, not Donaldson; no Donaldson-branded listing established.",
+    "evidence": [
+      "https://shop.donaldson.com/store/en-us/product/p583997/74726",
+      "https://shop.donaldson.com/store/en-ad/product/p583997/74726",
+      "https://www.dieselequipmentinc.com/products/donaldson-fuel-filter-p583997",
+      "https://www.amazon.com/Fuel-Filter-P583997-for-Donaldson/dp/B0H5L1BBKC",
+      "https://www.amazon.com/s?k=Donaldson+P583997"
+    ],
+    "catalogChanges": [
+      {
+        "field": "fitmentNote (ASCII normalization)",
+        "oldValue": "Donaldson CAT 262D3 application result. The reviewed reference does not state a direct CAT 3635819\u2194P583997 pair; confirm both on exact machine/serial.",
+        "newValue": "Donaldson CAT 262D3 application result. The reviewed reference does not state a direct CAT 3635819<->P583997 pair; confirm both on exact machine/serial.",
+        "kind": "fix",
+        "source": "ASCII output requirement; semantic unchanged"
+      }
+    ]
+  },
+  "jd-kv16429-air": {
+    "slug": "jd-kv16429-air",
+    "partNumber": "KV16429",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was SPJIUQI generic claiming KV16429; no John Deere-branded listing established.",
+    "evidence": [
+      "https://shop.deere.com/us/product/KV16429%3A-Primary-Air-Filter-Element/p/KV16429",
+      "https://www.deere.com/assets/pdfs/common/qrg/full-tree-skid-steer/333g314413.pdf",
+      "https://ecatalog.donaldson.com/view/477214960/259/",
+      "https://www.amazon.com/SPJIUQI-KV16429-P828889-P829333-Donaldson/dp/B0GTCHGTV5"
+    ],
+    "catalogChanges": []
+  },
+  "jd-miu800650-oil": {
+    "slug": "jd-miu800650-oil",
+    "partNumber": "MIU800650",
+    "matchedBrand": "John Deere",
+    "matchedPartNumber": "MIU800650",
+    "asin": "B00IKUA3QS",
+    "amazonUrl": "https://www.amazon.com/dp/B00IKUA3QS?tag=skidspecs-20",
+    "rating": "5.0",
+    "reviewCount": 10,
+    "status": "verified",
+    "specNote": "John Deere MIU800650 listing, brand John Deere, only 2 left in stock when checked, 5.0/5 from 10 ratings. Deere official page confirms engine oil filter, 317G/325G/331G/333G.",
+    "evidence": [
+      "https://shop.deere.com/us/product/MIU800650%3A-Engine-Oil-Filter/p/MIU800650",
+      "https://www.amazon.com/dp/B00IKUA3QS"
+    ],
+    "catalogChanges": []
+  },
+  "jd-miu802421-fuel": {
+    "slug": "jd-miu802421-fuel",
+    "partNumber": "MIU802421",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was AULDAY generic claiming MIU802421; no John Deere-branded listing established.",
+    "evidence": [
+      "https://shop.deere.com/us/product/MIU802421%3A-Primary-Fuel-Filter-Element/p/MIU802421",
+      "https://www.deere.com/assets/pdfs/common/qrg/full-tree-skid-steer/333g314413.pdf",
+      "https://www.amazon.com/MIU802421-Replace-7020012-50352550-WF10369/dp/B0GYR1F284"
+    ],
+    "catalogChanges": []
+  },
+  "jd-at314164-hydro": {
+    "slug": "jd-at314164-hydro",
+    "partNumber": "AT314164",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was FridayParts generic claiming AT314164; no John Deere-branded listing established.",
+    "evidence": [
+      "https://shop.deere.com/ca/en/product/AT314164%3A-Hydraulic-Oil-Filter/p/AT314164",
+      "https://www.amazon.com/FridayParts-Hydraulic-AT314164-Compatible-Replacement/dp/B0DWJCMZ2F",
+      "https://www.dieselequipmentinc.com/products/p174552",
+      "https://www.deere.com/assets/pdfs/common/qrg/full-tree-skid-steer/333g314413.pdf"
+    ],
+    "catalogChanges": []
+  },
+  "takeuchi-khh1c0-32430-oil": {
+    "slug": "takeuchi-khh1c0-32430-oil",
+    "partNumber": "KHH1C0-32430",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Genuine Kubota HH1C0-32430 Amazon listing (B07G3BPHV5) exists, but Takeuchi KHH1C0-32430 to Kubota HH1C0-32430 equivalence was not proved by an explicit manufacturer number-to-number cross (dealer suggestion only), and thread data conflicts (M16x1.5 vs 3/4-16). Left null for the Takeuchi record.",
+    "evidence": [
+      "https://www.amazon.com/dp/B07G3BPHV5",
+      "https://www.rentalex.com/wp-content/uploads/2022/11/PARTS-MANUAL-TL12V2-BR0Z001-4-0-SN-412000006-.pdf",
+      "https://kubotageneratorsdirect.com/product/hh1c0-32430/",
+      "https://shop.equipmentshare.com/products/takeuchi-oil-filter-khh1c0-32431",
+      "https://www.takeuchi-us.com/compact-track-loaders/tl12v2-track-loader/"
+    ],
+    "catalogChanges": []
+  },
+  "takeuchi-k1j301-43010-fuel": {
+    "slug": "takeuchi-k1j301-43010-fuel",
+    "partNumber": "K1J301-43010",
+    "matchedBrand": "Takeuchi",
+    "matchedPartNumber": "K1J301-43010",
+    "asin": "B0D15373C7",
+    "amazonUrl": "https://www.amazon.com/dp/B0D15373C7?tag=skidspecs-20",
+    "rating": null,
+    "reviewCount": null,
+    "status": "verified",
+    "specNote": "Amazon title Takeuchi Fuel Filter K1J301-43010, manufacturer field Takeuchi (brand field Generic), only 1 left in stock when checked; no rating/count exposed, so both are null. TL12V2 parts manual lists K1J301-43010 as fuel filter element. Brand identity rests on manufacturer field + exact title, not a Takeuchi storefront brand badge - treat with that caveat.",
+    "evidence": [
+      "https://www.amazon.com/dp/B0D15373C7",
+      "https://www.rentalex.com/wp-content/uploads/2022/11/PARTS-MANUAL-TL12V2-BR0Z001-4-0-SN-412000006-.pdf"
+    ],
+    "catalogChanges": []
+  },
+  "baldwin-bf46175-fuel": {
+    "slug": "baldwin-bf46175-fuel",
+    "partNumber": "BF46175",
+    "matchedBrand": "Baldwin Filters",
+    "matchedPartNumber": "BF46175",
+    "asin": "B085CMXJM7",
+    "amazonUrl": "https://www.amazon.com/dp/B085CMXJM7?tag=skidspecs-20",
+    "rating": "5.0",
+    "reviewCount": 1,
+    "status": "verified",
+    "specNote": "Baldwin Filters BF46175 listing, In Stock when checked, 5.0/5 from 1 rating. Baldwin official page confirms thread 1-14 UNF, OD 94.5 mm, length 145.3 mm, 4.3 micron - matches baseline.",
+    "evidence": [
+      "https://ph.baldwinfilters.com/baldwin/en/product/baldwin-spin-on-fuel-filters/bf46175",
+      "https://www.amazon.com/Baldwin-Filters-BF46175-Bf46175-Spin-On/dp/B085CMXJM7"
+    ],
+    "catalogChanges": []
+  },
+  "case-47535939-oil": {
+    "slug": "case-47535939-oil",
+    "partNumber": "47535939",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Amazon listing claiming 47535939 (LSSOCH) states thread M20 x 1.5, conflicting with official CNH M27 x 2-6H; CNH-branded listing found was for 48138563 without stating 47535939. No verified exact match.",
+    "evidence": [
+      "https://www.mycnhstore.com/us/en/caseih/category/filters/oil-filters/engine-oil-filter/p/47535939",
+      "https://www.mycnhstore.com/mx/es/caseih/category/filtros/filtro-de-aceite-de-motor/cn/smkt_mx_010_002_a",
+      "https://www.messicks.com/catalogs/case/tr310b-compact-track-loader-tier-4f-na-08-19/10-engine/10-304-ae-01-10-304-ae-01-engine-oil-filter",
+      "https://www.amazon.com/dp/B0CC5DJQTF",
+      "https://www.amazon.com/dp/B07Y3ZLRSW",
+      "https://crossfilters.com/products/wl10061-wix-spin-on-lube-filter"
+    ],
+    "catalogChanges": [
+      {
+        "field": "thread",
+        "oldValue": null,
+        "newValue": "M27 x 2-6H",
+        "kind": "enrichment",
+        "source": "https://www.mycnhstore.com/us/en/caseih/category/filters/oil-filters/engine-oil-filter/p/47535939"
+      },
+      {
+        "field": "outsideDiameterMm",
+        "oldValue": null,
+        "newValue": 96,
+        "kind": "enrichment",
+        "source": "https://www.mycnhstore.com/us/en/caseih/category/filters/oil-filters/engine-oil-filter/p/47535939"
+      },
+      {
+        "field": "fitmentNote",
+        "oldValue": "CNH/CASE parts reference for TR310B catalog application. Confirm market, PIN and current supersession.",
+        "newValue": "UNRESOLVED FITMENT CONFLICT: Official CNH page for 47535939 (thread M27 x 2-6H, OD 96 mm) shows no equipment fitments, while a dealer TR310B engine-oil-filter diagram lists 5802001312 for TR310B. Existing machine link preserved pending serial/PIN confirmation; do not treat as proven TR310B fitment or supersession.",
+        "kind": "enrichment",
+        "source": "https://www.mycnhstore.com/us/en/caseih/category/filters/oil-filters/engine-oil-filter/p/47535939"
+      }
+    ]
+  },
+  "case-84412164-fuel": {
+    "slug": "case-84412164-fuel",
+    "partNumber": "84412164",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was BANGTE aftermarket claiming 84412164; no CASE-branded listing established. Official CNH page also shows no equipment fitments for this part.",
+    "evidence": [
+      "https://www.mycnhstore.com/eu/en/casece/cn/fuel-filter/p/84412164",
+      "https://www.mycnhstore.com/mx/es/casece/category/filtros/filtro-de-combustible/filtro-de-combustible/p/84412164",
+      "https://www.mycnhstore.com/mx/es/casece/category/filtros/filtro-de-combustible/cn/smkt_mx_010_003_e",
+      "https://www.amazon.com/Secondary-Filter-84412164-Holland-Crawler/dp/B0FXNGBXG8"
+    ],
+    "catalogChanges": [
+      {
+        "field": "outsideDiameterMm",
+        "oldValue": null,
+        "newValue": 94,
+        "kind": "enrichment",
+        "source": "https://www.mycnhstore.com/eu/en/casece/cn/fuel-filter/p/84412164"
+      },
+      {
+        "field": "lengthMm",
+        "oldValue": null,
+        "newValue": 192,
+        "kind": "enrichment",
+        "source": "https://www.mycnhstore.com/eu/en/casece/cn/fuel-filter/p/84412164"
+      },
+      {
+        "field": "thread",
+        "oldValue": null,
+        "newValue": "M20 x 1.5",
+        "kind": "enrichment",
+        "source": "https://www.mycnhstore.com/eu/en/casece/cn/fuel-filter/p/84412164"
+      },
+      {
+        "field": "fitmentNote",
+        "oldValue": "CNH/CASE parts reference for TR310B Tier 4F application. Confirm machine PIN and current part status.",
+        "newValue": "Official CASE/MyCNH page identifies 84412164 (OD 94 mm, length 192 mm, thread M20 x 1.5) but shows no equipment fitments and lists tractor/service-kit bundles, not TR310B. TR310B linkage retained pending PIN confirmation; verify machine PIN and current part status.",
+        "kind": "enrichment",
+        "source": "https://www.mycnhstore.com/eu/en/casece/cn/fuel-filter/p/84412164"
+      }
+    ]
+  },
+  "case-47710533-hydraulic": {
+    "slug": "case-47710533-hydraulic",
+    "partNumber": "47710533",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was EKZFAZA generic claiming 47710533; no CASE-branded listing established.",
+    "evidence": [
+      "https://www.amazon.com/dp/B0D44DY5BS?tag=skidspecs-20",
+      "https://www.mycnhstore.com/us/en/caseih/category/filters/hydraulic-filters/hydraulic-oil-filter/p/47710533",
+      "https://www.mycnhstore.com/us/en/newhollandce/category/filters/hydraulic-filters/hydraulic-oil-filter/p/47710533",
+      "https://www.mycnhstore.com/us/en/casece/na/light-equipment/skid-steer-loaders/naes77ski208bseries/skid-steer-loader-s5-na/service-maintenance/initial-stocking-list-list-a-filters/cn/D26961CA-01C3-479A-8F0C-EBB326783134"
+    ],
+    "catalogChanges": []
+  },
+  "wix-wf10445-fuel": {
+    "slug": "wix-wf10445-fuel",
+    "partNumber": "WF10445",
+    "matchedBrand": "WIX",
+    "matchedPartNumber": "WF10445",
+    "asin": "B0BC4QCV7H",
+    "amazonUrl": "https://www.amazon.com/dp/B0BC4QCV7H?tag=skidspecs-20",
+    "rating": "5.0",
+    "reviewCount": 2,
+    "status": "verified",
+    "specNote": "WIX-brand WF10445 listing, In Stock when checked, 5.0/5 from 2 ratings. WIX official specs: M20x1.5, OD 93 mm, height 199 mm, gasket OD 72 mm; WIX application list includes CASE TR310B.",
+    "evidence": [
+      "https://www2.wixfilters.com/Lookup/PartDetails.aspx?Part=2198982",
+      "https://www.amazon.com/Wix-WF10445-Fuel-Filter/dp/B0BC4QCV7H"
+    ],
+    "catalogChanges": [
+      {
+        "field": "thread",
+        "oldValue": null,
+        "newValue": "M20x1.5",
+        "kind": "enrichment",
+        "source": "https://www2.wixfilters.com/Lookup/PartDetails.aspx?Part=2198982"
+      },
+      {
+        "field": "outsideDiameterMm",
+        "oldValue": null,
+        "newValue": 93,
+        "kind": "enrichment",
+        "source": "https://www2.wixfilters.com/Lookup/PartDetails.aspx?Part=2198982"
+      },
+      {
+        "field": "lengthMm",
+        "oldValue": null,
+        "newValue": 199,
+        "kind": "enrichment",
+        "source": "https://www2.wixfilters.com/Lookup/PartDetails.aspx?Part=2198982"
+      },
+      {
+        "field": "gasketOdMm",
+        "oldValue": null,
+        "newValue": 72,
+        "kind": "enrichment",
+        "source": "https://www2.wixfilters.com/Lookup/PartDetails.aspx?Part=2198982"
+      }
+    ]
+  },
+  "cat-1106331-air": {
+    "slug": "cat-1106331-air",
+    "partNumber": "110-6331",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "CAT-branded listing exists but title says Advanced High Efficiency while official CAT page says Standard Efficiency - unresolved conflict, left null (conservative).",
+    "evidence": [
+      "https://parts.cat.com/en/catcorp/product/110-6331",
+      "https://www.amazon.com/dp/B01F4ZJHJ0",
+      "https://www.amazon.com/clp/B01F4ZJHJ0",
+      "https://www.loaderpartssource.com/products/inner-air-filter-to-replace-catr-oem-110-6331-on-skid-steer-loaders",
+      "https://shop.donaldson.com/store/en-us/search?Ntt=110-6331&Ns=competitorCrossRef.competitorPartNumber%7C1",
+      "https://parts.cat.com/en/catcorp/equipment/skid-steer-loader/262D3-31/parts-diagram"
+    ],
+    "catalogChanges": [
+      {
+        "field": "filterType",
+        "oldValue": "Secondary engine air filter",
+        "newValue": "Secondary standard-efficiency engine air filter",
+        "kind": "enrichment",
+        "source": "https://parts.cat.com/en/catcorp/product/110-6331"
+      }
+    ]
+  },
+  "cat-5759920-kit": {
+    "slug": "cat-5759920-kit",
+    "partNumber": "575-9920",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "No exact Cat 575-9920 Amazon product page could be opened; only unrelated aftermarket kits found.",
+    "evidence": [
+      "https://parts.cat.com/en/catcorp/product/575-9920",
+      "https://lcfengineering.co.uk/products/575-9920-heater-filter",
+      "https://www.amazon.com/s?k=575-9920",
+      "https://www.amazon.com/cat-305-5e2/s?k=cat+305.5e2",
+      "https://www.amazon.com/AxleyHub-Fit-305E2-Mini-Excavator/dp/B0G1Y8B5M5",
+      "https://www.amazon.com/HAOSHUN-Service-Compatible-305-5E2-Excavator/dp/B0C34BHBJ4"
+    ],
+    "catalogChanges": []
+  },
+  "cat-2658579-fuel-strainer": {
+    "slug": "cat-2658579-fuel-strainer",
+    "partNumber": "265-8579",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "No exact Amazon listing for 265-8579 could be opened; searches returned unrelated products.",
+    "evidence": [
+      "https://parts.cat.com/en/catcorp/product/265-8579",
+      "https://www.amazon.com/s?k=265-8579",
+      "https://www.amazon.com/2658579/s?k=2658579",
+      "https://parts.cat.com/en/catcorp/equipment/mini-hyd-excavator/303.5E2-CR/parts-diagram",
+      "https://parts.cat.com/en/catcorp/equipment/mini-hyd-excavator/305.5E2-CR/parts-diagram"
+    ],
+    "catalogChanges": []
+  },
+  "cat-2845686-cabin": {
+    "slug": "cat-2845686-cabin",
+    "partNumber": "284-5686",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Amazon ASIN B09WLMN3S6 is an IndustrialHD-branded filter-plus-strap-wrench bundle, not a CAT-branded bare-filter listing, and ships in 13-14 days. Excluded under strict exact-brand/current-stock criteria.",
+    "evidence": [
+      "https://parts.cat.com/en/catcorp/product/284-5686",
+      "https://www.amazon.com/dp/B09WLMN3S6",
+      "https://www.catsingfilters.com/472-2845686-284-5686.html",
+      "https://bigrigworld.com/cabin-air-filter-284-5686.html"
+    ],
+    "catalogChanges": []
+  },
+  "cat-4373512-dpf": {
+    "slug": "cat-4373512-dpf",
+    "partNumber": "437-3512",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "No exact Amazon listing for 437-3512 could be opened; search returned unrelated products.",
+    "evidence": [
+      "https://parts.cat.com/en/catcorp/equipment/skid-steer-loader/236D3-31/parts-diagram",
+      "https://parts.cat.com/en/catcorp/equipment/compact-track-loader/299D3-31/parts-diagram",
+      "https://parts.cat.com/en/catcorp/parts-diagram?systemId=00000001&componentId=00010587&ieSystemControlNumber=SEBP59710099",
+      "https://parts.cat.com/en/catcorp/product/437-3512",
+      "https://www.recorelancaster.com/product/dpf-for-caterpillar-437-3512-cat/",
+      "https://dpfdiscounter.com/products/437-3512-recore-solution"
+    ],
+    "catalogChanges": []
+  },
+  "baldwin-pf46278-fuel": {
+    "slug": "baldwin-pf46278-fuel",
+    "partNumber": "PF46278",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "No exact PF46278 Amazon page verified; the opened Baldwin page B000K05L86 has different dimensions and does not identify PF46278.",
+    "evidence": [
+      "https://ph.baldwinfilters.com/baldwin/en/product/baldwin-diesel-fuel-filter-elements/pf46278",
+      "https://www.baldwinfilters.com/content/dam/Parker-com/Literature/EMAM/EMAM_Baldwin_Product_Picks_PF46278.pdf",
+      "https://shop.kubotausa.com/oemparts/a/kub/6606c426be51a6c1fd1b7e0b/a30100-fuel-filter-component-parts",
+      "https://www.amazon.com/s?k=Baldwin+PF46278",
+      "https://www.amazon.com/dp/B000K05L86"
+    ],
+    "catalogChanges": []
+  },
+  "kubota-hh1c0-32430-oil": {
+    "slug": "kubota-hh1c0-32430-oil",
+    "partNumber": "HH1C0-32430",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Kubota-branded Amazon listing B07G3BPHV5 (2-pack, 4.8/5, 88 ratings, In Stock) exists, but it shows thread M16 x 1.5 while other catalog sources show 3/4-16; unresolved material thread conflict, left null.",
+    "evidence": [
+      "https://www.amazon.com/Genuine-Kubota-Filter-HH1C0-32430-1C020-32430/dp/B07G3BPHV5",
+      "https://shop.kubotausa.com/oemcatalogs/c/kubota_track_loaders_s_svl97_2_v3800_pn_1j586_00002/kubota_frequently_used_parts-frequently_used_parts",
+      "https://www.arkotractorpart.com/product-page/kubota-oil-filter-hh1c0-32430-1c020-32430",
+      "https://killerfilter.com/filters/KUB/HH1C032430_KUB-filter.html",
+      "https://shop.kubotausa.com/oemparts/cl/kub/6606c415be51a6c1fd1b7dec/kx040-4-engine-parts"
+    ],
+    "catalogChanges": []
+  },
+  "kubota-hhta0-59900-hydraulic": {
+    "slug": "kubota-hhta0-59900-hydraulic",
+    "partNumber": "HHTA0-59900",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was GXFCY generic claiming HHTA0-59900; no Kubota-branded listing established.",
+    "evidence": [
+      "https://shop.kubotausa.com/oemcatalogs/p/kubota_track_loaders_s_svl97_2_v3800_pn_1j586_00002/kubota_frequently_used_parts-frequently_used_parts/608661a9736717bec46ec120/cartridge-oil-filter-hst",
+      "https://shop.kubotausa.com/oemcatalogs/c/kubota_track_loaders_s_svl97_2_v3800_pn_1j586_00002/kubota_frequently_used_parts-frequently_used_parts",
+      "https://www.amazon.com/HHTA0-59900-TA240-59900-TA240-59901-V0511-65320-Compatible/dp/B0CBPS29XN",
+      "https://shop.donaldson.com/store/en-jp/product/P582995/prod2320161",
+      "https://excofilter.com/description/HTX9900/HHTAO59900-KUBOTA",
+      "https://www.messicks.com/parts/kubota/hhta0-59900"
+    ],
+    "catalogChanges": []
+  },
+  "kubota-59700-26112-air": {
+    "slug": "kubota-59700-26112-air",
+    "partNumber": "59700-26112",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was Eparts, Inc. listing claiming 59700-26112; no Kubota-branded listing established.",
+    "evidence": [
+      "https://www.amazon.com/Eparts-Inc-59700-26112-Filter-Kubota/dp/B07G3GDXHL",
+      "https://shop.kubotausa.com/oemcatalogs/c/kubota_track_loaders_s_svl97_2_v3800_pn_1j586_00002/kubota_frequently_used_parts-frequently_used_parts",
+      "https://www.kubotausa.com/docs/default-source/brochure-sheets/svl97-final-2021.pdf?sfvrsn=912ff6c5_4",
+      "https://www.kubotaenginepartsdirect.com/product/59700-26112/",
+      "https://www.messicks.com/parts/kubota/59700-26112",
+      "https://www.reliableaftermarketparts.com/products/fits-kubota-air-filter-59700-26112-59700-26116-m105shc-m105x-m108s-m108xdtc-m820"
+    ],
+    "catalogChanges": []
+  },
+  "kubota-55231-26150-air-inner": {
+    "slug": "kubota-55231-26150-air-inner",
+    "partNumber": "55231-26150",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was ZFQPTO generic claiming 55231-26150; no Kubota-branded listing established.",
+    "evidence": [
+      "https://shop.kubotausa.com/oemcatalogs/c/kubota_track_loaders_s_svl97_2_v3800_pn_1j586_00002/kubota_frequently_used_parts-frequently_used_parts",
+      "https://shop.kubotausa.com/oemparts/a/kub/60a2c09a87a8661054372183/000005-filter-and-fluid-capacity",
+      "https://www.amazon.com/ZFQPTO-HH1C0-32430-HHTA0-59900-59700-26112-55231-26150/dp/B0G3VG5PCY",
+      "https://www.amazon.com/55231-26150-59700-26112-5523126150-5970026112-Element/dp/B0CGQPWXL1"
+    ],
+    "catalogChanges": []
+  },
+  "kubota-hh151-32430-oil": {
+    "slug": "kubota-hh151-32430-oil",
+    "partNumber": "HH151-32430",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was ZYSDNMW generic claiming HH151-32430; no Kubota-branded listing established.",
+    "evidence": [
+      "https://www.amazon.com/HH151-32430-15831-32430-HH15132430-1583132430-Excavator/dp/B0HBR2Q8KD",
+      "https://shop.kubotausa.com/oemparts/a/kub/6606c762be51a6c1fd1b85a4/000000-filter-and-fluid-capacity",
+      "https://www.messicks.com/parts/kubota/hh151-32430",
+      "https://shop.donaldson.com/store/en-us/product/P550008/20017?_requestid=3143956",
+      "https://excofilter.com/description/LX14449/HH15132430-KUBOTA"
+    ],
+    "catalogChanges": []
+  },
+  "kubota-11151-41350-fuel": {
+    "slug": "kubota-11151-41350-fuel",
+    "partNumber": "11151-41350",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "No exact Amazon listing for 11151-41350 could be opened; opened candidate was an unrelated Suzuki assembly.",
+    "evidence": [
+      "https://shop.kubotausa.com/oemparts/p/kubota_tractor/11151-41350/filter-fuel",
+      "https://shop.kubotausa.com/oemparts/a/kub/6606c762be51a6c1fd1b85a4/000000-filter-and-fluid-capacity",
+      "https://grandeprairiekubota.com/products/11151-41350-filter-fuel",
+      "https://www.colemanequip.com/parts/details/KubotaParts/Kubota-Fuel-Filler-Neck-Filter/11151-41350/",
+      "https://www.amazon.com/s?k=Kubota+11151-41350+fuel+filter",
+      "https://www.amazon.com/dp/B0H2Z4YYFL"
+    ],
+    "catalogChanges": []
+  },
+  "kubota-r1411-64930-hydraulic": {
+    "slug": "kubota-r1411-64930-hydraulic",
+    "partNumber": "R1411-64930",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was FridayParts generic claiming R1411-64930; no Kubota-branded listing established.",
+    "evidence": [
+      "https://www.amazon.com/KX040-4-KX080-4S2-U48-5-R420S-R430/dp/B0D5M1FKN5",
+      "https://shop.kubotausa.com/oemparts/a/kub/6606c103be51a6c1fd1b7acc/c50400-oil-filter",
+      "https://shop.kubotausa.com/oemparts/a/kub/6606c41dbe51a6c1fd1b7dfb/000000-filter-and-fluid-capacity",
+      "https://www.messicks.com/parts/kubota/r1411-64930",
+      "https://www.binghamequipment.com/products/parts/maintenance-items/filters/kubota/kubota-r1411-64930-filter-element",
+      "https://www.onlinefiltersupply.com/products/r1411-64930-kubota"
+    ],
+    "catalogChanges": []
+  },
+  "jd-at338105-air": {
+    "slug": "jd-at338105-air",
+    "partNumber": "AT338105",
+    "matchedBrand": "John Deere",
+    "matchedPartNumber": "AT338105",
+    "asin": "B00IKNNR9A",
+    "amazonUrl": "https://www.amazon.com/dp/B00IKNNR9A?tag=skidspecs-20",
+    "rating": "4.8",
+    "reviewCount": 12,
+    "status": "verified",
+    "specNote": "John Deere AT338105 listing, In Stock when checked, 4.8/5 from 12 ratings. Deere catalog length 314.5 mm.",
+    "evidence": [
+      "https://shop.deere.com/us/product/AT338105%3A-Primary-Air-Filter-Element/p/AT338105",
+      "https://www.amazon.com/dp/B00IKNNR9A"
+    ],
+    "catalogChanges": [
+      {
+        "field": "lengthMm",
+        "oldValue": null,
+        "newValue": 314.5,
+        "kind": "enrichment",
+        "source": "https://shop.deere.com/us/product/AT338105%3A-Primary-Air-Filter-Element/p/AT338105"
+      }
+    ]
+  },
+  "jd-at336803-air": {
+    "slug": "jd-at336803-air",
+    "partNumber": "AT336803",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was FLTRUCKTOP aftermarket kit claiming AT336803; no John Deere-branded listing established.",
+    "evidence": [
+      "https://shop.deere.com/us/product/AT336803%3A-Secondary-Air-Filter-Element/p/AT336803",
+      "https://www.amazon.com/FLTRUCKTOP-AT338105-AT336803-Filter-Loader/dp/B0CLTQH6MK",
+      "https://catalog.hifi-filter.com/en-GB/product-compatible/john-deere/at-336803",
+      "https://www.deere.com/assets/pdfs/common/qrg/full-tree-skid-steer/317g366358.pdf",
+      "https://www.deere.com/assets/pdfs/common/qrg/full-tree-skid-steer/325g387407.pdf"
+    ],
+    "catalogChanges": [
+      {
+        "field": "filterType",
+        "oldValue": "engine air secondary",
+        "newValue": "Secondary flanged engine air filter element",
+        "kind": "enrichment",
+        "source": "https://shop.deere.com/us/product/AT336803%3A-Secondary-Air-Filter-Element/p/AT336803"
+      },
+      {
+        "field": "outsideDiameterMm",
+        "oldValue": null,
+        "newValue": 57.9,
+        "kind": "enrichment",
+        "source": "https://shop.deere.com/us/product/AT336803%3A-Secondary-Air-Filter-Element/p/AT336803"
+      },
+      {
+        "field": "lengthMm",
+        "oldValue": null,
+        "newValue": 283,
+        "kind": "enrichment",
+        "source": "https://shop.deere.com/us/product/AT336803%3A-Secondary-Air-Filter-Element/p/AT336803"
+      }
+    ]
+  },
+  "jd-at435649-hydro": {
+    "slug": "jd-at435649-hydro",
+    "partNumber": "AT435649",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was MvpYaoBaiGe generic claiming AT435649; no John Deere-branded listing established.",
+    "evidence": [
+      "https://shop.deere.com/us/product/AT435649%3A-Hydraulic-Oil-Filter-Element/p/AT435649",
+      "https://www.deere.com/assets/pdfs/common/qrg/full-tree-skid-steer/325g387407.pdf",
+      "https://shop.donaldson.com/store/en-fm/product/P580398/prod1450285",
+      "https://onlineexpress.jlg.com/parts/hydraulics/hydraulic-filters/p/AT435649?locale=en-us",
+      "https://www.amazon.com/dp/B0DD98DXN1",
+      "https://catalog.hifi-filter.com/en-GB/product-compatible/john-deere/at-435649"
+    ],
+    "catalogChanges": []
+  },
+  "jd-at171854-air": {
+    "slug": "jd-at171854-air",
+    "partNumber": "AT171854",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Exact Amazon page could not be verified (no extractable content on direct open attempt); no verified John Deere listing established.",
+    "evidence": [
+      "https://www.deere.com/assets/pdfs/common/qrg/331GF387881.pdf",
+      "https://shop.deere.com/us/product/AT171854%3A-Secondary-Air-Filter-Element/p/AT171854",
+      "https://shop.donaldson.com/store/product/P829333/22393",
+      "https://www.amazon.com/John-Deere-Original-Equipment-Filter/dp/B0D7RXL2DC",
+      "https://www.amazon.com/dp/B0D7RXL2DC?th=1&psc=1"
+    ],
+    "catalogChanges": [
+      {
+        "field": "filterType",
+        "oldValue": "engine air secondary",
+        "newValue": "Secondary engine air filter element",
+        "kind": "enrichment",
+        "source": "https://shop.deere.com/us/product/AT171854%3A-Secondary-Air-Filter-Element/p/AT171854"
+      },
+      {
+        "field": "lengthMm",
+        "oldValue": null,
+        "newValue": 345.44,
+        "kind": "enrichment",
+        "source": "https://shop.deere.com/us/product/AT171854%3A-Secondary-Air-Filter-Element/p/AT171854"
+      }
+    ]
+  },
+  "jd-at495722-hydro": {
+    "slug": "jd-at495722-hydro",
+    "partNumber": "AT495722",
+    "matchedBrand": "John Deere",
+    "matchedPartNumber": "AT495722",
+    "asin": "B0BLZTZZWK",
+    "amazonUrl": "https://www.amazon.com/dp/B0BLZTZZWK?tag=skidspecs-20",
+    "rating": null,
+    "reviewCount": null,
+    "status": "verified",
+    "specNote": "John Deere AT495722 listing, brand/manufacturer John Deere, only 5 left in stock when checked; page exposed no numeric rating/count, so both are null.",
+    "evidence": [
+      "https://shop.deere.com/us/product/AT495722%3A-Hydraulic-Oil-Filter/p/AT495722",
+      "https://www.amazon.com/dp/B0BLZTZZWK"
+    ],
+    "catalogChanges": [
+      {
+        "field": "filterType",
+        "oldValue": "hydraulic oil (if equipped)",
+        "newValue": "Hydraulic oil filter, spin-on",
+        "kind": "enrichment",
+        "source": "https://shop.deere.com/us/product/AT495722%3A-Hydraulic-Oil-Filter/p/AT495722"
+      },
+      {
+        "field": "thread",
+        "oldValue": null,
+        "newValue": "M108 x 2.5",
+        "kind": "enrichment",
+        "source": "https://shop.donaldson.com/store/en-us/product/p584385/prod2820068"
+      },
+      {
+        "field": "lengthMm",
+        "oldValue": null,
+        "newValue": 304.8,
+        "kind": "enrichment",
+        "source": "https://shop.deere.com/us/product/AT495722%3A-Hydraulic-Oil-Filter/p/AT495722"
+      }
+    ]
+  },
+  "jd-miu805005-fuel": {
+    "slug": "jd-miu805005-fuel",
+    "partNumber": "MIU805005",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was keyelim generic claiming MIU805005; no John Deere-branded listing established.",
+    "evidence": [
+      "https://shop.deere.com/us/product/MIU805005%3A-Final-Fuel-Filter/p/MIU805005",
+      "https://www.amazon.com/keyelim-MIU805005-Fuel-Filter-Replacement/dp/B0G6TQJL84",
+      "https://www.filterfinder.ca/products/miu805005",
+      "https://www.deere.com/assets/pdfs/common/qrg/full-tree-skid-steer/317g366358.pdf",
+      "https://www.deere.com/assets/pdfs/common/qrg/full-tree-skid-steer/325g387407.pdf",
+      "https://www.deere.com/assets/pdfs/common/qrg/331GF387881.pdf"
+    ],
+    "catalogChanges": []
+  },
+  "jd-miu800645-fuel": {
+    "slug": "jd-miu800645-fuel",
+    "partNumber": "MIU800645",
+    "matchedBrand": "John Deere",
+    "matchedPartNumber": "MIU800645",
+    "asin": "B00CAXMXDW",
+    "amazonUrl": "https://www.amazon.com/dp/B00CAXMXDW?tag=skidspecs-20",
+    "rating": "4.7",
+    "reviewCount": 287,
+    "status": "verified",
+    "specNote": "John Deere MIU800645 listing, only 9 left in stock when checked, 4.7/5 from 287 ratings. Deere guide: 3038E primary spin-on fuel filter.",
+    "evidence": [
+      "https://www.deere.com/assets/pdfs/common/qrg/3038e-tractor-ll300001-worldwide-edition.pdf",
+      "https://www.amazon.com/dp/B00CAXMXDW"
+    ],
+    "catalogChanges": []
+  },
+  "jd-miu803127-fuel": {
+    "slug": "jd-miu803127-fuel",
+    "partNumber": "MIU803127",
+    "matchedBrand": "John Deere",
+    "matchedPartNumber": "MIU803127",
+    "asin": "B012EEQ4UY",
+    "amazonUrl": "https://www.amazon.com/dp/B012EEQ4UY?tag=skidspecs-20",
+    "rating": "4.5",
+    "reviewCount": 96,
+    "status": "verified",
+    "specNote": "John Deere MIU803127 listing, only 1 left in stock when checked, 4.5/5 from 96 ratings. Deere guide: 3038E secondary spin-on fuel filter.",
+    "evidence": [
+      "https://shop.deere.com/us/product/MIU803127%3A-Secondary-Fuel-Filter/p/MIU803127",
+      "https://www.amazon.com/dp/B012EEQ4UY"
+    ],
+    "catalogChanges": [
+      {
+        "field": "lengthMm",
+        "oldValue": null,
+        "newValue": 101.6,
+        "kind": "enrichment",
+        "source": "https://shop.deere.com/us/product/MIU803127%3A-Secondary-Fuel-Filter/p/MIU803127"
+      }
+    ]
+  },
+  "jd-lva16054-hydraulic": {
+    "slug": "jd-lva16054-hydraulic",
+    "partNumber": "LVA16054",
+    "matchedBrand": "John Deere",
+    "matchedPartNumber": "LVA16054",
+    "asin": "B00CSBU80G",
+    "amazonUrl": "https://www.amazon.com/dp/B00CSBU80G?tag=skidspecs-20",
+    "rating": "4.8",
+    "reviewCount": 309,
+    "status": "verified",
+    "specNote": "John Deere LVA16054 listing, In Stock when checked, 4.8/5 from 309 ratings. Deere guide: 3038E charge hydraulic filter.",
+    "evidence": [
+      "https://shop.deere.com/us/product/LVA16054%3A-Hydraulic-Oil-Filter/p/LVA16054",
+      "https://www.amazon.com/dp/B00CSBU80G"
+    ],
+    "catalogChanges": []
+  },
+  "jd-lva14703-hydraulic": {
+    "slug": "jd-lva14703-hydraulic",
+    "partNumber": "LVA14703",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was EKZFAZA generic claiming LVA14703; no John Deere-branded listing established.",
+    "evidence": [
+      "https://shop.deere.com/us/product/LVA14703%3A-Transmission-Oil-Filter/p/LVA14703",
+      "https://shop.donaldson.com/store/en-us/product/p584374/74266",
+      "https://www.amazon.com/dp/B0DR6M3XQ8",
+      "https://www.sf-filter.com/en/cross-reference-list?searchValue=LVA%2014703",
+      "https://www.deere.com/assets/pdfs/common/qrg/3038e-tractor-ll300001-worldwide-edition.pdf"
+    ],
+    "catalogChanges": []
+  },
+  "jd-m806419-oil": {
+    "slug": "jd-m806419-oil",
+    "partNumber": "M806419",
+    "matchedBrand": "John Deere",
+    "matchedPartNumber": "M806419",
+    "asin": "B0089EGRR4",
+    "amazonUrl": "https://www.amazon.com/dp/B0089EGRR4?tag=skidspecs-20",
+    "rating": "4.6",
+    "reviewCount": 1154,
+    "status": "verified",
+    "specNote": "John Deere M806419 listing, In Stock when checked, 4.6/5 from 1154 ratings - strongest review volume in this audit. Deere: spin-on engine oil filter replacing MIU800646, 3038E.",
+    "evidence": [
+      "https://shop.deere.com/us/product/M806419%3A-Engine-Oil-Filter/p/M806419",
+      "https://www.amazon.com/dp/B0089EGRR4"
+    ],
+    "catalogChanges": [
+      {
+        "field": "filterType",
+        "oldValue": "engine oil",
+        "newValue": "Spin-on engine oil filter",
+        "kind": "enrichment",
+        "source": "https://shop.deere.com/us/product/M806419%3A-Engine-Oil-Filter/p/M806419"
+      },
+      {
+        "field": "outsideDiameterMm",
+        "oldValue": null,
+        "newValue": 76.2,
+        "kind": "enrichment",
+        "source": "https://www.akrs.com/en-us/oil-filters/engine-oil-filter---m806419/M806419.html"
+      },
+      {
+        "field": "lengthMm",
+        "oldValue": null,
+        "newValue": 76.2,
+        "kind": "enrichment",
+        "source": "https://shop.deere.com/us/product/M806419%3A-Engine-Oil-Filter/p/M806419"
+      }
+    ]
+  },
+  "jd-m131802-air": {
+    "slug": "jd-m131802-air",
+    "partNumber": "M131802",
+    "matchedBrand": "John Deere",
+    "matchedPartNumber": "M131802",
+    "asin": "B00BPXIETK",
+    "amazonUrl": "https://www.amazon.com/dp/B00BPXIETK?tag=skidspecs-20",
+    "rating": "4.8",
+    "reviewCount": 421,
+    "status": "verified",
+    "specNote": "John Deere M131802 listing, only 4 left in stock when checked, 4.8/5 from 421 ratings. Deere primary air element for 3038E.",
+    "evidence": [
+      "https://shop.deere.com/us/product/M131802%3A-Primary-Air-Filter-Element/p/M131802",
+      "https://www.amazon.com/dp/B00BPXIETK"
+    ],
+    "catalogChanges": []
+  },
+  "jd-m131803-air": {
+    "slug": "jd-m131803-air",
+    "partNumber": "M131803",
+    "matchedBrand": "John Deere",
+    "matchedPartNumber": "M131803",
+    "asin": "B0BXB47N4W",
+    "amazonUrl": "https://www.amazon.com/dp/B0BXB47N4W?tag=skidspecs-20",
+    "rating": "4.9",
+    "reviewCount": 18,
+    "status": "verified",
+    "specNote": "John Deere M131803 listing, In Stock when checked, 4.9/5 from 18 ratings. Deere official OD 61.976 mm, length 259.842 mm.",
+    "evidence": [
+      "https://shop.deere.com/us/product/M131803%3A-Secondary-Air-Filter-Element/p/M131803",
+      "https://www.amazon.com/dp/B0BXB47N4W"
+    ],
+    "catalogChanges": [
+      {
+        "field": "filterType",
+        "oldValue": "air secondary",
+        "newValue": "Secondary air filter element",
+        "kind": "enrichment",
+        "source": "https://shop.deere.com/us/product/M131803%3A-Secondary-Air-Filter-Element/p/M131803"
+      },
+      {
+        "field": "outsideDiameterMm",
+        "oldValue": null,
+        "newValue": 61.976,
+        "kind": "enrichment",
+        "source": "https://shop.deere.com/us/product/M131803%3A-Secondary-Air-Filter-Element/p/M131803"
+      },
+      {
+        "field": "lengthMm",
+        "oldValue": null,
+        "newValue": 259.842,
+        "kind": "enrichment",
+        "source": "https://shop.deere.com/us/product/M131803%3A-Secondary-Air-Filter-Element/p/M131803"
+      }
+    ]
+  },
+  "takeuchi-khh1c0-32430-oil-tl8r2": {
+    "slug": "takeuchi-khh1c0-32430-oil-tl8r2",
+    "partNumber": "KHH1C0-32430",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Same situation as takeuchi-khh1c0-32430-oil: Kubota HH1C0-32430 listing is not promoted to a verified Takeuchi cross. TL8R2 fitment confirmed via EquipmentShare kit K48839902-2 and ACTCE TL8R-2 reference; retailer claims successor 1990197068.",
+    "evidence": [],
+    "catalogChanges": []
+  },
+  "takeuchi-k1j301-43172-fuel": {
+    "slug": "takeuchi-k1j301-43172-fuel",
+    "partNumber": "K1J301-43172",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was VC generic claiming K1J301-43172; no Takeuchi-branded listing established.",
+    "evidence": [
+      "https://www.amazon.com/dp/B0GYPKFLX3",
+      "https://ph.baldwinfilters.com/baldwin/en/product/baldwin-spin-on-fuel-filters/bf46175",
+      "https://shop.equipmentshare.com/products/fuel-filter-takeuchi-track-loader-k1j301-43172",
+      "https://shop.equipmentshare.com/products/takeuchi-tl8r2-annual-filter-kit-k48839902-2",
+      "https://www.rentalex.com/wp-content/uploads/2022/11/PARTS-MANUAL-TL12V2-BR0Z001-4-0-SN-412000006-.pdf"
+    ],
+    "catalogChanges": []
+  },
+  "takeuchi-k16631-43560-fuel": {
+    "slug": "takeuchi-k16631-43560-fuel",
+    "partNumber": "K16631-43560",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was VC generic claiming K16631-43560; no Takeuchi-branded listing established.",
+    "evidence": [
+      "https://www.amazon.com/KHH166-43560-K16631-43560-Compatible-Takeuchi-SVL75-2C/dp/B0GXP9WNRK",
+      "https://www.brokentractor.com/p/takeuchi-tl8-tl10-tl12-tl230a-tl250-kubota-fuel-filter-K16631-43560/",
+      "https://www.rentalex.com/wp-content/uploads/2022/11/PARTS-MANUAL-TL12V2-BR0Z001-4-0-SN-412000006-.pdf",
+      "https://shop.equipmentshare.com/products/takeuchi-tl8r2-annual-filter-kit-k48839902-2"
+    ],
+    "catalogChanges": []
+  },
+  "takeuchi-1551101001-hydraulic": {
+    "slug": "takeuchi-1551101001-hydraulic",
+    "partNumber": "1551101001",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was JEENDA generic claiming 1551101001; no Takeuchi-branded listing established.",
+    "evidence": [
+      "https://www.amazon.com/JEENDA-Hydraulic-1551101001-Compatible-Takeuchi/dp/B0D66KPFBK",
+      "https://ph.baldwinfilters.com/baldwin/en/product/baldwin-hydraulic-filter-elements/pt8425",
+      "https://shop.equipmentshare.com/products/hydraulic-filter-takeuchi-track-loader-1551101001",
+      "https://shop.equipmentshare.com/products/takeuchi-tl8r2-annual-filter-kit-k48839902-2"
+    ],
+    "catalogChanges": []
+  },
+  "takeuchi-1551103900-hydraulic": {
+    "slug": "takeuchi-1551103900-hydraulic",
+    "partNumber": "1551103900",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was ORANGEPARTS generic claiming TK1551103900; no Takeuchi-branded listing established.",
+    "evidence": [
+      "https://www.amazon.com/Aftermarket-Takeuchi-Hydraulic-Filter-TK1551103900/dp/B09GZTTYBJ",
+      "https://shop.equipmentshare.com/products/takeuchi-hydraulic-filter-1551103900",
+      "https://shop.equipmentshare.com/products/takeuchi-tl8r2-annual-filter-kit-k48839902-2",
+      "https://ph.baldwinfilters.com/baldwin/en/product/baldwin-hydraulic-filter-elements/pt23598-mpg",
+      "https://www.sf-filter.com/en/cross-reference-list?searchValue=T%201551103900"
+    ],
+    "catalogChanges": []
+  },
+  "takeuchi-1911112001-air-outer": {
+    "slug": "takeuchi-1911112001-air-outer",
+    "partNumber": "1911112001",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was BANGTE generic claiming 1911112001; no Takeuchi-branded listing established.",
+    "evidence": [
+      "https://www.amazon.com/BANGTE-1911112001-K1C02032430-K1J30143170-Maintenance/dp/B0DNY5H38Z",
+      "https://shop.equipmentshare.com/products/takeuchi-tl8r2-annual-filter-kit-k48839902-2",
+      "https://shop.equipmentshare.com/products/takeuchi-outer-air-filter-1911112001",
+      "https://www.rentalex.com/wp-content/uploads/2022/11/PARTS-MANUAL-TB260-BQ1Z002-5-0-SN-126100003-.pdf"
+    ],
+    "catalogChanges": []
+  },
+  "takeuchi-1911112002-air-inner": {
+    "slug": "takeuchi-1911112002-air-inner",
+    "partNumber": "1911112002",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Only Amazon listing found was GETOPAUTO generic claiming 1911112002; no Takeuchi-branded listing established.",
+    "evidence": [
+      "https://www.amazon.com/dp/B0FS6V25ZY",
+      "https://shop.equipmentshare.com/products/takeuchi-inner-air-filter-1911112002",
+      "https://shop.equipmentshare.com/products/takeuchi-tl8r2-annual-filter-kit-k48839902-2",
+      "https://www.rentalex.com/wp-content/uploads/2022/11/PARTS-MANUAL-TB260-BQ1Z002-5-0-SN-126100003-.pdf",
+      "https://www.csctools.com/products/takeuchi-filter-air-inner-aftermarket-afy129939-12630",
+      "https://www.takeuchi-us.com/compact-track-loaders/tl8r2-track-loader"
+    ],
+    "catalogChanges": []
+  },
+  "takeuchi-y129a00-55600-fuel": {
+    "slug": "takeuchi-y129a00-55600-fuel",
+    "partNumber": "Y129A00-55600",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "No exact Amazon listing for Y129A00-55600; opened candidates explicitly identify the different 55800 part.",
+    "evidence": [
+      "https://www.rentalex.com/wp-content/uploads/2022/11/PARTS-MANUAL-TB260-BQ1Z002-5-0-SN-126100003-.pdf",
+      "https://partpilot.com/products/yanmar-y129a0055600",
+      "https://mlengine.com/129A00-55600-br-FILTER-ASSY--FUEL-29313",
+      "https://www.takeuchi-us.com/compact-excavators/tb260-compact-excavator",
+      "https://www.amazon.com/s?k=Y129A00-55600",
+      "https://www.amazon.com/dp/B0G3Y5JFLX"
+    ],
+    "catalogChanges": []
+  },
+  "takeuchi-y129a00-55800-fuel": {
+    "slug": "takeuchi-y129a00-55800-fuel",
+    "partNumber": "Y129A00-55800",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "Amazon listing B0C7LTHY2Z is Generic-branded (manufacturer field Takeuchi) claiming Y129A00-55800; brand identity is Generic, not verified Takeuchi, so left null under strict rule.",
+    "evidence": [
+      "https://www.amazon.com/Generic-Takeuchi-Fuel-Filter-Y129A00-55800/dp/B0C7LTHY2Z",
+      "https://www.amazon.com/product-reviews/B0C7LTHY2Z",
+      "https://www.rentalex.com/wp-content/uploads/2022/11/PARTS-MANUAL-TB260-BQ1Z002-5-0-SN-126100003-.pdf",
+      "https://shop.equipmentshare.com/products/fuel-filter-takeuchi-tb240-y129a00-55800",
+      "https://excofilter.com/description/FX12437/129A0055800-YANMAR",
+      "https://catalog.hifi-filter.com/en-GB/product-compatible/takeuchi/y-129a00-55800"
+    ],
+    "catalogChanges": []
+  },
+  "takeuchi-y129e00-55700-fuel": {
+    "slug": "takeuchi-y129e00-55700-fuel",
+    "partNumber": "Y129E00-55700",
+    "matchedBrand": null,
+    "matchedPartNumber": null,
+    "asin": null,
+    "amazonUrl": null,
+    "rating": null,
+    "reviewCount": null,
+    "status": "unverified",
+    "specNote": "No exact Amazon listing for Y129E00-55700; search returned unrelated products.",
+    "evidence": [
+      "https://www.rentalex.com/wp-content/uploads/2022/11/PARTS-MANUAL-TB260-BQ1Z002-5-0-SN-126100003-.pdf",
+      "https://originalparts4you.com/part/yanmar/129e00-55700",
+      "https://discountmarinesource.com/store/index.php?route=product/product&product_id=126751",
+      "https://www.amazon.com/s?k=Y129E00-55700",
+      "https://www.amazon.com/Ptcliss-D500EPM-00-Replacement-H500EPM-00-H460EBM-00/dp/B0BJJX36G6"
+    ],
+    "catalogChanges": []
+  }
+}
