@@ -42,18 +42,30 @@
     "brand": "Bobcat",
     "partNumber": "6678233",
     "filterType": "Engine oil filter",
-    "thread": null,
-    "outsideDiameterMm": null,
-    "lengthMm": null,
-    "gasketOdMm": null,
-    "micronRating": null,
-    "crossReferences": [],
+    "thread": "3/4-16 UN",
+    "outsideDiameterMm": 93,
+    "lengthMm": 93,
+    "gasketOdMm": 72,
+    "micronRating": 40,
+    "crossReferences": [
+      {
+        "fromBrand": "Bobcat",
+        "fromPartNumber": "6678233",
+        "toBrand": "Donaldson",
+        "toPartNumber": "P551042",
+        "sourceUrl": "https://shop.donaldson.com/store/en-lu/product/p551042/25154",
+        "verified": true,
+        "note": "Donaldson manufacturer catalog lists Bobcat 6678233 as cross-reference for P551042."
+      }
+    ],
     "compatibleMachineSlugs": [
       "bobcat-s650"
     ],
     "sources": [
       "https://shop.bobcat.com/500-hour-maintenance-kit-canister-filter-7295488",
-      "https://www.donaldson.com/en-us/engine/filters/"
+      "https://www.donaldson.com/en-us/engine/filters/",
+      "https://shop.bobcat.com/6678233-engine-oil-filter",
+      "https://shop.donaldson.com/store/en-lu/product/p551042/25154"
     ],
     "fitmentNote": "Part is listed in Bobcat S650 500-hour maintenance kit 7295488. Confirm engine/serial-specific application before ordering."
   },
@@ -63,9 +75,9 @@
     "partNumber": "6692337",
     "filterType": "Hydraulic cartridge filter",
     "thread": null,
-    "outsideDiameterMm": null,
-    "lengthMm": null,
-    "gasketOdMm": null,
+    "outsideDiameterMm": 72,
+    "lengthMm": 121.4,
+    "gasketOdMm": 32.05,
     "micronRating": null,
     "crossReferences": [],
     "compatibleMachineSlugs": [
@@ -73,7 +85,8 @@
     ],
     "sources": [
       "https://shop.bobcat.com/500-hour-maintenance-kit-canister-filter-7295488",
-      "https://www.donaldson.com/en-us/engine/filters/"
+      "https://www.donaldson.com/en-us/engine/filters/",
+      "https://shop.bobcat.com/6692337-hydraulic-filter-cartridge"
     ],
     "fitmentNote": "Part is listed in Bobcat S650 500-hour maintenance kit 7295488. Check correct circuit and serial-specific fitment."
   },
@@ -83,17 +96,29 @@
     "partNumber": "7008043",
     "filterType": "Outer air filter",
     "thread": null,
-    "outsideDiameterMm": null,
-    "lengthMm": null,
+    "outsideDiameterMm": 164.9,
+    "lengthMm": 257.9,
     "gasketOdMm": null,
     "micronRating": null,
-    "crossReferences": [],
+    "crossReferences": [
+      {
+        "fromBrand": "Bobcat",
+        "fromPartNumber": "7008043",
+        "toBrand": "Donaldson",
+        "toPartNumber": "P628328",
+        "sourceUrl": "https://shop.donaldson.com/store/en-us/product/p628328/64567",
+        "verified": true,
+        "note": "Donaldson manufacturer cross-reference P628328 to Bobcat 7008043. Donaldson cross dimensions differ from OEM Bobcat dimensions; OEM record keeps Bobcat dimensions."
+      }
+    ],
     "compatibleMachineSlugs": [
       "bobcat-s650"
     ],
     "sources": [
       "https://shop.bobcat.com/500-hour-maintenance-kit-canister-filter-7295488",
-      "https://www.donaldson.com/en-us/engine/filters/"
+      "https://www.donaldson.com/en-us/engine/filters/",
+      "https://shop.bobcat.com/7008043-outer-air-filter",
+      "https://shop.donaldson.com/store/en-us/product/p628328/64567"
     ],
     "fitmentNote": "Listed in S650 500-hour kit. Bobcat catalog shows air-filter numbers vary by engine/service kit; confirm serial and engine before buying."
   },
@@ -133,8 +158,8 @@
     "partNumber": "7008044",
     "filterType": "Inner / safety air filter",
     "thread": null,
-    "outsideDiameterMm": null,
-    "lengthMm": null,
+    "outsideDiameterMm": 126,
+    "lengthMm": 234,
     "gasketOdMm": null,
     "micronRating": null,
     "crossReferences": [
@@ -154,7 +179,8 @@
     "sources": [
       "https://shop.bobcat.com/1000-2000-hour-maintenance-kit-canister-filter-7316231",
       "https://shop.donaldson.com/store/en-us/product/p629468/64568",
-      "https://www.donaldson.com/en-us/engine/filters/"
+      "https://www.donaldson.com/en-us/engine/filters/",
+      "https://d378uqpffdqxi2.cloudfront.net/Donaldson%20Datasheets/P629468.pdf"
     ],
     "fitmentNote": "Bobcat 1000/2000-hour iT4 kit lists this filter for S650 iT4. Donaldson cross P629468 is cataloged for Bobcat S650 with OEM 7008044. Verify iT4 engine/configuration and serial number; do not assume universal S650 fitment."
   },
@@ -164,8 +190,8 @@
     "partNumber": "7002734",
     "filterType": "Hydraulic oil tank filter",
     "thread": null,
-    "outsideDiameterMm": null,
-    "lengthMm": null,
+    "outsideDiameterMm": 102,
+    "lengthMm": 278.1,
     "gasketOdMm": null,
     "micronRating": null,
     "crossReferences": [
@@ -185,7 +211,8 @@
     "sources": [
       "https://shop.bobcat.com/1000-2000-hour-maintenance-kit-canister-filter-7316231",
       "https://shop.donaldson.com/store/en-us/product/p583981/prod2740008",
-      "https://www.donaldson.com/en-us/engine/filters/"
+      "https://www.donaldson.com/en-us/engine/filters/",
+      "https://shop.donaldson.com/store/product/P583981/prod2740008"
     ],
     "fitmentNote": "Bobcat iT4 maintenance kit lists 7002734; Donaldson catalog directly lists the S650/OEM 7002734 application. Confirm exact S650 iT4/serial and hydraulic circuit."
   },
@@ -262,8 +289,8 @@
     "partNumber": "6672467",
     "filterType": "Primary radial-seal air filter",
     "thread": null,
-    "outsideDiameterMm": null,
-    "lengthMm": null,
+    "outsideDiameterMm": 105.5,
+    "lengthMm": 265,
     "gasketOdMm": null,
     "micronRating": null,
     "crossReferences": [
@@ -283,7 +310,8 @@
     "sources": [
       "https://shop.bobcat.com/500-hour-maintenance-kit-for-e32-and-e35-excavators-7324348",
       "https://shop.donaldson.com/store/en-pe/search?Ntk=appid&st=app&Ntt=app543002&N=3024336853&equipmentModel=BOBCAT%20E35",
-      "https://www.donaldson.com/en-us/engine/filters/"
+      "https://www.donaldson.com/en-us/engine/filters/",
+      "https://shop.bobcat.com/6672467-outer-air-filter"
     ],
     "fitmentNote": "Bobcat E35 kit and Donaldson E35 application catalog support this listed element/cross. Donaldson search page identifies a D1803-CR-T E35 variant; confirm machine engine plate and serial before substitution."
   },
@@ -292,11 +320,11 @@
     "brand": "Bobcat",
     "partNumber": "6667352",
     "filterType": "Twist-and-drain fuel / water separator filter",
-    "thread": null,
-    "outsideDiameterMm": null,
-    "lengthMm": null,
-    "gasketOdMm": null,
-    "micronRating": null,
+    "thread": "M16 x 1.5",
+    "outsideDiameterMm": 77,
+    "lengthMm": 102,
+    "gasketOdMm": 70,
+    "micronRating": 15,
     "crossReferences": [
       {
         "fromBrand": "Bobcat",
@@ -314,7 +342,8 @@
     "sources": [
       "https://shop.bobcat.com/500-hour-maintenance-kit-for-e32-and-e35-excavators-7324348",
       "https://shop.donaldson.com/store/en-pe/search?Ntk=appid&st=app&Ntt=app543002&N=3024336853&equipmentModel=BOBCAT%20E35",
-      "https://www.donaldson.com/en-us/engine/filters/"
+      "https://www.donaldson.com/en-us/engine/filters/",
+      "https://shop.bobcat.com/fuel-filter-with-water-separator-6667352"
     ],
     "fitmentNote": "Listed in Bobcat E32/E35 service-kit and Donaldson exact E35 application records; the Donaldson cross is for the cataloged E35/D1803-CR-T variant. Verify the installed engine and serial."
   },
@@ -401,7 +430,7 @@
       "https://shop.kubotausa.com/oemparts/a/kub/66f409895e09893b5944865b/r06700-kit-filter-fuel-separator-component-parts-option-s-no-35177-s-no-35177",
       "https://www.donaldson.com/en-us/engine/filters/"
     ],
-    "fitmentNote": "Kubota option entry is explicitly serial number ≤35177. Confirm the exact machine serial and whether this option is installed."
+    "fitmentNote": "Kubota option entry is explicitly serial number <=35177. Confirm the exact machine serial and whether this option is installed."
   },
   {
     "slug": "kubota-v063151880-separator",
@@ -461,7 +490,7 @@
       "https://shop.kubotausa.com/oemparts/cl/kub/6606c415be51a6c1fd1b7dec/kx040-4-engine-parts",
       "https://www.donaldson.com/en-us/engine/filters/"
     ],
-    "fitmentNote": "Listed in the Kubota KX040-4 engine parts catalog; some referenced parts are discontinued. Confirm current replacement and exact serial.\""
+    "fitmentNote": "Listed in the Kubota KX040-4 engine parts catalog; some referenced parts are discontinued. Confirm current replacement and exact serial."
   },
   {
     "slug": "kubota-rd461-62120-hydraulic",
@@ -521,17 +550,17 @@
       "https://shop.kubotausa.com/oemparts/a/kub/6606c426be51a6c1fd1b7e0b/a30100-fuel-filter-component-parts",
       "https://www.donaldson.com/en-us/engine/filters/"
     ],
-    "fitmentNote": "KX040-4 serial range ≤31771 per Kubota catalog. Confirm PIN; later serials use a different listed part."
+    "fitmentNote": "KX040-4 serial range 28612-31771 per Kubota catalog (RD159-51020 from serial 28612; RD159-51022 from serial 31772; earlier serials use 1J800-43170). Confirm PIN; later serials use a different listed part."
   },
   {
     "slug": "kubota-rd159-51022-fuel",
     "brand": "Kubota",
     "partNumber": "RD159-51022",
     "filterType": "Fuel filter",
-    "thread": null,
-    "outsideDiameterMm": null,
-    "lengthMm": null,
-    "gasketOdMm": null,
+    "thread": "M20 x 1.5",
+    "outsideDiameterMm": 92,
+    "lengthMm": 100,
+    "gasketOdMm": 63,
     "micronRating": null,
     "crossReferences": [],
     "compatibleMachineSlugs": [
@@ -539,21 +568,33 @@
     ],
     "sources": [
       "https://shop.kubotausa.com/oemparts/a/kub/6606c426be51a6c1fd1b7e0b/a30100-fuel-filter-component-parts",
-      "https://www.donaldson.com/en-us/engine/filters/"
+      "https://www.donaldson.com/en-us/engine/filters/",
+      "https://www.mann-filter.com/us-en/catalog/search-results/product.html/wk10019_mann-filter.html",
+      "https://www.lsengineers.co.uk/filter-for-kubota-machines-oem-no-rd159-51022.html"
     ],
-    "fitmentNote": "KX040-4 serial range ≥31772 per Kubota catalog. Confirm PIN and current part supersession."
+    "fitmentNote": "KX040-4 serial range >=31772 per Kubota catalog. Confirm PIN and current part supersession."
   },
   {
     "slug": "cat-3776969-oil",
     "brand": "Caterpillar",
     "partNumber": "377-6969",
     "filterType": "Standard-efficiency engine oil filter",
-    "thread": null,
-    "outsideDiameterMm": 92.99,
-    "lengthMm": 92.99,
+    "thread": "3/4-16 UN",
+    "outsideDiameterMm": 93,
+    "lengthMm": 93,
     "gasketOdMm": null,
     "micronRating": null,
-    "crossReferences": [],
+    "crossReferences": [
+      {
+        "fromBrand": "Caterpillar",
+        "fromPartNumber": "3776969",
+        "toBrand": "Donaldson",
+        "toPartNumber": "P551042",
+        "sourceUrl": "https://shop.donaldson.com/store/en-us/product/P551042/25154",
+        "verified": true,
+        "note": "Donaldson P551042 manufacturer cross-reference to Caterpillar 3776969; also supports thread 3/4-16 UN."
+      }
+    ],
     "compatibleMachineSlugs": [
       "cat-259d3",
       "cat-236d3",
@@ -565,7 +606,9 @@
     "sources": [
       "https://parts.cat.com/en/catcorp/product/377-6969",
       "https://parts.cat.com/en/catcorp/equipment/compact-track-loader/259D3-31/parts-diagram",
-      "https://www.donaldson.com/en-us/engine/filters/"
+      "https://www.donaldson.com/en-us/engine/filters/",
+      "https://shop.donaldson.com/store/en-lu/product/p551042/25154",
+      "https://shop.donaldson.com/store/en-us/product/P551042/25154"
     ],
     "fitmentNote": "CAT product listing identifies 259D3 compatibility. Use the full machine serial/PIN in the Cat parts diagram to verify exact arrangement. CAT product pages also list 236D3, 249D3, 279D3 and 299D3 for this part number (see sources); confirm machine PIN/serial."
   },
@@ -601,7 +644,7 @@
     "filterType": "Standard-efficiency cabin air filter",
     "thread": null,
     "outsideDiameterMm": null,
-    "lengthMm": null,
+    "lengthMm": 270,
     "gasketOdMm": null,
     "micronRating": null,
     "crossReferences": [],
@@ -621,10 +664,10 @@
     "partNumber": "2582829",
     "filterType": "Hydraulic breather",
     "thread": null,
-    "outsideDiameterMm": null,
+    "outsideDiameterMm": 83.3,
     "lengthMm": null,
     "gasketOdMm": null,
-    "micronRating": null,
+    "micronRating": 3,
     "crossReferences": [
       {
         "fromBrand": "Caterpillar",
@@ -641,7 +684,8 @@
     ],
     "sources": [
       "https://shop.donaldson.com/store/en-as/search?Ntk=appid&st=app&Ntt=app537153&N=3024336853&equipmentModel=CATERPILLAR%20259D3",
-      "https://www.donaldson.com/en-us/engine/filters/"
+      "https://www.donaldson.com/en-us/engine/filters/",
+      "https://shop.donaldson.com/store/en-us/product/P583598/prod2490178"
     ],
     "fitmentNote": "Donaldson lists this hydraulic breather for the 259D3/C3.3B DIT application. This record does not establish fitment for oil, fuel or other filter circuits."
   },
@@ -651,8 +695,8 @@
     "partNumber": "1106326",
     "filterType": "Primary radial-seal air filter",
     "thread": null,
-    "outsideDiameterMm": null,
-    "lengthMm": null,
+    "outsideDiameterMm": 164.49,
+    "lengthMm": 356.01,
     "gasketOdMm": null,
     "micronRating": null,
     "crossReferences": [],
@@ -662,7 +706,8 @@
     "sources": [
       "https://parts.cat.com/en/catcorp/equipment/skid-steer-loader/262D3-31/parts-diagram",
       "https://shop.donaldson.com/store/en-gu/search?Ntk=appid&st=app&Ntt=app445029&N=3024336853&equipmentModel=CATERPILLAR%20262D3",
-      "https://www.donaldson.com/en-us/engine/filters/"
+      "https://www.donaldson.com/en-us/engine/filters/",
+      "https://parts.cat.com/en/catcorp/product/110-6326"
     ],
     "fitmentNote": "Caterpillar OEM air element from the reviewed reference; confirm exact machine PIN and filter assembly in Cat's serial-specific parts diagram. No exact Donaldson OEM pairing is asserted in this seed."
   },
@@ -670,10 +715,10 @@
     "slug": "cat-3635819-fuel",
     "brand": "Caterpillar",
     "partNumber": "3635819",
-    "filterType": "Fuel filter, water-separator cartridge",
+    "filterType": "Standard-efficiency fuel water separator, cartridge",
     "thread": null,
-    "outsideDiameterMm": null,
-    "lengthMm": null,
+    "outsideDiameterMm": 72.39,
+    "lengthMm": 140.49,
     "gasketOdMm": null,
     "micronRating": null,
     "crossReferences": [],
@@ -683,7 +728,8 @@
     "sources": [
       "https://parts.cat.com/en/catcorp/equipment/skid-steer-loader/262D3-31/parts-diagram",
       "https://shop.donaldson.com/store/en-as/search?Ntk=appid&st=app&Ntt=app445029&N=3024336853&equipmentModel=CATERPILLAR%20262D3",
-      "https://www.donaldson.com/en-us/engine/filters/"
+      "https://www.donaldson.com/en-us/engine/filters/",
+      "https://parts.cat.com/en/catcorp/product/363-5819"
     ],
     "fitmentNote": "Donaldson catalog application lists a Caterpillar 262D3 and Caterpillar OEM 3635819. Confirm exact PIN/serial and separator assembly on unit before ordering."
   },
@@ -693,17 +739,28 @@
     "partNumber": "P828889",
     "filterType": "Primary radial-seal air filter",
     "thread": null,
-    "outsideDiameterMm": null,
-    "lengthMm": null,
+    "outsideDiameterMm": 164.5,
+    "lengthMm": 347,
     "gasketOdMm": null,
     "micronRating": null,
-    "crossReferences": [],
+    "crossReferences": [
+      {
+        "fromBrand": "Donaldson",
+        "fromPartNumber": "P828889",
+        "toBrand": "Caterpillar",
+        "toPartNumber": "1106326",
+        "sourceUrl": "https://shop.donaldson.com/store/en-gu/search?Ntk=appid&st=app&Ntt=app445029&N=3024336853&equipmentModel=CATERPILLAR%20262D3",
+        "verified": true,
+        "note": "Donaldson CAT 262D3 application lists P828889 with Caterpillar OEM 1106326, qty 1."
+      }
+    ],
     "compatibleMachineSlugs": [
       "cat-262d3"
     ],
     "sources": [
       "https://shop.donaldson.com/store/en-gu/search?Ntk=appid&st=app&Ntt=app445029&N=3024336853&equipmentModel=CATERPILLAR%20262D3",
-      "https://www.donaldson.com/en-us/engine/filters/"
+      "https://www.donaldson.com/en-us/engine/filters/",
+      "https://shop.donaldson.com/store/en-us/product/p828889/22390/1000"
     ],
     "fitmentNote": "Donaldson application catalog lists this part in a CAT 262D3/C3.3B DIT result. The reviewed evidence does not directly pair it to CAT 1106326; confirm the exact application and serial before ordering."
   },
@@ -712,18 +769,39 @@
     "brand": "Donaldson",
     "partNumber": "P551042",
     "filterType": "Full-flow spin-on lube filter",
-    "thread": null,
-    "outsideDiameterMm": null,
-    "lengthMm": null,
-    "gasketOdMm": null,
-    "micronRating": null,
-    "crossReferences": [],
+    "thread": "3/4-16 UN",
+    "outsideDiameterMm": 93,
+    "lengthMm": 93,
+    "gasketOdMm": 72,
+    "micronRating": 40,
+    "crossReferences": [
+      {
+        "fromBrand": "Donaldson",
+        "fromPartNumber": "P551042",
+        "toBrand": "Caterpillar",
+        "toPartNumber": "3776969",
+        "sourceUrl": "https://shop.donaldson.com/store/en-us/product/P551042/25154",
+        "verified": true,
+        "note": "Donaldson manufacturer cross-reference to Caterpillar 3776969."
+      },
+      {
+        "fromBrand": "Donaldson",
+        "fromPartNumber": "P551042",
+        "toBrand": "Bobcat",
+        "toPartNumber": "6678233",
+        "sourceUrl": "https://shop.donaldson.com/store/en-us/product/P551042/25154",
+        "verified": true,
+        "note": "Donaldson manufacturer cross-reference to Bobcat 6678233."
+      }
+    ],
     "compatibleMachineSlugs": [
       "cat-262d3"
     ],
     "sources": [
       "https://shop.donaldson.com/store/en-as/search?Ntk=appid&st=app&Ntt=app445029&N=3024336853&equipmentModel=CATERPILLAR%20262D3",
-      "https://shop.donaldson.com/store/en-lu/product/p551042/25154"
+      "https://shop.donaldson.com/store/en-lu/product/p551042/25154",
+      "https://shop.donaldson.com/store/en-us/product/P551042/25154",
+      "https://crossfilters.com/products/p551042-donaldson-lube-filter-spin-on-full-flow"
     ],
     "fitmentNote": "Donaldson CAT 262D3 application result. Exact Caterpillar OEM-number pair not established in the reviewed source; verify machine PIN and filter location."
   },
@@ -764,7 +842,7 @@
       "https://shop.donaldson.com/store/en-as/search?Ntk=appid&st=app&Ntt=app445029&N=3024336853&equipmentModel=CATERPILLAR%20262D3",
       "https://shop.donaldson.com/store/en-ad/product/p583997/74726"
     ],
-    "fitmentNote": "Donaldson CAT 262D3 application result. The reviewed reference does not state a direct CAT 3635819↔P583997 pair; confirm both on exact machine/serial."
+    "fitmentNote": "Donaldson CAT 262D3 application result. The reviewed reference does not state a direct CAT 3635819<->P583997 pair; confirm both on exact machine/serial."
   },
   {
     "slug": "jd-kv16429-air",
@@ -968,8 +1046,8 @@
     "brand": "CASE",
     "partNumber": "47535939",
     "filterType": "Engine oil filter",
-    "thread": null,
-    "outsideDiameterMm": null,
+    "thread": "M27 x 2-6H",
+    "outsideDiameterMm": 96,
     "lengthMm": null,
     "gasketOdMm": null,
     "micronRating": null,
@@ -979,18 +1057,19 @@
     ],
     "sources": [
       "https://www.mycnhstore.com/mx/es/caseih/category/filtros/filtro-de-aceite-de-motor/cn/smkt_mx_010_002_a",
-      "https://www.donaldson.com/en-us/engine/filters/"
+      "https://www.donaldson.com/en-us/engine/filters/",
+      "https://www.mycnhstore.com/us/en/caseih/category/filters/oil-filters/engine-oil-filter/p/47535939"
     ],
-    "fitmentNote": "CNH/CASE parts reference for TR310B catalog application. Confirm market, PIN and current supersession."
+    "fitmentNote": "UNRESOLVED FITMENT CONFLICT: Official CNH page for 47535939 (thread M27 x 2-6H, OD 96 mm) shows no equipment fitments, while a dealer TR310B engine-oil-filter diagram lists 5802001312 for TR310B. Existing machine link preserved pending serial/PIN confirmation; do not treat as proven TR310B fitment or supersession."
   },
   {
     "slug": "case-84412164-fuel",
     "brand": "CASE",
     "partNumber": "84412164",
     "filterType": "Fuel filter",
-    "thread": null,
-    "outsideDiameterMm": null,
-    "lengthMm": null,
+    "thread": "M20 x 1.5",
+    "outsideDiameterMm": 94,
+    "lengthMm": 192,
     "gasketOdMm": null,
     "micronRating": null,
     "crossReferences": [],
@@ -999,9 +1078,10 @@
     ],
     "sources": [
       "https://www.mycnhstore.com/mx/es/casece/category/filtros/filtro-de-combustible/cn/smkt_mx_010_003_e",
-      "https://www.donaldson.com/en-us/engine/filters/"
+      "https://www.donaldson.com/en-us/engine/filters/",
+      "https://www.mycnhstore.com/eu/en/casece/cn/fuel-filter/p/84412164"
     ],
-    "fitmentNote": "CNH/CASE parts reference for TR310B Tier 4F application. Confirm machine PIN and current part status."
+    "fitmentNote": "Official CASE/MyCNH page identifies 84412164 (OD 94 mm, length 192 mm, thread M20 x 1.5) but shows no equipment fitments and lists tractor/service-kit bundles, not TR310B. TR310B linkage retained pending PIN confirmation; verify machine PIN and current part status."
   },
   {
     "slug": "case-47710533-hydraulic",
@@ -1028,10 +1108,10 @@
     "brand": "WIX",
     "partNumber": "WF10445",
     "filterType": "Fuel filter (WIX application lookup)",
-    "thread": null,
-    "outsideDiameterMm": null,
-    "lengthMm": null,
-    "gasketOdMm": null,
+    "thread": "M20x1.5",
+    "outsideDiameterMm": 93,
+    "lengthMm": 199,
+    "gasketOdMm": 72,
     "micronRating": null,
     "crossReferences": [],
     "compatibleMachineSlugs": [
@@ -1039,7 +1119,8 @@
     ],
     "sources": [
       "https://www2.wixfilters.com/Lookup/PartApplications.aspx?Part=WF10445",
-      "https://www.donaldson.com/en-us/engine/filters/"
+      "https://www.donaldson.com/en-us/engine/filters/",
+      "https://www2.wixfilters.com/Lookup/PartDetails.aspx?Part=2198982"
     ],
     "fitmentNote": "WIX official application list explicitly includes CASE TR310B with an L4 3.4 L / 207 CID engine. No direct CNH OEM-number cross is claimed; verify the installed fuel-system filter and serial."
   },
@@ -1047,7 +1128,7 @@
     "slug": "cat-1106331-air",
     "brand": "Cat",
     "partNumber": "110-6331",
-    "filterType": "Secondary engine air filter",
+    "filterType": "Secondary standard-efficiency engine air filter",
     "thread": null,
     "outsideDiameterMm": null,
     "lengthMm": null,
@@ -1327,7 +1408,7 @@
     "filterType": "engine air primary",
     "thread": null,
     "outsideDiameterMm": null,
-    "lengthMm": null,
+    "lengthMm": 314.5,
     "gasketOdMm": null,
     "micronRating": null,
     "crossReferences": [],
@@ -1337,7 +1418,8 @@
     ],
     "sources": [
       "https://www.deere.com/assets/pdfs/common/qrg/full-tree-skid-steer/317g366358.pdf",
-      "https://www.deere.com/assets/pdfs/common/qrg/full-tree-skid-steer/325g387407.pdf"
+      "https://www.deere.com/assets/pdfs/common/qrg/full-tree-skid-steer/325g387407.pdf",
+      "https://shop.deere.com/us/product/AT338105%3A-Primary-Air-Filter-Element/p/AT338105"
     ],
     "fitmentNote": "Deere guide part number; dimensions and direct crosses not verified."
   },
@@ -1345,10 +1427,10 @@
     "slug": "jd-at336803-air",
     "brand": "John Deere",
     "partNumber": "AT336803",
-    "filterType": "engine air secondary",
+    "filterType": "Secondary flanged engine air filter element",
     "thread": null,
-    "outsideDiameterMm": null,
-    "lengthMm": null,
+    "outsideDiameterMm": 57.9,
+    "lengthMm": 283,
     "gasketOdMm": null,
     "micronRating": null,
     "crossReferences": [],
@@ -1358,7 +1440,8 @@
     ],
     "sources": [
       "https://www.deere.com/assets/pdfs/common/qrg/full-tree-skid-steer/317g366358.pdf",
-      "https://www.deere.com/assets/pdfs/common/qrg/full-tree-skid-steer/325g387407.pdf"
+      "https://www.deere.com/assets/pdfs/common/qrg/full-tree-skid-steer/325g387407.pdf",
+      "https://shop.deere.com/us/product/AT336803%3A-Secondary-Air-Filter-Element/p/AT336803"
     ],
     "fitmentNote": "Deere guide part number; dimensions and direct crosses not verified."
   },
@@ -1385,10 +1468,10 @@
     "slug": "jd-at171854-air",
     "brand": "John Deere",
     "partNumber": "AT171854",
-    "filterType": "engine air secondary",
+    "filterType": "Secondary engine air filter element",
     "thread": null,
     "outsideDiameterMm": null,
-    "lengthMm": null,
+    "lengthMm": 345.44,
     "gasketOdMm": null,
     "micronRating": null,
     "crossReferences": [],
@@ -1396,7 +1479,8 @@
       "john-deere-331g"
     ],
     "sources": [
-      "https://www.deere.com/assets/pdfs/common/qrg/331GF387881.pdf"
+      "https://www.deere.com/assets/pdfs/common/qrg/331GF387881.pdf",
+      "https://shop.deere.com/us/product/AT171854%3A-Secondary-Air-Filter-Element/p/AT171854"
     ],
     "fitmentNote": "Deere guide part number; dimensions and direct crosses not verified."
   },
@@ -1404,10 +1488,10 @@
     "slug": "jd-at495722-hydro",
     "brand": "John Deere",
     "partNumber": "AT495722",
-    "filterType": "hydraulic oil (if equipped)",
-    "thread": null,
+    "filterType": "Hydraulic oil filter, spin-on",
+    "thread": "M108 x 2.5",
     "outsideDiameterMm": null,
-    "lengthMm": null,
+    "lengthMm": 304.8,
     "gasketOdMm": null,
     "micronRating": null,
     "crossReferences": [],
@@ -1415,7 +1499,9 @@
       "john-deere-331g"
     ],
     "sources": [
-      "https://www.deere.com/assets/pdfs/common/qrg/331GF387881.pdf"
+      "https://www.deere.com/assets/pdfs/common/qrg/331GF387881.pdf",
+      "https://shop.deere.com/us/product/AT495722%3A-Hydraulic-Oil-Filter/p/AT495722",
+      "https://shop.donaldson.com/store/en-us/product/p584385/prod2820068"
     ],
     "fitmentNote": "Only where equipped; dimensions and direct crosses not verified."
   },
@@ -1468,7 +1554,7 @@
     "filterType": "fuel secondary",
     "thread": null,
     "outsideDiameterMm": null,
-    "lengthMm": null,
+    "lengthMm": 101.6,
     "gasketOdMm": null,
     "micronRating": null,
     "crossReferences": [],
@@ -1476,7 +1562,8 @@
       "john-deere-3038e"
     ],
     "sources": [
-      "https://www.deere.com/assets/pdfs/common/qrg/3038e-tractor-ll300001-worldwide-edition.pdf"
+      "https://www.deere.com/assets/pdfs/common/qrg/3038e-tractor-ll300001-worldwide-edition.pdf",
+      "https://shop.deere.com/us/product/MIU803127%3A-Secondary-Fuel-Filter/p/MIU803127"
     ],
     "fitmentNote": "Secondary spin-on fuel filter per Deere guide."
   },
@@ -1522,10 +1609,10 @@
     "slug": "jd-m806419-oil",
     "brand": "John Deere",
     "partNumber": "M806419",
-    "filterType": "engine oil",
+    "filterType": "Spin-on engine oil filter",
     "thread": null,
-    "outsideDiameterMm": null,
-    "lengthMm": null,
+    "outsideDiameterMm": 76.2,
+    "lengthMm": 76.2,
     "gasketOdMm": null,
     "micronRating": null,
     "crossReferences": [],
@@ -1533,7 +1620,9 @@
       "john-deere-3038e"
     ],
     "sources": [
-      "https://www.deere.com/assets/pdfs/common/qrg/3038e-tractor-ll300001-worldwide-edition.pdf"
+      "https://www.deere.com/assets/pdfs/common/qrg/3038e-tractor-ll300001-worldwide-edition.pdf",
+      "https://shop.deere.com/us/product/M806419%3A-Engine-Oil-Filter/p/M806419",
+      "https://www.akrs.com/en-us/oil-filters/engine-oil-filter---m806419/M806419.html"
     ],
     "fitmentNote": "Deere guide part number; dimensions and direct crosses not verified."
   },
@@ -1560,10 +1649,10 @@
     "slug": "jd-m131803-air",
     "brand": "John Deere",
     "partNumber": "M131803",
-    "filterType": "air secondary",
+    "filterType": "Secondary air filter element",
     "thread": null,
-    "outsideDiameterMm": null,
-    "lengthMm": null,
+    "outsideDiameterMm": 61.976,
+    "lengthMm": 259.842,
     "gasketOdMm": null,
     "micronRating": null,
     "crossReferences": [],
@@ -1571,7 +1660,8 @@
       "john-deere-3038e"
     ],
     "sources": [
-      "https://www.deere.com/assets/pdfs/common/qrg/3038e-tractor-ll300001-worldwide-edition.pdf"
+      "https://www.deere.com/assets/pdfs/common/qrg/3038e-tractor-ll300001-worldwide-edition.pdf",
+      "https://shop.deere.com/us/product/M131803%3A-Secondary-Air-Filter-Element/p/M131803"
     ],
     "fitmentNote": "Secondary air cleaner element per Deere guide."
   },
